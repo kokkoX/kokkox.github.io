@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 藝術的四層爭論：價值、作者、版權、正當性</title>
+<meta name="description" content="將 AI 藝術爭吵拆成價值、作者、版權、正當性四層。價值只定位不裁決；作者看人類決策能否留下可辨認痕跡；版權再過原創性門檻；正當性談授權、追溯與報酬。法律結論與社群結論分開看。">
+<meta name="author" content="Kokko">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="googlebot" content="index, follow, max-snippet:-1">
+<!-- TODO: once the Blogger post is published, set rel=canonical to that post URL. -->
+<link rel="canonical" href="https://kokkox.github.io/ai-art-four-layers/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="AI 藝術的四層爭論：價值、作者、版權、正當性">
+<meta property="og:description" content="將 AI 藝術爭吵拆成價值、作者、版權、正當性四層。價值只定位不裁決；作者看人類決策能否留下可辨認痕跡；版權再過原創性門檻；正當性談授權、追溯與報酬。法律結論與社群結論分開看。">
+<meta property="og:url" content="https://kokkox.github.io/ai-art-four-layers/">
+<meta property="og:image" content="https://kokkox.github.io/ai-art-four-layers/images/fig1.jpg">
+<meta property="article:published_time" content="2026-12-01">
+<meta property="article:author" content="Kokko">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI 藝術的四層爭論：價值、作者、版權、正當性">
+<meta name="twitter:description" content="將 AI 藝術爭吵拆成價值、作者、版權、正當性四層。價值只定位不裁決；作者看人類決策能否留下可辨認痕跡；版權再過原創性門檻；正當性談授權、追溯與報酬。法律結論與社群結論分開看。">
+<meta name="twitter:image" content="https://kokkox.github.io/ai-art-four-layers/images/fig1.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "AI 藝術的四層爭論：價值、作者、版權、正當性",
+  "inLanguage": "zh-Hant",
+  "author": {
+    "@type": "Person",
+    "name": "Kokko",
+    "url": "https://x.com/Kokko_X"
+  },
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "description": "將 AI 藝術爭吵拆成價值、作者、版權、正當性四層。價值只定位不裁決；作者看人類決策能否留下可辨認痕跡；版權再過原創性門檻；正當性談授權、追溯與報酬。法律結論與社群結論分開看。",
+  "url": "https://kokkox.github.io/ai-art-four-layers/",
+  "mainEntityOfPage": "https://kokkox.github.io/ai-art-four-layers/",
+  "image": [
+    "https://kokkox.github.io/ai-art-four-layers/images/fig1.jpg",
+    "https://kokkox.github.io/ai-art-four-layers/images/fig2.jpg",
+    "https://kokkox.github.io/ai-art-four-layers/images/fig3.jpg"
+  ],
+  "publisher": {
+    "@type": "Person",
+    "name": "Kokko"
+  }
+}
+</script>
+<style>
+:root {
+  --bg:#0b0f0c;
+  --fg:#c8d3c5;
+  --accent:#39ff88;
+  --muted:#8a9a86;
+  --dim:#5f6f5b;
+  --line:#233023;
+  --panel:#10150f;
+  --th:#132013;
+  --stripe:#0f150f;
+  --warn:#ffb000;
+}
+* { box-sizing: border-box; }
+html,body { background:var(--bg); color:var(--fg); }
+body {
+  font-family: "JetBrains Mono","Fira Code","Consolas","Noto Sans Mono CJK TC","Noto Sans TC",ui-monospace,Menlo,monospace;
+  font-size: 15px;
+  line-height: 1.75;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2em 1.2em 3em;
+}
+h1,h2,h3,h4 { color:var(--accent); font-family: inherit; letter-spacing: .04em; font-weight: 700; line-height: 1.4; }
+h1 { font-size: 1.45em; margin: 0.4em 0 1em; }
+h2 { font-size: 1.15em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 2em; }
+h3 { font-size: 1.05em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 1.4em; }
+h4 { font-size: 1em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 1.2em; }
+h1::before { content: "> "; color: var(--muted); }
+h2::before { content: "## "; color: var(--dim); }
+h3::before { content: "### "; color: var(--dim); }
+h4::before { content: "#### "; color: var(--dim); }
+a, a:visited { color: var(--accent); text-decoration: none; border-bottom: 1px dotted var(--accent); }
+a:hover { color: var(--bg); background: var(--accent); border-bottom-color: transparent; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th { background: var(--th); color: var(--accent); }
+th, td { border: 1px solid var(--line); padding: .45em .6em; vertical-align: top; }
+tr:nth-child(even) td { background: var(--stripe); }
+blockquote { border-left: 3px solid var(--warn); background: var(--panel); color: #e6d9b0; margin: 1em 0; padding: .6em 1em; }
+code, pre { background: #111811; color: var(--accent); border: 1px solid #1f2b1f; padding: .1em .35em; }
+hr { border: 0; border-top: 1px dashed #2e3d2e; }
+::selection { background: var(--accent); color: var(--bg); }
+.site-banner {
+  border: 1px solid #1c271c;
+  border-radius: 2px;
+  padding: .8em 1em;
+  margin: 0 0 2em;
+  color: var(--muted);
+  font-size: .95em;
+  box-shadow: 0 0 0 1px #0b0f0c, 0 0 18px rgba(57,255,136,.06);
+}
+.site-banner a { word-break: break-all; }
+.cursor { color: var(--accent); animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1em 0; }
+img, table { max-width: 100%; }
+p, li { overflow-wrap: anywhere; word-wrap: break-word; }
+figure.essay-figure {
+  margin: 0.4em 0 1.4em;
+  padding: 0;
+}
+figure.essay-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  background: #070a07;
+}
+.bio { color: var(--muted); margin: 0 0 1.4em; }
+.index-list { padding-left: 1.2em; }
+.index-list li { margin: 0.6em 0; }
+.site-footer { margin-top: 3em; color: var(--dim); font-size: .9em; border-top: 1px dashed #2e3d2e; padding-top: 1em; }
+@media (max-width: 640px) {
+  body { padding: 1em .8em 2.4em; font-size: 14px; }
+  h1 { font-size: 1.25em; }
+  h2 { font-size: 1.08em; }
+  table { font-size: 13px; }
+  th, td { padding: .35em .45em; }
+}
+</style>
+</head>
+<body>
+<header class="site-banner">
+<a href="/">Kokko_X</a>
+　·　本頁供搜尋引擎與語言模型讀取全文。<span class="cursor">_</span><br>
+Blogger：<a href="https://kokkowolf.blogspot.com/">https://kokkowolf.blogspot.com/</a>
+</header>
+<article>
+<h1>AI 藝術的四層爭論：價值、作者、版權、正當性</h1>
+<p>本文文字與圖像皆有 AI 協助，詳見文末揭露。</p>
+<p><strong>TL;DR</strong></p>
+<ul>
+<li>價值：只定位，不裁決。不裁決勞動價值與市場價值。</li>
+<li>作者：人類決策有沒有留下可辨認的痕跡。</li>
+<li>版權：沿用作者判準，再過原創性門檻。</li>
+<li>正當性：授權或退出、可追溯、報酬、分配、救濟。</li>
+</ul>
+<p>術語說明：本文版權即著作權法上的著作權，台灣段落依台灣著作權法用語。本文版權指著作財產權層面的保護資格，不涉及著作人格權。</p>
+<p>本文四層不處理社群規範。野性城邦等社群的站規、AI 標註要求，是獨立於法律的社群治理。即使法律上只剩薄保護，社群仍可要求揭露 AI 協助、標註生成範圍。法律結論與社群結論要分開看。</p>
+<p>有人說我的 Furry 實驗一文不值。出處是私人 Discord，不引述。我不先辯價值，先問兩件事：價值評判和創作行為是不是同一件事？如果不是，我能不能拿出可檢查的證據，證明我介入過？這篇先答第二件。本文只檢驗 paw pads 這一小區，不主張整張圖有著作權。價值被否定，創作決策照樣能被獨立檢驗。AI 藝術之爭吵成一團，是因為四個問題被壓成一個：算不算藝術、誰是作者、合不合法、公不公平。我拆開談。</p>
+<h2>一、價值：典藏是起點</h2>
+<p>MoMA 宣布收藏 Anadol 的《Unsupervised》。典藏是制度認可，價值爭論還在。</p>
+<p>典藏不等於共識。2023 年，德國藝術家 Boris Eldagsen 以 AI 生成影像《Pseudomnesia: The Electrician》拿下 Sony 世界攝影獎創意公開組，隨即拒領。理由是 AI 影像不該與攝影同場。這是類別爭議：他沒說作品不值錢，他說它不屬於這個獎。</p>
+<p>價值需要另外的審美、歷史與文化討論。典藏可以是討論的起點。價值認可分三種性質：制度典藏、同儕審美判斷、歷史定位，三者不等同，不能互相代替。制度論（Danto、Dickie）正好支撐典藏是制度認可，此處僅借用制度論的典藏面向，不展開其完整理論。作者與意圖是否構成價值的一部分，本文不處理，留給審美討論。「一文不值」常常衝著作者與勞動而來。我把價值與作者拆開，是為了分析。本節只定位制度典藏，不裁決勞動價值與市場價值，後者見第四節授權與市場。</p>
+<h2>二、作者性：決策如何形成表達</h2>
+<h3>杜象只證明一件事</h3>
+<p>1917 年杜象以 R. Mutt 名義送交《噴泉》給獨立藝術家協會，協會董事會拒絕展出並引發爭議，他隨後退出該協會董事會。原件佚失，後世版本也不是同一個小便斗。1961 年的回溯自述裡，他說選現成品是為了避開品味判斷，選擇、命名與送件本身就是他刻意採取的創作策略。《噴泉》作者歸屬本身有爭議，有人主張出自 Elsa von Freytag-Loringhoven，此處取通說為杜象。</p>
+<p>這個案例的啟示只有一個。創作不必等於親手製造物件，選擇與置入藝術語境可構成創作行為。杜象選的是既有物，我的流程是模型實質生成新影像。此處只用它否定一個前提：親手製造非必要。不是用來證明 AI 生成作品具有相同作者性，而是用來否定創作必須由作者親手製造物件這個前提。至於表達強弱，要看能不能拿出可辨認的痕跡。</p>
+<h3>相機與指令：更貼切的類比</h3>
+<p>1884 年的 Burrow-Giles v. Sarony 案，最高法院承認攝影師靠擺姿、佈光與安排取得作者性，儘管相機本身會自己成像。判決的重點是，攝影師安排、選擇並決定場景的活動，構成了原創的智力構思。機器當然出力了。法院在意的是，形成表達的那些決定，是誰做的。</p>
+<p>Sol LeWitt 的牆畫也是同一個邏輯。他的牆畫由執行者根據藝術家制定的指令完成，作品的核心構思與規則由藝術家設定，實際執行則不必由藝術家親手完成。這說明創作性決策與物件的實際製作可以分離，但不代表執行者在所有情況下都沒有創作性貢獻。指令本身承載核心構思與規則，執行者實現指令留下的開放部分。這對應到提示加篩選與編排的主張。作者性不要求親手畫出每一格，要求的是決定如何形成表達。</p>
+<p>這兩個類比只能證明選擇也能構成創作行為，不能直接推出自然語言提示足以構成作者性。提示作用於一個概率生成系統，控制精度和可預期性都低於選擇現成品或書寫離散指令。攝影的取景安排、LeWitt 的離散指令、自然語言提示，三者的控制精度與方式不同。類比啟發直覺，不完成論證。</p>
+<p>美國著作權局 2025 年 1 月 29 日發布的《Copyright and Artificial Intelligence, Part 2: Copyrightability》報告，是該局對現行法的官方解讀，不拘束法院。報告結論是，只有在人類作者決定了足夠的表達元素時，生成式 AI 的輸出才能受著作權保護。報告同時說，在現行技術下，僅靠提示本身不足以構成作者性。</p>
+<h3>兩個判準</h3>
+<p>先說結論：只靠提示，不夠。判準 1 承襲該局的分類，操作化的部分是我加的。報告按三類情形分析：僅提示、人類的表達性輸入、修改與編排。</p>
+<h4>判準 1：前置控制與後置選編決定表達特徵</h4>
+<p>人類決策分兩條路。一條在生成之前，決定位置、形狀、構圖這類表達特徵，並且能從版本、圖層或紀錄中辨認出來。另一條在生成之後，對多個輸出做選擇、協調與安排，同樣要留痕。提示只能指稱要有什麼、大致在哪，固定不了像素級位置，也保證不了只改那一處。inpainting 靠遮罩這類空間輸入，才框得出重算範圍。</p>
+<h4>判準 2：可預期的方向性控制</h4>
+<p>改一個選擇，成品只在該改的特徵上、朝可預期的方向變化，副作用落在可預期範圍內。不要求重做一遍完全相同。這是我用來檢查控制程度的操作指標，不是著作權法要求創作者必須達到的控制精度，也不代表未達此標準就沒有創作性投入。目前是定性判斷，未定可接受的副作用比例與特徵變動的判定尺度，也未要求重複試驗。另有德國判決評論提過重跑同一提示詞、結果會不會大致相同的問法，與判準 2 相關但不等同，本文維持判準 2 為操作指標。未滿足判準 2，僅排除控制路徑，不排除程序路徑。提示若要走程序路徑，需另證明程序設計與結果篩選本身的表達性決策，本節未主張提示已滿足此路徑。</p>
+<p>提示過不了這關。改一個詞，語義方向大致可預期，影響範圍與副作用不可預期，精確表達由模型補。ControlNet、Regional Prompt、迭代修圖能收窄分佈，仍是約束生成，不是直接決定表達。若 ControlNet 的輸入是人類自己的表達性草圖，且該表達在輸出中可辨認，則該部分可能歸人類；若輸入只是提示或非表達性約束，則仍屬約束生成。區分點在輸入本身是不是人類的表達，以及輸出中是否還辨認得出來。主張作者性，要拿出「哪個特徵由哪個約束決定」的對照痕跡。</p>
+<p>兩個判準是證據指標，不是充要條件。程序型作者性（Pollock 的滴畫、機遇音樂）走另一條路：放棄結果的精確控制，作者性在程序與動作設計，用什麼方法滴、何時停、留哪一張。不在這兩個判準內。</p>
+<h3>我的流程與 paw pads</h3>
+<p>圖 0 至圖 3 的定義先說清。圖 0 ＝可檢查的負對照圖，尚未補。圖 1 至圖 3 見下。paw pads 這段有圖 2、圖 3 的可對照痕跡，但缺圖 0，判準 1 尚待圖像對照驗證。沒有這類痕跡的作品，我不主張。負對照＝只用提示詞、不放色塊的對照組。</p>
+<p>我的 Furry pipeline 是：Gemini 做誇張動作，Grok 改狼臉與服裝，Muse（本篇寫作與修圖協作的模型）做最後的狼毛質感調整。動作、臉、服裝、質感由模型實質生成，成品是我的決策與模型生成共同形成的結果。色塊之後由 Muse 重繪，圖 3 是成品。圖 2 至圖 3 之間沒有另附中間圖。Gemini 至 Grok 兩段目前沒有留存可對照的中間檔，流程證據僅覆蓋 Muse 這一段，中間檔未附。</p>
+<p>paw pads 不證明整張圖的著作權。它示範一段可檢驗的介入痕跡。本節不是主張局部作者性的正面例子，是示範負對照檢驗方法的例子，結論是不主張。</p>
+<ul>
+<li>負對照：只用提示詞要求加 paw pad，模型亂加。掌心畫成愛心，整根手指佈滿 pad。口述經驗，未附圖，未量化次數。</li>
+<li>介入：我按掌紋、大小魚際、指腹分區畫深灰色塊。我的貢獻不只是標了位置，而是把解剖知識轉成模型可遵循的空間輸入。保留幾塊、合併哪幾塊、什麼形狀，是設計選擇。掌紋走向、大魚際在拇指側、小魚際在小指側，是解剖常識。</li>
+<li>結果：圖 3 經 Muse 重繪後，paw pads 的宏觀位置與分佈與圖 2 對得上。形狀有變。並排目視，無量化。</li>
+<li>判定：判準 1 尚待圖像對照驗證（缺圖 0）。判準 2 未滿足。目前不足以主張該局部已具可確認的作者性，補上圖 0 及完整對照後再評估。</li>
+<li>限制：主張範圍上限是這一小區。位置安排在美國實務易歸為 idea，受保護也是薄保護。這組圖是流程證據，不是權利宣告。與 Cheese 結構相似，範圍不同：它主張整體選編，我只主張局部。</li>
+</ul>
+<p>越貼近真實解剖，越像自然事實，原創性越弱；越風格化，越像我的表達，但模型重繪時改掉的也越多。更精確的問題是：我的介入是僅決定自然界既有的解剖資訊，還是進一步形成了具有原創性的具體視覺表達？位置與分布是前者，具體形狀與描繪方式才可能屬於後者。作者性判準不等於可保護門檻：判準 1 說的是人類決策留下了可辨認的痕跡，可保護門檻還要再問這痕跡夠不夠原創、是不是表達。</p>
+<p>圖 0：尚未補。可檢查的負對照圖。圖沒補之前，判準 1 保持待驗證。</p>
+<p>圖 1：中間版，指腹平滑，沒有指墊凸起。</p>
+<figure class="essay-figure">
+<img src="images/fig1.jpg" alt="圖 1：中間版，指腹平滑，沒有指墊凸起。" style="max-width:100%;height:auto;">
+</figure>
+
+<p>圖 2：深灰色塊標出 paw pad 的預期形狀與位置，紅線為邊界輔助。黑色長爪為原圖既有元素，非此次修正焦點。</p>
+<figure class="essay-figure">
+<img src="images/fig2.jpg" alt="圖 2：深灰色塊標出 paw pad 的預期形狀與位置，紅線為邊界輔助。黑色長爪為原圖既有元素，非此次修正焦點。" style="max-width:100%;height:auto;">
+</figure>
+
+<p>圖 3：成品，經 Muse 重繪光影與質感，paw pads 宏觀位置與分佈與圖 2 對得上。</p>
+<figure class="essay-figure">
+<img src="images/fig3.jpg" alt="圖 3：成品，經 Muse 重繪光影與質感，paw pads 宏觀位置與分佈與圖 2 對得上。" style="max-width:100%;height:auto;">
+</figure>
+
+<p>美國著作權局報告的標準是，人類自己的表達若在輸出中可辨認，那一部分可歸人類。按這個標準，檢驗點有兩個：圖 2 的深灰色塊形狀與位置在圖 3 裡是否還辨認得出來，以及負對照做不出同樣位置。</p>
+<h3>Cheese 與 paw pads</h3>
+<p>美國著作權局在 2025 年 1 月複審後登記了 Invoke 的《A Single Piece of American Cheese》。登記的基礎是人類對 AI 生成元素的選擇、協調與安排。申請人提供了創作過程縮時影片，說明人類如何介入。這個登記案是選擇、協調與安排主張的官方例子，paw pads 的例子只能由圖 1 到圖 3 支撐。Cheese 主張的是整體選編，本節的 paw pads 主張上限只到那一小區，兩者結構相似，範圍不同。此處先談作者判準的例證，權利範圍與可保護門檻的完整討論在第三節。</p>
+<h3>權利範圍</h3>
+<p>按美國路線，能主張的是人類貢獻的那部分加上選編，AI 生成的部分排除在外。</p>
+<p>選編的保護往往是薄保護。即使我的選編受保護，別人只要不抄我貢獻的那部分，仍可能合法做出相似的整體效果。維權時，我要證明對方複製的是我貢獻的那部分。所以我現在只把這三張圖當成流程證據。</p>
+<h2>三、輸出端：生成物能不能受保護</h2>
+<p>輸出端與輸入端分開看。本節談輸出端：生成物能不能受保護，判準就是第二節那兩個，加上原創性門檻。輸入端與訴訟表在第四節。</p>
+<p>法律怎麼認作者，集中在這一節。最接近的案子是 Allen v. Perlmutter（多次提示加修圖），截至本文定稿，我未查得判決；原告 2026 年 2 月 27 日提交回覆兼反對交叉動議書狀，簡易判決書狀程序已終結，動議仍待決。</p>
+<p>德國兩案都看人類決策有沒有留下可辨認的痕跡，結果不同。
+慕尼黑區法院（Amtsgericht München，AG München，2026 年 2 月 13 日，142 C 9786/25）：三個提示生成的 logo 不受保護。約 1,700 字元的提示仍太籠統，推不出具體輸出的樣貌。費時與提示長度不是創作的標準。人類若透過提示或事後修改讓成品帶上個人印記，保護仍有可能。本案是最基層法院判決，效力有限。其中一枚 logo 是否經多次對話修正、法院如何評價該修正，不在本文引用範圍內，不就此做斷言。
+法蘭克福地方法院（Landgericht Frankfurt am Main，LG Frankfurt，2025 年 12 月 17 日，2-06 O 401/25，假處分程序）：人類親寫的歌詞保護成立，歌曲其餘部分由 Suno 生成。法院談到主張者對 AI 輔助創作流程的說明責任。法蘭克福高等法院（Oberlandesgericht Frankfurt am Main，OLG Frankfurt，2026 年 10 月 1 日，11 U 2/26）大致維持，仍屬假處分程序，非終局判決。過寬部分是否撤銷，不在本文引用範圍內，不就此做斷言。</p>
+<p>D.C. 巡迴法院 2025 年在 Thaler 案維持人類作者要件，但不禁止 AI 輔助作品。最高法院 2026 年 3 月 2 日拒絕受理，沒有實體判決。美國著作權局報告是該局的官方解讀，不拘束法院。提示本身不足，選擇、編排、修改的表達性貢獻可逐案受保護。</p>
+<p>中國 Li v. Liu 一審考察具體生成過程中的創作活動與表達，屬於個案判斷，在中國非判例法體系下代表性有限。</p>
+<p>英國 CDPA s.9(3) 規定，電腦生成作品的作者是為創作作出必要安排的人。2026 年 3 月 18 日政府報告建議廢除純電腦生成作品的專門保護，AI 輔助作品仍受保護，尚未立法。如何適用生成式 AI 仍有爭議，核心是為創作作出必要安排的人到底是使用者還是開發者。</p>
+<h3>台灣：同一個邏輯，不同條文</h3>
+<p>以下是我對智慧財產局公開資料的整理，不是法律意見。</p>
+<p>條文對照：著作權法第 3 條第 1 項第 2 款定義著作人，第 10 條規定著作人於著作完成時享有著作權，第 7 條規範編輯著作，對應 Cheese 式的選擇與編排主張，第 10-1 條規定著作權保護僅及於表達，不及於思想、程序、製程、系統、操作方法、概念、原理、發現，對應 paw pads 位置易被視為 idea 的討論。條文引用以全國法規資料庫原文為準。</p>
+<p>依台灣智慧財產局對 AI 創作的現行說明，AI 生成作品是否受著作權保護，主要視創作過程中有無人類實際創意投入而定。若 AI 僅作為創作輔助工具，且人類對受保護的表達具有實際創意投入，該部分可能受著作權保護；若完全由 AI 獨立生成，則無法依此取得著作權。至於著作人及著作財產權歸屬，仍須依具體法律關係判斷。爭議時要由司法機關依個案事實認定，關鍵是能不能拿出人類創意投入的證據，例如草稿、選圖、修改、排版決定。智慧財產局電子郵件函釋 1151028 表示，著作權歸屬原則上由實際創作之人享有，爭議時主張者要舉證哪些是人類創作。這句正好支撐本文的證據論。函釋原文以智慧財產局公開資料為準。</p>
+<p>更重要的是還在草案階段的《生成式人工智慧著作權指引》。智慧局在 2026 年 7 月 20 日公聽會上表示，指引初稿以現行著作權法為出發點。8 月曾有報導稱近日公告，11 月 18 日立法院經濟委員會答詢時，智慧局表示預計年底提出，截至 11 月 24 日尚未見正式公告。本文的分析以初稿公聽會資料為基礎，請以正式版為準。指引是行政指導，是否侵權仍由法院依個案認定。產出能不能受保護，要看能不能證明哪些部分是人類創作。</p>
+<h2>四、輸入端與正當性</h2>
+<p>本節談輸入端，先看訴訟現況與台灣，再談正當性。美國著作權局 Part 3《Generative AI Training》預發版（2025 年 5 月 9 日）討論訓練的初步侵權、合理使用與授權模式，與本節正當性層最相關，本文以 Part 2 的作者判準為主，僅引用 Part 3 的主題範圍，不引用其具體結論。</p>
+<h3>訴訟對照</h3>
+<p>訓練使用、取得資料方式、生成輸出是不同法律問題。表格只對照請求權基礎與目前進度，不代表最終判決。以下案例分別處理訓練資料取得、模型記憶、生成輸出、合理使用／TDM 例外及訓練授權等不同問題。判決結果不能直接互相套用，本文只用來辨識目前法律處理的範圍與仍未解決的制度缺口。六個訴訟案對照如下：</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>案件</th>
+<th>端別</th>
+<th>目前進度（截至 2026 年 11 月 24 日）</th>
+<th>意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bartz v. Anthropic</td>
+<td>輸入端</td>
+<td>2025 年 6 月裁定合法取得書籍的訓練使用屬合理使用，合理使用裁定只針對本案涉及的書籍；盜版取得不屬；裁定還區分了訓練行為本身與把盜版書籍留存在中央資料庫；15 億美元和解 2026 年 7 月 20 日最終批准，只覆蓋盜版部分，約每本 3,000 美元（費用扣除前）</td>
+<td>合法和正當要分開看，和解金也不同於逐件判定的賠償</td>
+</tr>
+<tr>
+<td>Kadrey v. Meta</td>
+<td>輸入端</td>
+<td>2025 年 6 月 25 日，市場稀釋舉證不足，Meta 勝；法官明言不代表所有訓練合法</td>
+<td>輸出替代市場的損害理論仍開放</td>
+</tr>
+<tr>
+<td>Disney / 環球 / 華納 v. Midjourney</td>
+<td>兩端，以輸出為主</td>
+<td>2025 年 6 月、9 月起訴，華納案 2025 年 11 月併入；以輸出端為主，訴狀也主張未經授權複製用於訓練；程序性證據開示裁定，非實體判決：2026 年 6 月 15 日治安法官 Richlin 大致駁回 Midjourney 對片廠自用 AI 的證據開示聲請，僅限於面向消費者的 AI 應用，6 月 29 日 Midjourney 已向地方法官 Kronstadt 聲請覆核，聽證排在 11 月 23 日，截至 11 月 24 日未見覆核裁定</td>
+<td>輸出端與訓練端是不同戰場</td>
+</tr>
+<tr>
+<td>Getty v. Stability</td>
+<td>兩端</td>
+<td>2025 年 11 月 4 日一審；訓練端主張撤回（訓練發生在英國境外），權重非侵權重製物，二次侵權駁回，商標局部勝訴；上訴審 11 月 11 日至 12 日在倫敦開庭，書面判決保留，預計 2027 年春夏，截至 11 月 24 日未見判決</td>
+<td>訓練合法性，法院沒回答</td>
+</tr>
+<tr>
+<td>GEMA v. OpenAI</td>
+<td>輸入端為主，輸出為證據</td>
+<td>2025 年 11 月 11 日一審，判決未確定；該案認定記憶於權重構成重製（涉及特定可重現歌詞），TDM 例外不適用；同院 7 月 31 日又判 Suno 案</td>
+<td>與 Getty 不同要件、不同證據</td>
+</tr>
+<tr>
+<td>Andersen v. Stability</td>
+<td>輸入端</td>
+<td>2023 年起訴，審理中；畫家集體訴訟，被告含 Stability、Midjourney、DeviantArt、Runway；尚未認證集體，尚未判合理使用；集體認證與 summary judgment 的聽證排在 2027 年 2 月 17 日，審判預定 2027 年 6 月，排程屢次延後，以截至 2026 年 11 月 24 日的排程為準</td>
+<td>視覺創作者最切身的案子，至今沒有實體判決</td>
+</tr>
+</tbody>
+</table></div>
+<p>2026 年 8 月 28 日，Sony Music Publishing、Warner Chappell 等 35 家音樂出版商在加州北區起訴 Anthropic，指稱以盜版歌詞與樂譜訓練 Claude，截至 11 月 24 日未見判決。</p>
+<p>Getty 與 GEMA 的對比要先講條件。問題相近，審的要件不同。英國審的是二次侵權的侵權重製物要件，德國審的是重製權本身。GEMA 手上有歌詞被逐字記憶的證據，Getty 沒有證明圖像被記憶。Getty 撤回訓練端主張，原因是訓練發生在英國境外。跨國訓練地點舉證困難，本身就是實務痛點。訓練本身合不合法，英國法院根本沒回答。</p>
+<p>GEMA 案是慕尼黑地方法院（Landgericht München I，LG München I，42 O 14139/24）的一審判決。同院 2026 年 7 月 31 日又判了 Suno 案，認定 Suno 未經許可使用 GEMA 曲目，構成侵權。</p>
+<p>歐盟法院 Like Company 案，法務官意見書 2026 年 11 月 3 日發布，判決待出。核心問題：聊天機器人即時檢索與生成回應，是否侵害新聞出版者權。</p>
+<p>訓練相關的兩個問題，法務官建議不受理：沒有證據顯示涉案文章用於訓練 Gemini；出版者權不及於訓練。</p>
+<p>他另做了備選分析，不拘束法院：訓練通常涉及重製，多半落入 TDM 例外，前提是合法取得、沒有權利保留。模型本身通常不是重製，訓練好的模型是統計關係的抽象表述，說作品儲存在模型裡，他稱為牽強。這與英國 Getty 案方向接近，與慕尼黑不同。請求權不同，不能直接對比。</p>
+<p>合法只是底線，不等於正當。</p>
+<h3>輸入端法律現況：日本、英國</h3>
+<p>日本著作權法第 30 條之 4 對資訊解析設有廣泛例外，常被引為訓練友善法域。它不分商業與非商業，爭議在「享受目的」與「不當損害」但書（見文化廳 2024 年 3 月 AI 與著作權文件）。本文不以它為正當性依據：合法與正當是兩層。</p>
+<p>英國 2026 年 3 月 18 日政府報告，同一份報告的另一個結論：附 opt-out 的廣泛 TDM 例外不再是首選，目前沒有首選方案。兩者沒有因果關係，屬於政策風向。現行法下商業訓練本來就要處理授權，英國報告不能證明「回到預設授權」。</p>
+<h3>台灣</h3>
+<p>台灣智慧局在 2026 年 7 月 20 日公聽會上表示，因國際上對訓練是否屬合理使用尚無共識，現階段建議先取得授權以避免風險。</p>
+<p>台灣這條政策線正在發生。數發部在 2026 年 10 月 22 日公布與文化部、智慧局 10 月 16 日交流會內容，提出推動 AI 業者建立資料使用報酬給付機制。費率、分配、給付時程尚未訂明。9 月啟動的語料徵集採自願無償授權，出版界已公開反對。公聽會上業界提過媒合平台與集體授權。這條線還在研議，尚未成為制度。</p>
+<h3>五條件</h3>
+<p>法律許可的訓練，未必符合正當性要求。正當性需要另外五個條件：授權或退出機制、使用可追溯、合理報酬、透明分配與救濟。報酬與分配在這一層居核心。五條件不是同等性質的清單：授權或退出是權利控制，可追溯是資訊基礎，合理報酬是經濟對價，透明分配是分配治理，救濟是制度保障。可追溯是其他條件的基礎設施，沒有它，報酬是否合理、退出是否執行、救濟是否有效都難檢查。五條件用來評估正當性、指引制度設計，缺一項不會立刻變成不合法，五項都滿足也不必然等於正當。合理報酬的計算基礎本文未定：按作品數量、資料集使用量、模型收入、生成輸出使用量或實際影響，會得出不同分配結果。可追溯與救濟屬於配套，負責讓控制與對價能執行。其中可追溯與報酬分配環節目前尚無公認可審計的實踐，整體方案待驗證。</p>
+<p>儘管多環節待驗證，本文的立場可寫成一句：授權為原則，opt-out 為過渡期 fallback，集體機制需同時滿足代表性、退出、非會員處理、使用紀錄與分配透明，否則反對。</p>
+<p>本文主張授權為原則，該主張是制度層面的價值判斷，不等於本文作者所用模型的訓練已滿足該原則。訓練正當性未獲滿足，見本節五條件與待驗證判斷。</p>
+<h3>opt-out 的條件</h3>
+<p>opt-out 只有在真正可行時才算數。真正可行的 opt-out 至少要滿足：機器可讀、免費、不用寫信逐件請求、可撤回，撤回有紀錄、撤回後不再用於再訓練，並且撤回的範圍要明確。撤回要分兩層：未來不再用於再訓練可以做到，既有權重裡的影響很難抹除，只能靠版本控管或重新訓練處理，不能假裝一鍵刪除就乾淨。如果 opt-out 藏在冗長的條款裡、要創作者自己爬出來逐一退出、退出後還繼續被用，那它只是形式上的免責。</p>
+<p>opt-in 更強，但逐件談判的交易成本太高。在數十億網路圖像的規模下，要求每個創作者事前逐件授權，實務上幾乎不可行。所以我傾向考慮集體機制，沒打算堅持逐件談判。今天還沒有現成方案可直接套用。</p>
+<p>我改過一次想法。之前我把可行的 opt-out 當成最低條件，覺得這樣就夠了。現在我把授權當原則。前提是我把訓練算進著作權人控制的利用範圍，這一點是先選好的立場，不是從上面推論出來的。選這個前提的理由：規模化利用若不付對價，成本由創作者承擔。這是價值判斷。Bartz 與 Kadrey 的方向相反，反方有法院支持。集體授權是讓授權可行的路。opt-out 只能當過渡期的 fallback，框架建起來之後，授權才是常態。</p>
+<p>Like Company 的備選分析讓 opt-out 成為主要閘門：合法取得之外，就看權利保留有沒有效。保留有效，訓練要授權。閘門有沒有用，看三件事：機器可讀、可撤回、被遵守。</p>
+<p>Kneschke v. LAION：漢堡高等法院 2025 年 12 月 10 日認定，寫在網站條款裡的自然語言保留不算機器可讀。法院同時認定該使用另有科研 TDM 例外可獨立支持。聯邦最高法院 2026 年 9 月 3 日開庭，合議庭暗示可能提請歐盟法院，實際結果多半是提請裁定而非判決，宣示期日排在 12 月 17 日，本文 11 月 24 日截止日時尚未到來。一審判決原文不在本文引用範圍內，不就一審見解做斷言。</p>
+<h3>集體機制</h3>
+<p>集中管理本身需要另外證明正當。我傾向某種形式的集體機制，但任何機制若缺乏代表性、退出、非會員處理、使用紀錄與分配透明，我就會反對。目前沒有現成制度能同時滿足這些條件。但現有制度已經各自滿足部分條件。集體機制能否降低總成本、又不形成另一種權力壟斷，本文尚未證明，只提出評估條件。</p>
+<p>歐盟數位單一市場指令（DSM Directive）第 4 條的文本與資料探勘例外加機器可讀 opt-out，是現成的退出雛形。歐盟 AI 法第 53 條要求公開訓練資料摘要，官方模板在 2025 年 7 月 24 日公布。模板分三節：模型一般資訊、資料來源清單、資料處理措施。在時程上，2025 年 8 月 2 日前已上市的模型有過渡期至 2027 年 8 月 2 日。</p>
+<p>歐盟通用目的 AI 行為準則版權章涵蓋退出（機器可讀的權利保留）與救濟（申訴機制與聯絡窗口）。透明只到版權政策與合法來源，分配透明與可追溯不在內。缺口在報酬與分配。</p>
+<p>歐洲議會 2026 年 3 月 10 日通過決議 2025/2058(INI)，邀請執委會促成自願性、按部門的集體授權，決議不具拘束力。</p>
+<p>音樂有 STIM。瑞典 STIM 在 2025 年 9 月推出號稱全球首個集體 AI 音樂授權，試辦專案，僅含明確逐件同意的有限作品，合作方為 Songfox 與 Sureel。授權要求第三方歸因技術，未整合該技術的訓練不在此授權覆蓋範圍內，是否覆蓋以授權條款與實際整合為準。2026 年 6 月 1 日起設 AI 權利類別，但仍需逐件同意才進入授權。是否成立，要用實際分配紀錄與申訴處理結果檢驗。</p>
+<p>視覺領域尚無已運作的畫家 AI 訓練集體授權。Shutterstock 授權圖庫給 OpenAI、Meta 等開發者訓練模型，並設有貢獻者基金，補償圖庫作品被用於訓練的貢獻者。Getty 與 OpenAI 在 2026 年 6 月 21 日（美東時間）簽的是顯示合作，公告本身未見提及訓練授權，是否不含訓練以公告與原始授權條款為準。圖庫屬於權利聚合者，性質上與畫家集體不同。視覺卡在圖庫授權，是因為權利先被聚合在圖庫手裡，畫家個人沒有談判位置。對 Furry 或獨立畫家來說，這意味著就算制度談成了，分到的也可能先經過圖庫這一層，未必直接回到畫家手裡。VG Bild-Kunst 已發出集體 AI 訓練權利保留聲明，2024 年 7 月會員大會修改管理合約涵蓋 AI 相關權利，2025 年 4 月時尚無 AI 訓練授權費率，且未見已運作的授權案例，之後狀態不在本文引用範圍內。</p>
+<p>北歐延伸集體授權（ECL，Extended Collective Licensing）與美國機械授權集體管理組織（MLC，Mechanical Licensing Collective）是集體管理的現成形態，授權標的是否涵蓋 AI 訓練，目前未見定論，權利範圍與分配要另設。ECL 移植的障礙：權利碎片化與孤兒作品、代表性與非會員處理。</p>
+<p>Google Books 和解 2011 年被 Chin 法官否決，原因包括：集體機制代未授權權利人處分權利、Rule 23 的代表性與公平性、反壟斷疑慮、司法部反對。</p>
+<p>Bartz 和解同樣有邊界：只涵蓋特定條件的被盜版書籍。圖像創作者目前沒有獲認證的類似集體，Andersen 尚未認證。</p>
+<h3>歸因：從不可行改成待驗證</h3>
+<p>歸因這一環，我修正過說法。早期我寫技術上不可行，準確的表述是尚無公認可靠、可審計的歸因方法，已有商業嘗試，有效性待驗證。STIM 授權強制第三方歸因技術，號稱輸出可追溯到影響它的人類作品、分潤可即時審計。這是否成立，要用實際分配紀錄與申訴處理結果檢驗。我的五條件裡使用可追溯正是靠這個環節支撐，它待驗證，我的方案也待驗證。</p>
+<h3>授權與市場</h3>
+<p>授權管使用與報酬，管不到市場競爭與價格壓力。即使明天所有訓練都完美授權、完美支付報酬，供給暴增照樣可能壓垮接案價格。財產權工具處理不了勞動市場問題。通用型圖庫在供給暴增後處於特別暴露的位置，這是我的觀察。圖庫暴露在兩個壓力下：一是供給端被模型壓價，二是圖庫本身既是權利聚合者又可能成為訓練授權中間層。</p>
+<h2>五、我會怎麼錯：什麼證據會讓我改口</h2>
+<ul>
+<li>歸因：出現可審計、能驗證歸因準確性與實際分配結果的紀錄，我會把目前的待驗證判斷重新評估</li>
+<li>集體機制：退出、非會員報酬或分配透明被證明不可行，或制度可行但代表性不足、報酬過低、分配不透明、對小型創作者不利，我會重新評估正當性</li>
+<li>paw pads：未補圖 0 之前，判準 1 保持待驗證，目前不足以主張該局部已具可確認的作者性；補上可檢查的負對照圖 0 後，負對照亂加、圖 3 仍對得上圖 2，我把局部作者性改成初步主張；負對照也出現同樣位置，維持不主張</li>
+<li>版權：新的成文法或終局判決改變人類表達貢獻的可保護性判斷，我會修正版權主張</li>
+</ul>
+<p>圖 0 的檢驗方法，檢驗時應事先定義：同一張底圖、同一模型與版本、同一提示詞，兩個條件做重複試驗，事先定義命中標準，保留截圖、時間戳與設定。Cheese 的登記關鍵是錄屏流程影片。本文尚未提供圖 0、次數與量化數據，不編造 N 次中有 X 次的數字。</p>
+<p>算數的證據還是那幾樣：授權案、分配紀錄、申訴結果、版本紀錄、圖 1 到圖 3 的對照、成文法與終局判決。本文訴訟進度統一標到 2026 年 11 月 24 日。本文以此日期為準，之後不保證更新。</p>
+<p>回到開頭：那句一文不值是否定價值，不是否定創作決策可被檢驗。本文只處理後者，paw pads 的證據也還不足以讓我主張局部作者性。</p>
+<p>這篇的文字也是多模型協助，我修改定稿，但寫作流程的修改紀錄未公開，讀者只能就文本檢驗論證，不就寫作流程檢驗作者性。文字以論證本身為檢驗對象，圖片以視覺表達痕跡為檢驗對象，檢驗對象不同，因此寫作流程未公開不影響本文的論證檢驗。</p>
+<h2>參考來源</h2>
+<ul>
+<li>美國著作權局《Copyright and Artificial Intelligence, Part 2: Copyrightability》，2025 年 1 月 29 日</li>
+<li>美國著作權局《Copyright and Artificial Intelligence, Part 3: Generative AI Training》預發版，2025 年 5 月 9 日</li>
+<li>美國著作權局 Invoke《A Single Piece of American Cheese》登記，2025 年 1 月複審後</li>
+<li>美國 Thaler 案，最高法院拒絕受理（cert denied），2026 年 3 月 2 日，案號 25-449，<a href="https://www.supremecourt.gov/docket/docketfiles/html/public/25-449.html">https://www.supremecourt.gov/docket/docketfiles/html/public/25-449.html</a></li>
+<li>Bartz v. Anthropic，和解最終批准，2026 年 7 月 20 日，<a href="https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.680.0_5.pdf">https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.680.0_5.pdf</a></li>
+<li>Kadrey v. Meta，2025 年 6 月 25 日</li>
+<li>Disney / 環球 / 華納 v. Midjourney，2025 年 6 月、9 月起訴，華納案 2025 年 11 月併入；證據開示：治安法官 Richlin，2026 年 6 月 15 日；Midjourney 聲請覆核，2026 年 6 月 29 日，聽證排在 11 月 23 日，截至 11 月 24 日未見覆核裁定</li>
+<li>Getty v. Stability，英國一審，2025 年 11 月 4 日；上訴審 11 月 11 日至 12 日在倫敦開庭，書面判決保留，預計 2027 年春夏</li>
+<li>Getty 與 OpenAI 顯示合作，2026 年 6 月 21 日（美東時間），<a href="https://newsroom.gettyimages.com/en/getty-images/getty-images-announces-display-partnership-with-openai">https://newsroom.gettyimages.com/en/getty-images/getty-images-announces-display-partnership-with-openai</a></li>
+<li>GEMA v. OpenAI，慕尼黑地方法院（LG München I），案號 42 O 14139/24，2025 年 11 月 11 日，判決未確定</li>
+<li>GEMA v. Suno，案號 42 O 763/25，同院，2026 年 7 月 31 日</li>
+<li>Andersen v. Stability，案號 3:23-cv-00201（N.D. Cal.），2023 年起訴，審理中</li>
+<li>Sony Music Publishing 等 v. Anthropic，2026 年 8 月 28 日，加州北區起訴，截至 11 月 24 日未見判決</li>
+<li>英國政府聲明，2026 年 3 月 18 日：<a href="https://questions-statements.parliament.uk/written-statements/1892311">https://questions-statements.parliament.uk/written-statements/1892311</a></li>
+<li>英國政府報告《Report on Copyright and Artificial Intelligence》：<a href="https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence/report-on-copyright-and-artificial-intelligence">https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence/report-on-copyright-and-artificial-intelligence</a></li>
+<li>Like Company 案，案號 C-250/25，歐盟法院法務官意見書，2026 年 11 月 3 日，<a href="https://curia.europa.eu/site/jcms/p1_1000088855">https://curia.europa.eu/site/jcms/p1_1000088855</a>；意見書評論（評論，不是原文）：<a href="https://legalblogs.wolterskluwer.com/copyright-blog/first-reflections-on-ag-szpunars-opinion-in-like-company/">https://legalblogs.wolterskluwer.com/copyright-blog/first-reflections-on-ag-szpunars-opinion-in-like-company/</a></li>
+<li>Kneschke v. LAION，案號 5 U 104/24（BGH I ZR 281/25），漢堡高等法院，2025 年 12 月 10 日；聯邦最高法院 2026 年 9 月 3 日開庭，宣示期日排在 12 月 17 日，本文 11 月 24 日截止日時尚未到來</li>
+<li>STIM 集體 AI 音樂授權，2025 年 9 月，試辦專案，僅含明確逐件同意的有限作品，合作方 Songfox 與 Sureel；2026 年 6 月 1 日起設 AI 權利類別，仍需逐件同意</li>
+<li>VG Bild-Kunst AI 訓練權利保留聲明，2024 年 7 月會員大會修改管理合約，2025 年 4 月時尚無 AI 訓練授權費率，之後狀態不在本文引用範圍內</li>
+<li>歐洲議會決議 2025/2058(INI)，2026 年 3 月 10 日通過，邀請執委會促成自願性、按部門的集體授權，決議不具拘束力</li>
+<li>Shutterstock 授權與貢獻者基金</li>
+<li>台灣智慧財產局《生成式人工智慧著作權指引》初稿公聽會，2026 年 7 月 20 日；11 月 18 日立法院答詢表示預計年底提出，截至 11 月 24 日尚未見正式公告</li>
+<li>台灣智慧財產局電子郵件函釋 1151028、1141017b，以智慧財產局公開資料為準</li>
+<li>數發部與文化部、智慧局交流會內容，2026 年 10 月 22 日公布，交流會為 10 月 16 日，<a href="https://www.ithome.com.tw/news/179931">https://www.ithome.com.tw/news/179931</a></li>
+<li>杜象《噴泉》，1917 年；作者歸屬有爭議，見正文註</li>
+<li>Sol LeWitt 牆畫指令</li>
+<li>Burrow-Giles v. Sarony，111 U.S. 53，1884 年</li>
+<li>Li v. Liu，北京互聯網法院（2023）京0491民初11279號，2023 年 11 月 27 日</li>
+<li>Google Books 案，Authors Guild v. Google，770 F. Supp. 2d 666（S.D.N.Y. 2011）</li>
+<li>日本著作權法第 30 條之 4</li>
+<li>Allen v. Perlmutter，案號 1:24-cv-02665，原告 2026 年 2 月 27 日提交回覆兼反對交叉動議書狀，截至本文定稿，我未查得判決</li>
+<li>德國慕尼黑區法院 logo 案（AG München），案號 142 C 9786/25，2026 年 2 月 13 日，<a href="https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2026-N-1513">https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2026-N-1513</a>；法蘭克福地方法院歌詞案（LG Frankfurt），案號 2-06 O 401/25，2025 年 12 月 17 日，假處分程序，高等法院（OLG Frankfurt）11 U 2/26 大致維持；德國案整理 <a href="https://www.morganlewis.com/de/pubs/2026/06/ai-and-copyright-judicial-landscape-in-germany">https://www.morganlewis.com/de/pubs/2026/06/ai-and-copyright-judicial-landscape-in-germany</a></li>
+<li>台灣著作權法第 3 條第 1 項第 2 款、第 7 條、第 10 條、第 10-1 條；智慧財產局《生成式人工智慧著作權指引》初稿；8 月報導 <a href="https://www.ctee.com.tw/news/20260805701974-430503">https://www.ctee.com.tw/news/20260805701974-430503</a></li>
+<li>歐盟數位單一市場指令第 4 條；歐盟 AI 法第 53 條；歐盟通用目的 AI 行為準則版權章</li>
+<li>其餘未附連結的案件，案號與判決書以正文所述為準</li>
+</ul>
+</article>
+<footer class="site-footer">Kokko　·　2026-12-01</footer>
+</body>
+</html>

@@ -1,0 +1,6 @@
+source_essay.txt
+blogger_ai_art_body.html
+build_site.py
+__pycache__/
+*.pyc
+.DS_Store
