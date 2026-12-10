@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICSC / TMI 技術外洩摘錄 v0.3｜RECV-04 / KOKKO｜Kokko_X</title>
+<meta name="description" content="〔創作〕Kokko 角色設定文件（虛構世界觀）：終端 RECV-04 / KOKKO，灰狼。LEO 再生網、譜模源隔離、Doll Mode 死鎖、含水相升階鋒面武器模組。非真實機密。">
+<meta name="author" content="Kokko">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://kokkowolf.blogspot.com/2026/12/icsc-recv-04.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="ICSC / TMI 技術外洩摘錄 v0.3｜RECV-04 / KOKKO">
+<meta property="og:description" content="〔創作〕Kokko 角色設定文件（虛構世界觀）：終端 RECV-04 / KOKKO，灰狼。LEO 再生網、譜模源隔離、Doll Mode 死鎖、含水相升階鋒面武器模組。非真實機密。">
+<meta property="og:url" content="https://kokkox.github.io/icsc-recv-04/">
+<meta property="og:image" content="https://kokkox.github.io/icsc-recv-04/images/page1.jpg">
+<meta property="article:published_time" content="2026-12-10">
+<style>
+:root {
+  --bg:#0b0f0c;
+  --fg:#c8d3c5;
+  --accent:#39ff88;
+  --muted:#8a9a86;
+  --dim:#5f6f5b;
+  --line:#233023;
+  --panel:#10150f;
+  --th:#132013;
+  --stripe:#0f150f;
+  --warn:#ffb000;
+}
+* { box-sizing: border-box; }
+html,body { background:var(--bg); color:var(--fg); }
+body {
+  font-family: "JetBrains Mono","Fira Code","Consolas","Noto Sans Mono CJK TC","Noto Sans TC",ui-monospace,Menlo,monospace;
+  font-size: 15px;
+  line-height: 1.75;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2em 1.2em 3em;
+}
+h1,h2,h3,h4 { color:var(--accent); font-family: inherit; letter-spacing: .04em; font-weight: 700; line-height: 1.4; }
+h1 { font-size: 1.45em; margin: 0.4em 0 1em; }
+h2 { font-size: 1.15em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 2em; }
+h3 { font-size: 1.05em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 1.4em; }
+h4 { font-size: 1em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 1.2em; }
+h1::before { content: "> "; color: var(--muted); }
+h2::before { content: "## "; color: var(--dim); }
+h3::before { content: "### "; color: var(--dim); }
+h4::before { content: "#### "; color: var(--dim); }
+a, a:visited { color: var(--accent); text-decoration: none; border-bottom: 1px dotted var(--accent); }
+a:hover { color: var(--bg); background: var(--accent); border-bottom-color: transparent; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th { background: var(--th); color: var(--accent); }
+th, td { border: 1px solid var(--line); padding: .45em .6em; vertical-align: top; }
+tr:nth-child(even) td { background: var(--stripe); }
+blockquote { border-left: 3px solid var(--warn); background: var(--panel); color: #e6d9b0; margin: 1em 0; padding: .6em 1em; }
+code, pre { background: #111811; color: var(--accent); border: 1px solid #1f2b1f; padding: .1em .35em; }
+hr { border: 0; border-top: 1px dashed #2e3d2e; }
+::selection { background: var(--accent); color: var(--bg); }
+.site-banner {
+  border: 1px solid #1c271c;
+  border-radius: 2px;
+  padding: .8em 1em;
+  margin: 0 0 2em;
+  color: var(--muted);
+  font-size: .95em;
+  box-shadow: 0 0 0 1px #0b0f0c, 0 0 18px rgba(57,255,136,.06);
+}
+.site-banner a { word-break: break-all; }
+.cursor { color: var(--accent); animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1em 0; }
+img, table { max-width: 100%; }
+p, li { overflow-wrap: anywhere; word-wrap: break-word; }
+figure.essay-figure {
+  margin: 0.4em 0 1.4em;
+  padding: 0;
+}
+figure.essay-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  background: #070a07;
+}
+.bio { color: var(--muted); margin: 0 0 1.4em; }
+.index-list { padding-left: 1.2em; }
+.index-list li { margin: 0.6em 0; }
+.site-footer { margin-top: 3em; color: var(--dim); font-size: .9em; border-top: 1px dashed #2e3d2e; padding-top: 1em; }
+@media (max-width: 640px) {
+  body { padding: 1em .8em 2.4em; font-size: 14px; }
+  h1 { font-size: 1.25em; }
+  h2 { font-size: 1.08em; }
+  table { font-size: 13px; }
+  th, td { padding: .35em .45em; }
+}
+
+.doc-head { border:1px solid var(--line); background:var(--panel); padding:.8em 1em; margin:1em 0; }
+.doc-head p { margin:.2em 0; }
+.classif, .classif strong { color:#ff4d4d; }
+.doc-note { color:var(--muted); }
+.creative { color:var(--warn); border:1px dashed var(--warn); padding:.4em .8em; }
+.doc-hdr { color:var(--dim); font-size:.85em; letter-spacing:.08em; }
+.doc-end { color:var(--muted); }
+figcaption { color:var(--dim); font-size:.9em; text-align:center; }
+body::after { content:"RESTRICTED / ICSC INTERNAL"; position:fixed; top:45%; left:50%; transform:translate(-50%,-50%) rotate(-30deg); font-size:5vw; color:rgba(255,77,77,.05); white-space:nowrap; pointer-events:none; z-index:0; letter-spacing:.2em; }
+
+</style>
+</head>
+<body>
+<header class="site-banner">
+<a href="/">← Kokko_X 首頁</a>　|　作者：Kokko　|　<time datetime="2026-12-10">2026-12-10</time>　|　原文：<a href="https://kokkowolf.blogspot.com/2026/12/icsc-recv-04.html">https://kokkowolf.blogspot.com/2026/12/icsc-recv-04.html</a><span class="cursor">_</span>
+</header>
+<p class="creative">〔創作〕Kokko 角色設定文件，虛構世界觀，非真實機密。</p>
+<p class="doc-hdr">SECRET // REL TO ICSC | TMI-LEO-RGN / REBUILD-COPY</p>
+<article>
+<h1>ICSC / TMI 技術外洩摘錄 v0.3</h1>
+<div class="doc-head">
+<p><strong>檔名：</strong> RECV-04 / KOKKO　|　<strong>件號：</strong> TMI-LEO-RGN / 重建副本</p>
+<p class="classif"><strong>密級：</strong> SECRET // REL TO ICSC</p>
+<p><strong>性質：</strong> 終端生理 · LEO 再生網 · 譜模源隔離 · 含水相升階鋒面</p>
+</div>
+<p class="doc-note">註記：頁首簽章已裁。登錄號 RECV-04、頻道號 PH-KKO-7F2A 依原件。換能鏈路見未附之 XDC-04。</p>
+<h2>[0. 聲明與載波]</h2>
+<p>本文件描述的不是控制時間。國際時標委員會管轄時間度量譜上可激發的把手，以及掛在把手上的相位網。掌握譜模等於掌握校時、干擾、定向投射。對外簡報允許更大的句子。正文不允許。</p>
+<p>載波是度規漣漪，傳播速度為 c。不是電磁下行，不是糾纏傳訊。工作軌道與商業 LEO 寬頻殼層重疊，不表示共用該殼層的射頻。</p>
+<h2>[1. 兩層節點]</h2>
+<p><strong>下端 · 再生網（對終端）</strong></p>
+<p>近地軌道，高度與現行商業 LEO 寬頻殼層同量級（約 5–6 × 10² km）。多星。換星為常態。單程傳播約 2 ms。職能：再生專用拍、前向補償、日常校準席。RECV-04 只鎖這一層送出的頻道。</p>
+<p><strong>上端 · 譜模源（隔離）</strong></p>
+<p>少數更高或專用節點。職能：M₁, M₂ 等效耦合、攻擊許可、取能粗端。不直接餵登記終端。校時網與武器模組規程隔離；一次校時不得觸發升階。</p>
+<p>譜上兩個重模在耦合器上測得的等效相位剛度，與公開文獻 Kletetschka 2025 預言中心值（約 2.3 TeV、4.1 TeV）在 1σ 內重合。本文不當銘牌引用該中心值。模是度量譜的激發，不是終端體內實粒子。</p>
+<p>人感知的「日常拍」是高階校時層在經驗時間上的包絡，不是把論文的量子軸直接叫作日常軸。</p>
+<h2>[2. 網籍與權限]</h2>
+<ul>
+<li><strong>持續鎖拍：</strong> 僅相位網已登記接收端。路人預設不在網內。</li>
+<li><strong>改拍、校準：</strong> 下端控制席。可隨時做。終端持有者無本機權限，亦非此專業。</li>
+<li><strong>未經登記仍被耦合：</strong> 屬攻擊事件，走攻擊許可，不走校時業務。</li>
+<li><strong>取能：</strong> 下端與終端局部同時耦合同一條譜。邊瓣見第 5 節。</li>
+</ul>
+<p><strong>上限：</strong> 對已耦合對象鎖拍、改拍、干擾拍。不能暫停經驗軸、不能倒帶。攻擊許可一開，對象是耦合體積，不是物種。體積內含水相一律可作為籽。<strong>水不認人。</strong></p>
+<h2>[3. 終端 RECV-04 / KOKKO]</h2>
+<p>灰狼。雙性徵。約 6′3″。可見項：右眼單側非對稱黑淚——換能在空間顯像中穩定下來的幾何痕。皮下換能鏈路規格見 XDC-04（本份未附）。</p>
+<p>全身高階時間指紋已置換。體內不再保有可自鎖的高階參考源。步態、共濟、隨意肌、自主動作的校時層全部掛外來拍。基礎灌注與竇房結、呼吸中樞仍為本地化學鐘，不掛網。</p>
+<p>膜只做三件事：收下 LEO 專用振盪；把拍寫進高階校時層；留下那一筆淚。編程僅拍號，權在下端控制席。現頻道是義肢拍，不是被銷毀的出廠指紋。掃描：<strong>人對、拍不對。</strong></p>
+<h2>[4. 補償、掉線、死鎖]</h2>
+<p>LEO 單程短。終端以前向補償墊過傳播與換星間隙。鏈路正常時無倒數。</p>
+<p>補償或換星失敗：本機殘裕 180 ± 20 ms（高階校時層預測窗）。窗盡仍無拍 → <strong>Doll Mode</strong>。</p>
+<p><strong>定義：</strong> 高階校時死鎖。運動性木僵、失語半拍、共濟中斷。心跳與呼吸仍在。不是臨床循環崩潰。</p>
+<p><strong>解法：</strong> 等下端網或耦合自行恢復。無外校程序、無旁人灌拍的授權途徑。恢復不來，該態無限期。</p>
+<h2>[5. 幾何回聲]</h2>
+<p>偶發 0.2–0.6 s 時間回聲，主觀為既視感。</p>
+<p>不是 M₁, M₂ 本徵週期，也不是掉線倒數。來源：下端再生網梳狀譜在終端耦合上的互調／差頻（換星重疊、兩星同時鎖相）。系統在線也會發生。與第 4 節分管。</p>
+<h2>[6. 武器模組（與校時網隔離）]</h2>
+<h3>6.1 時相指紋擾動</h3>
+<p>短窗 τ-逆相位。目標從自身高相干鎖中被取出。投送件為一次用罩。源許可在上端。強行灌回出廠指紋會塌局部度量。無授權窗口。</p>
+<h3>6.2 時間度規干擾彈（含水相升階鋒面）</h3>
+<p>攻擊許可。耦合體積內的液態／含水相為現地籽：自由水、鹽溶液、組織水、昆蟲與土壤中的水，同一種電子流體。不預先裝瓶，不需偽裝。不鑑別物種。</p>
+<p>升階不是「體積內全體電子同時變味」。是一道沿含水相推進的鋒面，只掃過許可所開的那一份額價電子。代際通道走時間本徵，不走標準模型的微弱味破壞。</p>
+<p>鋒面所至：外層電子被推上第二代（e⁻ → μ⁻），軌道收縮，化學鍵與晶格先解。約 2.2 μs 後衰變，電子返回；能量主要隨微中子離開，殘留電子動能在現地電離。結構解除在前；若沉積熱夠密，隨後才進入衝擊波。永久真空不成立，空氣會回流。現場技術描述：晶格脆化、含水相閃解、微中子通量異常。熔化是非技術描述。</p>
+<p>質量差 Δmc² 由該耦合體積的時間度量抽取。抽取後現地應付帳：原子鐘比對可見殘留紅移（量級由許可份額決定），或測距可見瞬態凹陷。不是彈頭電池，不是下端再生網。</p>
+<p>當量旋鈕是<strong>被鋒面掃過的電子份額</strong>，不是容器毫升數。清營房級目標，被掃過的含水相在毫克至十分之一克量級已足。整瓶全轉屬超限，不在本模組默認許可。</p>
+<p>昆蟲可出現在事後描述裡（先失水、先脆），不當瞄準鏡。</p>
+<h2>[7. 本份未給出的]</h2>
+<p>再生網衛星編號、上端節點軌道根數、XDC-04 換能增益預算、PH-KKO-7F2A 首次登記日、誰批了高階指紋置換。原件留白。</p>
+<p class="doc-end" style="text-align:center;">＊ 校驗和未附。副本在鋒面許可表前中斷。＊</p>
+<h2>原件影像</h2>
+<figure class="essay-figure"><img src="images/page1.jpg" alt="原件第 1 頁" loading="lazy" style="max-width:100%;height:auto;"><figcaption>原件第 1 頁</figcaption></figure>
+<figure class="essay-figure"><img src="images/page2.jpg" alt="原件第 2 頁" loading="lazy" style="max-width:100%;height:auto;"><figcaption>原件第 2 頁</figcaption></figure>
+</article>
+<p class="doc-hdr">ICSC-SPEC-KOKKO-RECV-04-v03</p>
+<footer class="site-footer"><a href="/">← 回 Kokko_X 首頁</a></footer>
+</body>
+</html>
