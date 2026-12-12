@@ -91,7 +91,7 @@ page = f"""<!DOCTYPE html>
 <meta name="twitter:image" content="{imgs_abs[0]}">
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=2)}
-<\/script>
+</script>
 <style>
 {CSS}
 {EXTRA}
