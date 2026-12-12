@@ -12,6 +12,7 @@ Factual writing (incident reports and essays) and fictional character worldbuild
 - [Wildpolis AI Boards: How a 15-0 Vote Created Two AI Boards — English Edition v6 (GitHub Pages)](https://kokkox.github.io/wildpolis-ai-board-report/en/): Annotated English edition (v6, 12 December 2026) of the Wildpolis (野性城邦) AI-board incident report; factual, with 〔Public〕 / 〔Author〕 / 〔Analysis〕 source tags.
 - [Wildpolis AI Boards English Edition — Markdown source (en/report.md)](https://kokkox.github.io/wildpolis-ai-board-report/en/report.md): Plain Markdown source of the English edition.
 - [Wildpolis AI Boards English Edition — Blogger original (canonical)](https://kokkowolf.blogspot.com/2026/12/wildpolis-ai-boards-en.html): Canonical Blogger original of the English edition.
+- [Wildpolis AI Boards English Edition — Medium](https://medium.com/@Kokko_X/wildpolis-ai-boards-how-a-15-0-vote-created-two-ai-boards-0836d30f637f): The English edition (v6) as published on Medium; its canonical is the Blogger original.
 - [AI 藝術的四層爭論：價值、作者、版權、正當性 (GitHub Pages)](https://kokkox.github.io/ai-art-four-layers/): Essay separating debates about AI art into four layers: value, authorship, copyright, and legitimacy.
 - [AI 藝術的四層爭論 — Blogger 原文 (canonical)](https://kokkowolf.blogspot.com/2026/12/ai-art-four-layers.html): Canonical original of the AI art essay on Blogger.
 
@@ -25,3 +26,4 @@ Factual writing (incident reports and essays) and fictional character worldbuild
 - [Blogger: Kokko_X](https://kokkowolf.blogspot.com/): Canonical blog.
 - [GitHub: kokkoX](https://github.com/kokkoX): GitHub account hosting the Pages mirrors.
 - [X: kokko_x](https://x.com/kokko_x): X (Twitter) account.
+- [Medium: Kokko_X](https://medium.com/@Kokko_X): Medium profile.
