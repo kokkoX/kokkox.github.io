@@ -13,7 +13,6 @@ URL = f"{SITE}/{SLUG}/"
 CANON = sys.argv[1] if len(sys.argv) > 1 else URL
 SRC = Path("/workspace/wildpolis/t1317_page1.html").read_text(encoding="utf-8")
 D = Path("/workspace/kokkox-site") / SLUG
-ORIG = "https://wildpolis.net/viewtopic.php?t=1317"
 TITLE = "乾淨地活著，有風格地說話"
 SUB = "四格狼還是不是同一隻"
 DESC = "四格狼還是不是同一隻：以一隻戴方框眼鏡、黑髮帶、翹尖髮的大灰狼為例，檢視獸臉虛擬頭像量產時，換表情與換風格後身份錨點（眼鏡、髮帶、尖髮）是否仍在；並分開列出圖上看得見的、報告自述的、尚未證明的。"
@@ -49,10 +48,8 @@ def build(img_base):
             out.append(f'<h2>{sm.group(1)}</h2>'); continue
         out.append('<p>' + c.replace('<br>\n', '<br>\n').strip() + '</p>')
     assert imgs == ORDER, imgs
-    out.append('<p class="signoff">KOKKO / УДАР</p>')
     return "\n".join(out)
 
-NOTE = f'原文發表於野性城邦，2026-10-07 13:44（UTC+8）：<a href="{ORIG}">{ORIG}</a>（標題原為「[心得] 乾淨地活著，有風格地說話」）'
 EXTRA = """
 .subtitle { color:var(--muted); margin:-.6em 0 1.2em; }
 figcaption { color:var(--dim); font-size:.9em; text-align:center; }
@@ -66,7 +63,7 @@ ld = {
   "author": {"@type": "Person", "name": "Kokko", "url": f"{SITE}/", "sameAs": ["https://kokkowolf.blogspot.com/", "https://github.com/kokkoX", "https://x.com/kokko_x", "https://medium.com/@Kokko_X"]},
   "datePublished": "2026-10-07T13:44:06+08:00", "dateModified": "2026-12-13",
   "description": DESC, "url": URL, "mainEntityOfPage": CANON, "image": imgs_abs,
-  "isBasedOn": ORIG, "publisher": {"@type": "Person", "name": "Kokko"},
+  "publisher": {"@type": "Person", "name": "Kokko"},
   "keywords": ["AI藝術", "Furry", "虛擬頭像", "生成式AI"],
 }
 page = f"""<!DOCTYPE html>
@@ -109,7 +106,6 @@ Blogger：<a href="https://kokkowolf.blogspot.com/">https://kokkowolf.blogspot.c
 <article>
 <h1>{TITLE}</h1>
 {build("images/")}
-<p class="origin-note">{NOTE}</p>
 </article>
 <footer class="site-footer">Kokko　·　2026-10-07</footer>
 </body>
@@ -117,7 +113,7 @@ Blogger：<a href="https://kokkowolf.blogspot.com/">https://kokkowolf.blogspot.c
 """
 (D).mkdir(exist_ok=True)
 (D / "index.html").write_text(page, encoding="utf-8")
-bb = build(URL + "images/") + f'\n<p style="opacity:.8;">{NOTE}</p>\n<p>GitHub 鏡像：<a href="{URL}">{URL}</a></p>\n'
+bb = build(URL + "images/") + f'\n<p>GitHub 鏡像：<a href="{URL}">{URL}</a></p>\n'
 bb = bb.replace('<p class="subtitle">', '<p style="opacity:.8;">').replace('<p class="signoff">', '<p style="letter-spacing:.08em;">')
 bb = bb.replace('<figcaption>', '<figcaption style="text-align:center;opacity:.7;font-size:.9em;">')
 Path("/workspace/wildpolis/t1317_blogger.html").write_text(bb, encoding="utf-8")
