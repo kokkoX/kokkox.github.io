@@ -26,7 +26,7 @@ ORDER = list(IMG.values())
 
 m = re.search(r'<div class="content">(.*?)</div>\s*(?=<div class="app_list_thanks|\s*<div id="sig)', SRC, re.S)
 content = m.group(1)
-content = content.replace('<strong class="text-strong">', '<strong>').replace('<em class="text-italics">', '<em>').replace('根據Kokko', '根據 Kokko')
+content = content.replace('<strong class="text-strong">', '<strong>').replace('<em class="text-italics">', '<em>').replace('根據Kokko', '根據 Kokko_X')
 chunks = [c.strip() for c in re.split(r'(?:<br>\s*){2,}', content) if c.strip()]
 chunks = [re.sub(r'^(?:<br>\s*)+|(?:\s*<br>)+$', '', c).strip() for c in chunks]
 
@@ -60,10 +60,10 @@ imgs_abs = [f"{URL}images/{n}" for n in ORDER]
 ld = {
   "@context": "https://schema.org", "@type": "Article", "headline": TITLE, "alternativeHeadline": SUB,
   "inLanguage": "zh-Hant",
-  "author": {"@type": "Person", "name": "Kokko", "url": f"{SITE}/", "sameAs": ["https://kokkowolf.blogspot.com/", "https://github.com/kokkoX", "https://x.com/kokko_x", "https://medium.com/@Kokko_X"]},
+  "author": {"@type": "Person", "name": "Kokko_X", "url": f"{SITE}/", "sameAs": ["https://kokkowolf.blogspot.com/", "https://github.com/kokkoX", "https://x.com/kokko_x", "https://medium.com/@Kokko_X"]},
   "datePublished": "2026-12-13", "dateModified": "2026-12-13",
   "description": DESC, "url": URL, "mainEntityOfPage": CANON, "image": imgs_abs,
-  "publisher": {"@type": "Person", "name": "Kokko"},
+  "publisher": {"@type": "Person", "name": "Kokko_X"},
   "keywords": ["AI藝術", "Furry", "虛擬頭像", "生成式AI"],
 }
 page = f"""<!DOCTYPE html>
@@ -73,7 +73,7 @@ page = f"""<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{TITLE}</title>
 <meta name="description" content="{DESC}">
-<meta name="author" content="Kokko">
+<meta name="author" content="Kokko_X">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="googlebot" content="index, follow, max-snippet:-1">
 <link rel="canonical" href="{CANON}">
@@ -84,7 +84,7 @@ page = f"""<!DOCTYPE html>
 <meta property="og:url" content="{URL}">
 <meta property="og:image" content="{imgs_abs[0]}">
 <meta property="article:published_time" content="2026-12-13">
-<meta property="article:author" content="Kokko">
+<meta property="article:author" content="Kokko_X">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{TITLE}">
 <meta name="twitter:description" content="{DESC}">
@@ -107,7 +107,7 @@ Blogger：<a href="https://kokkowolf.blogspot.com/">https://kokkowolf.blogspot.c
 <h1>{TITLE}</h1>
 {build("images/")}
 </article>
-<footer class="site-footer">Kokko　·　2026-12-13</footer>
+<footer class="site-footer">Kokko_X　·　2026-12-13</footer>
 </body>
 </html>
 """
