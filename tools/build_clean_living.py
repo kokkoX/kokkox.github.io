@@ -26,7 +26,7 @@ ORDER = list(IMG.values())
 
 m = re.search(r'<div class="content">(.*?)</div>\s*(?=<div class="app_list_thanks|\s*<div id="sig)', SRC, re.S)
 content = m.group(1)
-content = content.replace('<strong class="text-strong">', '<strong>').replace('<em class="text-italics">', '<em>')
+content = content.replace('<strong class="text-strong">', '<strong>').replace('<em class="text-italics">', '<em>').replace('根據Kokko', '根據 Kokko')
 chunks = [c.strip() for c in re.split(r'(?:<br>\s*){2,}', content) if c.strip()]
 chunks = [re.sub(r'^(?:<br>\s*)+|(?:\s*<br>)+$', '', c).strip() for c in chunks]
 
