@@ -16,6 +16,8 @@ Factual writing (incident reports and essays) and fictional character worldbuild
 - [AI 藝術的四層爭論：價值、作者、版權、正當性 (GitHub Pages)](https://kokkox.github.io/ai-art-four-layers/): Essay separating debates about AI art into four layers: value, authorship, copyright, and legitimacy.
 - [AI 藝術的四層爭論 — Blogger 原文 (canonical)](https://kokkowolf.blogspot.com/2026/12/ai-art-four-layers.html): Canonical original of the AI art essay on Blogger.
 
+- [乾淨地活著，有風格地說話：四格狼還是不是同一隻 (GitHub Pages)](https://kokkox.github.io/clean-living-styled-speaking/): Essay (originally posted 2026-10-07 on wildpolis.net) on whether a furry wolf avatar stays the same identity across expressions and styles in generative avatar mass production; separates what the images show, what the report self-claims, and what is unproven.
+
 ## Fiction / Worldbuilding
 
 - [ICSC / TMI 技術外洩摘錄 v0.3｜RECV-04 / KOKKO (GitHub Pages)](https://kokkox.github.io/icsc-recv-04/): 〔創作〕 Fictional character specification (RECV-04 / KOKKO) from Kokko's fictional worldbuilding; not a real document, leak, or classified material.
