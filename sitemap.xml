@@ -24,4 +24,8 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://kokkox.github.io/furliner-myomesh/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
 </urlset>
