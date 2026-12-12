@@ -61,7 +61,7 @@ ld = {
   "@context": "https://schema.org", "@type": "Article", "headline": TITLE, "alternativeHeadline": SUB,
   "inLanguage": "zh-Hant",
   "author": {"@type": "Person", "name": "Kokko", "url": f"{SITE}/", "sameAs": ["https://kokkowolf.blogspot.com/", "https://github.com/kokkoX", "https://x.com/kokko_x", "https://medium.com/@Kokko_X"]},
-  "datePublished": "2026-10-07T13:44:06+08:00", "dateModified": "2026-12-13",
+  "datePublished": "2026-12-13", "dateModified": "2026-12-13",
   "description": DESC, "url": URL, "mainEntityOfPage": CANON, "image": imgs_abs,
   "publisher": {"@type": "Person", "name": "Kokko"},
   "keywords": ["AI藝術", "Furry", "虛擬頭像", "生成式AI"],
@@ -83,7 +83,7 @@ page = f"""<!DOCTYPE html>
 <meta property="og:description" content="{DESC}">
 <meta property="og:url" content="{URL}">
 <meta property="og:image" content="{imgs_abs[0]}">
-<meta property="article:published_time" content="2026-10-07">
+<meta property="article:published_time" content="2026-12-13">
 <meta property="article:author" content="Kokko">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{TITLE}">
@@ -107,7 +107,7 @@ Blogger：<a href="https://kokkowolf.blogspot.com/">https://kokkowolf.blogspot.c
 <h1>{TITLE}</h1>
 {build("images/")}
 </article>
-<footer class="site-footer">Kokko　·　2026-10-07</footer>
+<footer class="site-footer">Kokko　·　2026-12-13</footer>
 </body>
 </html>
 """
