@@ -9,6 +9,9 @@ Factual writing (incident reports and essays) and fictional character worldbuild
 - [野性城邦 AI 專版設立事件報告：15:0 投票的程序與結構 (GitHub Pages)](https://kokkox.github.io/wildpolis-ai-board-report/): Factual report on the November 2026 AI-board (機巧綴合 / 慾念煉合) vote at the Taiwanese furry forum 野性城邦 (wildpolis.net); 15 yes, 0 no, with no quorum or threshold stated on the public poll page.
 - [野性城邦 AI 專版事件報告 — Markdown 原文 (report.md)](https://kokkox.github.io/wildpolis-ai-board-report/report.md): Plain Markdown source of the same incident report.
 - [野性城邦 AI 專版事件報告 — Blogger 原文 (canonical)](https://kokkowolf.blogspot.com/2026/11/ai-150.html): Canonical original of the incident report on Blogger.
+- [Wildpolis AI Boards: How a 15-0 Vote Created Two AI Boards — English Edition v6 (GitHub Pages)](https://kokkox.github.io/wildpolis-ai-board-report/en/): Annotated English edition (v6, 12 December 2026) of the Wildpolis (野性城邦) AI-board incident report; factual, with 〔Public〕 / 〔Author〕 / 〔Analysis〕 source tags.
+- [Wildpolis AI Boards English Edition — Markdown source (en/report.md)](https://kokkox.github.io/wildpolis-ai-board-report/en/report.md): Plain Markdown source of the English edition.
+- [Wildpolis AI Boards English Edition — Blogger original (canonical)](https://kokkowolf.blogspot.com/2026/12/wildpolis-ai-boards-en.html): Canonical Blogger original of the English edition.
 - [AI 藝術的四層爭論：價值、作者、版權、正當性 (GitHub Pages)](https://kokkox.github.io/ai-art-four-layers/): Essay separating debates about AI art into four layers: value, authorship, copyright, and legitimacy.
 - [AI 藝術的四層爭論 — Blogger 原文 (canonical)](https://kokkowolf.blogspot.com/2026/12/ai-art-four-layers.html): Canonical original of the AI art essay on Blogger.
 
