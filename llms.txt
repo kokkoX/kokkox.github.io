@@ -24,6 +24,25 @@ Factual writing (incident reports and essays) and fictional character worldbuild
 - [ICSC / TMI 技術外洩摘錄 v0.3｜RECV-04 / KOKKO (GitHub Pages)](https://kokkox.github.io/icsc-recv-04/): 〔創作〕 Fictional character specification (RECV-04 / KOKKO) from Kokko's fictional worldbuilding; not a real document, leak, or classified material.
 - [ICSC / TMI 技術外洩摘錄 v0.3 — Blogger 原文 (canonical)](https://kokkowolf.blogspot.com/2026/12/icsc-recv-04.html): 〔創作〕 Canonical Blogger copy of the same fictional character specification.
 
+### ICSC / MES-E series — MES-E飛船｜Kokko世界觀小說系列 (fiction, 17 posts; GitHub Pages mirrors, canonicals on Blogger)
+
+- [MES-E飛船｜Kokko世界觀小說系列（索引） (GitHub Pages)](https://kokkox.github.io/mes-e-index/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-index.html
+- [終端登記摘錄 RECV-04／KOKKO (GitHub Pages)](https://kokkox.github.io/icsc-recv-04-registration/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/icsc-recv-04-registration.html
+- [借日｜RECV-04／Kokko 初登場（前前前傳・主線） (GitHub Pages)](https://kokkox.github.io/mes-e-01-borrowing-the-sun/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-01-borrowing-the-sun.html
+- [便宜（前前傳・主線） (GitHub Pages)](https://kokkox.github.io/mes-e-02-cheap/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-02-cheap.html
+- [MES-E 設計共識稿 v28 完整版 (GitHub Pages)](https://kokkox.github.io/mes-e-v28-consensus/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-v28-consensus.html
+- [容許範圍內（主線） (GitHub Pages)](https://kokkox.github.io/mes-e-04-within-tolerance/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-04-within-tolerance.html
+- [永久降載（主線） (GitHub Pages)](https://kokkox.github.io/mes-e-05-permanent-derating/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-05-permanent-derating.html
+- [七十二小時（主線） (GitHub Pages)](https://kokkox.github.io/mes-e-06-seventy-two-hours/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-06-seventy-two-hours.html
+- [ICSC 艦船工程資料卡｜讀者導讀版 v1.2 (GitHub Pages)](https://kokkox.github.io/mes-e-reader-card-v1-2/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-reader-card-v1-2.html
+- [MES-E-01｜TAV 種子船設定圖 (GitHub Pages)](https://kokkox.github.io/mes-e-01-ship-diagram/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-01-ship-diagram.html
+- [Kokko 角色故事卡 v3.5 (GitHub Pages)](https://kokkox.github.io/mes-e-kokko-story-card/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-kokko-story-card.html
+- [生日不在校時範圍內（番外） (GitHub Pages)](https://kokkox.github.io/mes-e-07-birthday-outside-calibration/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-07-birthday-outside-calibration.html
+- [備件清點（番外） (GitHub Pages)](https://kokkox.github.io/mes-e-08-spares-inventory/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-08-spares-inventory.html
+- [冷知識庫（番外） (GitHub Pages)](https://kokkox.github.io/mes-e-09-cold-knowledge-base/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-09-cold-knowledge-base.html
+- [抵達協議（主線） (GitHub Pages)](https://kokkox.github.io/mes-e-10-arrival-protocol/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-10-arrival-protocol.html
+- [待評估（前傳・主線） (GitHub Pages)](https://kokkox.github.io/mes-e-11-pending-evaluation/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-11-pending-evaluation.html
+
 ## Profiles
 
 - [Blogger: Kokko_X](https://kokkowolf.blogspot.com/): Canonical blog.

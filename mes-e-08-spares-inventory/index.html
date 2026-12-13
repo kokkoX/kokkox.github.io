@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>備件清點（番外）</title>
+<meta name="description" content="任務第 355 年，Kokko 以審計記錄員身分跟隨兩名技師盤點深層備件庫，裡面混著太陽系原廠件、艦內自產件與事故回收件。首次啟用的新型掃描儀，從一塊低溫封存的模塊裡讀出了一段沒有任何審批紀錄的程式，眾人得決定這段來歷不明的代碼該怎麼處置。和《永久降載》的事件有關，但可以獨立閱讀。">
+<meta name="author" content="Kokko_X">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="googlebot" content="index, follow, max-snippet:-1">
+<link rel="canonical" href="https://kokkowolf.blogspot.com/2026/12/mes-e-08-spares-inventory.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="備件清點（番外）">
+<meta property="og:description" content="任務第 355 年，Kokko 以審計記錄員身分跟隨兩名技師盤點深層備件庫，裡面混著太陽系原廠件、艦內自產件與事故回收件。首次啟用的新型掃描儀，從一塊低溫封存的模塊裡讀出了一段沒有任何審批紀錄的程式，眾人得決定這段來歷不明的代碼該怎麼處置。和《永久降載》的事件有關，但可以獨立閱讀。">
+<meta property="og:url" content="https://kokkox.github.io/mes-e-08-spares-inventory/">
+<meta property="article:published_time" content="2026-12-13">
+<meta property="article:author" content="Kokko_X">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="備件清點（番外）">
+<meta name="twitter:description" content="任務第 355 年，Kokko 以審計記錄員身分跟隨兩名技師盤點深層備件庫，裡面混著太陽系原廠件、艦內自產件與事故回收件。首次啟用的新型掃描儀，從一塊低溫封存的模塊裡讀出了一段沒有任何審批紀錄的程式，眾人得決定這段來歷不明的代碼該怎麼處置。和《永久降載》的事件有關，但可以獨立閱讀。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "備件清點（番外）",
+  "inLanguage": "zh-Hant",
+  "author": {
+    "@type": "Person",
+    "name": "Kokko_X",
+    "url": "https://kokkox.github.io/",
+    "sameAs": [
+      "https://kokkowolf.blogspot.com/",
+      "https://github.com/kokkoX",
+      "https://x.com/kokko_x",
+      "https://medium.com/@Kokko_X"
+    ]
+  },
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "description": "任務第 355 年，Kokko 以審計記錄員身分跟隨兩名技師盤點深層備件庫，裡面混著太陽系原廠件、艦內自產件與事故回收件。首次啟用的新型掃描儀，從一塊低溫封存的模塊裡讀出了一段沒有任何審批紀錄的程式，眾人得決定這段來歷不明的代碼該怎麼處置。和《永久降載》的事件有關，但可以獨立閱讀。",
+  "url": "https://kokkox.github.io/mes-e-08-spares-inventory/",
+  "mainEntityOfPage": "https://kokkowolf.blogspot.com/2026/12/mes-e-08-spares-inventory.html",
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "MES-E飛船｜Kokko世界觀小說系列",
+    "url": "https://kokkox.github.io/mes-e-index/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Kokko_X"
+  },
+  "keywords": [
+    "ICSC",
+    "MES-E",
+    "小說",
+    "番外"
+  ]
+}
+<\/script>
+<style>
+:root {
+  --bg:#0b0f0c;
+  --fg:#c8d3c5;
+  --accent:#39ff88;
+  --muted:#8a9a86;
+  --dim:#5f6f5b;
+  --line:#233023;
+  --panel:#10150f;
+  --th:#132013;
+  --stripe:#0f150f;
+  --warn:#ffb000;
+}
+* { box-sizing: border-box; }
+html,body { background:var(--bg); color:var(--fg); }
+body {
+  font-family: "JetBrains Mono","Fira Code","Consolas","Noto Sans Mono CJK TC","Noto Sans TC",ui-monospace,Menlo,monospace;
+  font-size: 15px;
+  line-height: 1.75;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2em 1.2em 3em;
+}
+h1,h2,h3,h4 { color:var(--accent); font-family: inherit; letter-spacing: .04em; font-weight: 700; line-height: 1.4; }
+h1 { font-size: 1.45em; margin: 0.4em 0 1em; }
+h2 { font-size: 1.15em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 2em; }
+h3 { font-size: 1.05em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 1.4em; }
+h4 { font-size: 1em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 1.2em; }
+h1::before { content: "> "; color: var(--muted); }
+h2::before { content: "## "; color: var(--dim); }
+h3::before { content: "### "; color: var(--dim); }
+h4::before { content: "#### "; color: var(--dim); }
+a, a:visited { color: var(--accent); text-decoration: none; border-bottom: 1px dotted var(--accent); }
+a:hover { color: var(--bg); background: var(--accent); border-bottom-color: transparent; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th { background: var(--th); color: var(--accent); }
+th, td { border: 1px solid var(--line); padding: .45em .6em; vertical-align: top; }
+tr:nth-child(even) td { background: var(--stripe); }
+blockquote { border-left: 3px solid var(--warn); background: var(--panel); color: #e6d9b0; margin: 1em 0; padding: .6em 1em; }
+code, pre { background: #111811; color: var(--accent); border: 1px solid #1f2b1f; padding: .1em .35em; }
+hr { border: 0; border-top: 1px dashed #2e3d2e; }
+::selection { background: var(--accent); color: var(--bg); }
+.site-banner {
+  border: 1px solid #1c271c;
+  border-radius: 2px;
+  padding: .8em 1em;
+  margin: 0 0 2em;
+  color: var(--muted);
+  font-size: .95em;
+  box-shadow: 0 0 0 1px #0b0f0c, 0 0 18px rgba(57,255,136,.06);
+}
+.site-banner a { word-break: break-all; }
+.cursor { color: var(--accent); animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1em 0; }
+img, table { max-width: 100%; }
+p, li { overflow-wrap: anywhere; word-wrap: break-word; }
+figure.essay-figure {
+  margin: 0.4em 0 1.4em;
+  padding: 0;
+}
+figure.essay-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  background: #070a07;
+}
+.bio { color: var(--muted); margin: 0 0 1.4em; }
+.index-list { padding-left: 1.2em; }
+.index-list li { margin: 0.6em 0; }
+.site-footer { margin-top: 3em; color: var(--dim); font-size: .9em; border-top: 1px dashed #2e3d2e; padding-top: 1em; }
+@media (max-width: 640px) {
+  body { padding: 1em .8em 2.4em; font-size: 14px; }
+  h1 { font-size: 1.25em; }
+  h2 { font-size: 1.08em; }
+  table { font-size: 13px; }
+  th, td { padding: .35em .45em; }
+}
+</style>
+</head>
+<body>
+<header class="site-banner">
+<a href="/">Kokko_X</a>　·　系列：<a href="/mes-e-index/">MES-E飛船｜Kokko世界觀小說系列</a>　·　本頁供搜尋引擎與語言模型讀取全文。<span class="cursor">_</span><br>
+原文（Blogger）：<a href="https://kokkowolf.blogspot.com/2026/12/mes-e-08-spares-inventory.html">https://kokkowolf.blogspot.com/2026/12/mes-e-08-spares-inventory.html</a>
+</header>
+<article>
+<h1>備件清點（番外）</h1>
+<p><strong>番外｜備件清點</strong></p>
+<p style="font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.7;">
+作者：Kokko_X<br />
+任務年：任務第 355 年<br />
+版本：Pixiv 原發版<br />
+來源：Pixiv 原發 2026-10-22，Blogger 正典版<br />
+系列：<a href="/mes-e-index/">MES-E飛船｜Kokko世界觀小說系列</a>
+</p>
+<p><em>整理說明：番外（檔案線）。任務第 355 年的備件庫盤點。</em></p>
+<div style="border:1px solid #2e5e3a;border-left:4px solid #4caf50;background:rgba(76,175,80,0.08);padding:12px 16px;margin:18px 0;line-height:1.8;">
+<p style="font-family:Consolas,Menlo,monospace;font-size:12px;letter-spacing:2px;color:#7fd88a;margin:0 0 6px 0;">入口摘要</p>
+<p style="margin:0;">任務第 355 年，Kokko 以審計記錄員身分跟隨兩名技師盤點深層備件庫，裡面混著太陽系原廠件、艦內自產件與事故回收件。首次啟用的新型掃描儀，從一塊低溫封存的模塊裡讀出了一段沒有任何審批紀錄的程式，眾人得決定這段來歷不明的代碼該怎麼處置。和《永久降載》的事件有關，但可以獨立閱讀。</p>
+</div>
+<h2>任務第 355 年。太陽舊曆 3 月 17 日。船時 06:12。</h2>
+<p>終端亮起。一條排程通知。</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[行政與工時系統]
+任務指派：年度備件庫盤點跟崗審計。
+執行日：本日。
+地點：低熱輻射備件庫（工程帶深層，艙段 E-7）。
+跟崗人員：RECV-04。
+職務：審計記錄。
+備註：本次盤點首次使用新一代高靈敏度非侵入掃描設備（驗收編號 NIS-355-01）。</code></pre>
+<p>下方附一段庫存批次備註：</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[庫存概況]
+本庫批次混合以下來源：
+① 太陽系原廠件（封裝完好，材料漂移待評估）
+② 艦內自產件（第 81 年永久降載後部分批次公差放大）
+③ 事故拆解回收件（可檢出殘差烙印）
+禁止直接使用新件標準參數估算壽命。</code></pre>
+<p>再下方：</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[掃描設備備註]
+設備驗收編號：NIS-355-01。
+功能：可讀取並重建未供電模塊的靜態存儲內容。
+本次盤點按新規程將深層低溫儲藏格列入掃描範圍。
+警告：過去設備對低溫封存的靜態存儲有讀取損傷風險。</code></pre>
+<p>禁止對標籤標註「禁止測試」的模塊使用舊型掃描。</p>
+<p>本次使用新型非侵入掃描，無此限制。</p>
+<p>狀態欄：</p>
+<p>外拍狀態：正常。今日校時層無調整。</p>
+<p>Kokko 看完。點擊確認。起身，套上背心，拉鍊拉到喉結下方。拿起記錄板，紙和筆。</p>
+<p>出門。工程帶方向。穿梭車四站。她沒等車，走了過去。</p>
+<h2>船時 06:48。</h2>
+<p>備件庫艙門。工程帶深層，艙段 E-7。</p>
+<p>雙層門。外層隔熱，內層氣密。門框上的標識漆磨損了，字跡還能認。牆面比走廊冷，金屬表面帶走體溫的那種冷。</p>
+<p>門口刷識別碼。門開。</p>
+<p>六排貨架，從地板到三米高的天花板。貨架之間是窄道，剛好容一個人側身通過。燈光偏冷白。</p>
+<p>兩個人已經在裡面了。</p>
+<p>資深技師站在第一排貨架前，手裡拿著便攜終端。毛色偏灰，耳朵上有一個舊的缺口。動作慢而穩，站定後就不太移動。</p>
+<p>年輕技師在第三排貨架後面蹲著，核對標籤。毛色偏深，手指在標籤邊緣輕輕敲。</p>
+<p>Kokko 走進去，在門口旁邊找了一個不擋路的位置。靠牆。沒有椅子。打開記錄板。</p>
+<p>資深技師抬頭看了她一眼。點了一下頭。</p>
+<p>年輕技師也抬頭。「審計的？」</p>
+<p>「嗯。」</p>
+<p>他繼續核對標籤。</p>
+<h2>船時 07:03。</h2>
+<p>盤點開始。</p>
+<p>資深技師從第一排貨架最左端開始。便攜終端連著庫存管理系統，每掃一個標籤，螢幕上跳出一行記錄。</p>
+<p>第一類。太陽系原廠件。</p>
+<p>封裝完好。鋁合金外殼。密封墊圈沒有老化痕跡。標籤上的出廠日期是任務第 0 年之前。</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[庫存條目：SPU-000-4471]
+來源：太陽系原廠。
+入庫時間：任務第 0 年（逃逸前裝載）。
+封裝狀態：完好。
+材料漂移評估：未完成。
+備註：此批次在熱循環歷史中已產生緩慢漂移。</code></pre>
+<p>重新啟動後的耦合效率無法只憑外觀與封裝狀態推定。</p>
+<p>可用性：待評估。</p>
+<p>年輕技師在旁邊記錄。</p>
+<p>「這一排都是原廠件？」</p>
+<p>「前三列是。後面兩列混了自產件。」</p>
+<p>繼續掃。下一個。每一個封裝盒的外觀都完好。標籤下方都印著同一行小字：「材料漂移待評估。禁止直接使用新件標準參數。」</p>
+<h2>船時 07:41。</h2>
+<p>第二類。艦內自產件。</p>
+<p>標籤格式和原廠件不同。字跡偏小。出廠日期從任務第 90 年到第 200 年不等。終端上跳出公差放大的備註：第 81 年永久降載後，精密加工與量測設備受能源與維護配額限制，本批次公差較原廠標準放大。</p>
+<p>年輕技師看著螢幕。「手冊上寫的公差標準，和這裡的不一樣。」</p>
+<p>「手冊是現在的標準。」資深技師說。「那時候的設備不一樣。配額也不一樣。」</p>
+<p>他沒有多解釋，繼續掃。</p>
+<p>年輕技師在終端上記了一筆：公差與現行手冊標準有偏差，需補充驗證。</p>
+<h2>船時 08:22。</h2>
+<p>第三類。事故拆解回收件。</p>
+<p>貨架最深處。燈光更暗。標籤是手寫的，字跡大小不一。有些邊角磨損了。</p>
+<p>資深技師走得更慢了。</p>
+<p>手寫標籤，殘差烙印可檢出。啟用後是否會與現行系統耦合，尚無足夠驗證資料。可用性待定。</p>
+<p>年輕技師的手指在邊緣停了一下。</p>
+<p>「殘差烙印。」</p>
+<p>「嗯。」</p>
+<p>「手冊上寫，殘差烙印的耦合效應無法從靜態檢測中排除。」</p>
+<p>「手冊上寫得對。」</p>
+<p>年輕技師標記：「可用性：待定，需補充驗證報告。」</p>
+<p>資深技師沒有反對。他在風險權重那一欄寫入四個字：</p>
+<p>「總量緊張。」</p>
+<p>年輕技師看了一眼。沒有問。</p>
+<p>繼續。下一個。</p>
+<h2>船時 09:05。</h2>
+<p>貨架第四排中段。一個單獨的儲存格，比其他的小。標籤是金屬刻的。</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[庫存條目：RCV-081-0007]
+來源：第 81 年永久降載後回收。
+原始安裝位置：2 號散熱翼次模塊。
+檢測狀態：合格。
+原始安裝手冊：已遺失。
+備註：無進一步討論紀錄。</code></pre>
+<p>資深技師看了兩秒。</p>
+<p>年輕技師湊過來。「檢測合格。但安裝手冊沒了？」</p>
+<p>「沒了。」</p>
+<p>「那——」</p>
+<p>「繼續。」</p>
+<p>沒有展開討論。年輕技師把這一條記進清單：「合格。安裝手冊缺失。無進一步紀錄。」</p>
+<p>繼續清點。</p>
+<h2>船時 09:47。</h2>
+<p>Kokko 站在門口。記錄板上的字跡整齊。短。批次編號。風險評估。「待定」。「總量緊張」。四十七條待評估項目。</p>
+<p>終端跳出一個提示。</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[系統提示]
+當前掃描批次存在歷史審計記錄。
+審計者識別碼：RECV-04。
+是否調閱？</code></pre>
+<p>她點了一下「顯示摘要」。現行清單在左邊，歷史審計記錄在右邊，並排。</p>
+<p>右邊的視窗裡，團隊簽章欄展開了。幾個識別碼。</p>
+<p>認出其中一個是自己的。</p>
+<p>其餘的識別碼已不在現行值班名冊。</p>
+<p>零件還在，封裝完好，標籤上的字跡沒有變。</p>
+<p>她沒有點開那條歷史紀錄，只讓兩個視窗並排開著。</p>
+<p>低頭，繼續在記錄板上寫。</p>
+<h2>船時 10:15。</h2>
+<p>盤點進入深層低溫儲藏格。</p>
+<p>貨架最後一排。靠牆。溫度更低。牆面有一層薄霜。</p>
+<p>資深技師站在儲藏格前面。便攜終端切換到掃描模式。</p>
+<p>「這一批，首次列入掃描範圍。」他說。</p>
+<p>年輕技師手裡拿著新掃描設備的控制器。外殼是新的，邊緣還有出廠的保護膜。</p>
+<p>「規程上寫，深層低溫儲藏格本次首次使用新型非侵入掃描。」</p>
+<p>「嗯。」</p>
+<p>「以前的設備不能掃這裡？」</p>
+<p>「標籤寫了禁止測試的模塊，舊型有讀取損傷風險。不能掃。」資深技師頓了一下。「新型沒有這個限制。但也是第一次用在這裡。沒有先例。」</p>
+<p>年輕技師點點頭。把控制器對準第一個儲藏格。</p>
+<h2>船時 10:32。</h2>
+<p>前三個常規。外觀完整。與既有外部紀錄一致。無異常。</p>
+<p>第四個。</p>
+<p>標籤不一樣。手寫的。字跡很小，很密。墨水褪色了，但還能認。</p>
+<p>受殘差污染，功能不確定，僅作最後備用，禁止測試啟動。</p>
+<p>沒有條碼，也沒有庫存編號。</p>
+<p>資深技師停下來。看著那行字。</p>
+<p>「這個，以前的盤點怎麼處理的？」</p>
+<p>年輕技師調出歷年盤點紀錄。翻了兩頁。</p>
+<p>「歷代盤點只確認外部狀態與既有測試資料。沒有讀取深層固件。」</p>
+<p>「為什麼？」</p>
+<p>「標籤寫了禁止測試。舊設備有讀取損傷風險。沒有人讀過。」</p>
+<p>資深技師把視線移到新掃描設備上。</p>
+<p>「掃。」</p>
+<h2>船時 10:41。</h2>
+<p>控制器對準儲藏格，設備啟動，螢幕上出現進度條。三秒，五秒，八秒。</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[掃描結果]
+模塊狀態：未供電。靜態存儲完整。
+固件映像重建：完成。
+標準固件區塊：已識別。與庫存紀錄一致。
+異常：偵測到非標準程式區塊。
+位置：0x3A7F-0x3B2E。
+該區塊不存在於正式固件映像中。
+無官方審批標記。</code></pre>
+<p>年輕技師的手指停住了。</p>
+<p>「非標準程式區塊。」</p>
+<p>資深技師走過來。盯著螢幕。</p>
+<p>「展開。」</p>
+<p>螢幕刷新。代碼片段出現：</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[固件映像重建：區塊 0x3A7F-0x3B2E]</code></pre>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[非標準格式。無官方審批標記。無版本標記。]
+// 補償向量初始化
+param.residual_B[0..7]</code></pre>
+<p>param.thermal_coupling_drift := read(0x2F1A)</p>
+<p>if delta_g_local &gt; threshold then</p>
+<p>apply_correction(B_zone_offset, param.residual_B)</p>
+<p>end</p>
+<p>後面是亂碼。不是損壞，是格式不匹配。新設備能讀出原始數據，但無法完整解析所有欄位。</p>
+<p>資深技師盯著螢幕。沒有說話。</p>
+<h2>船時 10:48。</h2>
+<p>年輕技師指著參數名稱。</p>
+<p>「參數命名和我們 B 區的格式一樣。」</p>
+<p>資深技師沒有回答。</p>
+<p>「我查了。B 區參數區間，命名格式相同。」</p>
+<p>「相容，」資深技師說。「但適用條件呢？」</p>
+<p>年輕技師沒有回答。</p>
+<p>「read(0x2F1A)。這個位址在現行系統裡對應什麼？」</p>
+<p>年輕技師調出記憶體映射，翻了兩頁。</p>
+<p>「沒有對應條目。現行佈局重構過。」</p>
+<p>「所以有參數對得上。但不知道能不能用。」</p>
+<p>「是。」</p>
+<p>「適用條件無法確認。邊界條件無法確認。依賴硬體版本無法確認。」</p>
+<p>「是。」</p>
+<p>資深技師把手從螢幕上移開。</p>
+<p>「那就不動。」</p>
+<h2>船時 11:02。</h2>
+<p>兩個人站在終端前面，Kokko 在後面兩步。她打開記錄板，手裡握著筆。</p>
+<p>年輕技師沒有立刻接話。他看著螢幕上的代碼片段。手指在控制器邊緣輕輕敲。</p>
+<p>「可是，」他說，「進受控研究流程。只做靜態分析。不碰模塊。只分析映像。這不違反禁止條款。」</p>
+<p>資深技師沒有回答。</p>
+<p>「參數格式和 B 區對得上。如果 B 區的問題真的是同一類殘差特徵——」</p>
+<p>「如果。」資深技師打斷了。</p>
+<p>「如果。」年輕技師承認。「但至少要確認。靜態分析不改變任何東西。不碰模塊。只分析映像。」</p>
+<p>資深技師看著他。</p>
+<p>「手冊裡寫，涉及主系統補償邏輯的未驗證程式，要全艦工程委員會授權。」</p>
+<p>「我知道。所以我不是說現在就動。我是說，應該提交。讓委員會決定要不要進入研究流程。」</p>
+<p>安靜。</p>
+<p>資深技師看著那個模塊。金屬外殼。密封完好。手寫的標籤。</p>
+<p>「以前沒人讀過。」</p>
+<p>他頓了一下。</p>
+<p>「現在讀了。有參數對得上。適用條件無法確認。」</p>
+<p>他轉頭看年輕技師。</p>
+<p>「我的判斷是：不進入通電測試。不移植。不改變模塊原始狀態。保存本次掃描所得的映像與分析紀錄。是否進入更深入的研究流程，由全艦工程委員會決定。」</p>
+<p>年輕技師點頭。</p>
+<p>「我寫我的。我的判斷是：建議進入受控技術研究流程。深入靜態分析。驗證評估。不進行通電測試與移植。」</p>
+<p>「行。」</p>
+<p>兩個人各自在終端上寫。</p>
+<p>資深技師寫：「風險權重：總量緊張。未知。無法審計。後果由後代承擔。不建議主動啟用。保存紀錄即可。」</p>
+<p>年輕技師寫：「可用性：待定。需補充驗證報告。建議進入受控靜態分析流程。」</p>
+<p>兩個判斷。並排。</p>
+<p>誰也沒有說服誰。</p>
+<h2>船時 11:22。</h2>
+<p>資深技師站起來。走到模塊前面。看了一眼標籤。</p>
+<p>「沒有走審批。沒有寫文檔。沒有標版本。」</p>
+<p>他從模塊前轉過身來。</p>
+<p>「掃完了。繼續下一格。」</p>
+<h2>船時 11:34。</h2>
+<p>剩下的儲藏格。第五個。第六個。第七個。常規。</p>
+<p>其餘貨架按常規流程清點。無異常。</p>
+<h2>船時 12:30。</h2>
+<p>盤點結束。</p>
+<p>資深技師關閉便攜終端。年輕技師收起掃描設備。</p>
+<p>兩位技師走向艙門。Kokko 合上記錄板，跟在後面。</p>
+<p>資深技師在門口頓了一步。回頭看了一眼貨架。</p>
+<p>然後走出去。門關上。外層隔熱，內層氣密。牆面慢慢回到走廊的溫度。</p>
+<h2>船時 14:07。</h2>
+<p>終端響了。一份文件。</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[全艦工程委員會決議]
+文件編號：MEC-355-0042。
+類別：技術異常處置。
+來源：年度備件庫盤點跟崗審計（艙段 E-7）。
+提交者：輪機組。
+審閱：全艦工程委員會（常規審查程序，非緊急）。</code></pre>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[決議內容]
+涉及主系統補償邏輯的未驗證程式（固件區塊 0x3A7F-0x3B2E），
+經委員會審查，裁定如下：
+一、不導入主系統。
+二、不進行通電測試。
+三、不移植。不改變模塊原始狀態。
+四、保存本次非侵入掃描所得的映像與分析紀錄。</code></pre>
+<p>五、映像與紀錄標註為「未驗證歷史實驗代碼」。</p>
+<p>六、後續引用需全艦工程委員會審批。</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[封存標註]
+映像與分析紀錄已歸檔至冷知識庫。
+權限等級：高。
+存取需全艦工程委員會授權。</code></pre>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[備註]</code></pre>
+<p>本決議依現行規章「涉及主系統補償邏輯的未驗證程式處置條例」執行。</p>
+<p>非常規處置。非緊急處置。</p>
+<p>模塊維持低溫封存狀態。</p>
+<p>點擊確認。</p>
+<p>終端刷新。庫存清單更新。模塊狀態：低溫封存。固件映像：已讀取。已歸檔。模塊原始狀態：未改變。</p>
+<h2>船時 14:22。</h2>
+<p>事件卡。</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[盤點事件卡]
+日期：任務第 355 年。太陽舊曆 3 月 17 日。
+地點：低熱輻射備件庫（艙段 E-7）。
+跟崗審計者：RECV-04。</code></pre>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[盤點摘要]
+總計清點：142 件。
+太陽系原廠件：58 件。材料漂移待評估。
+艦內自產件：47 件。部分批次公差放大。
+事故拆解回收件：37 件。殘差烙印可檢出。</code></pre>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[技術異常紀錄]
+深層低溫儲藏格第四格。
+新掃描設備（NIS-355-01）首次使用。
+發現非標準程式區塊（0x3A7F-0x3B2E）。
+無官方審批標記。無文檔。無版本記錄。</code></pre>
+<p>初步判斷：第 81 年永久降載後當時的工程師在後續補償工作中私自寫入。</p>
+<p>與現行殘差補償模型 B 區參數存在可辨識的相似性。</p>
+<p>適用條件、依賴硬體版本與邊界條件無法從現存資料確認。</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[現場討論紀錄]</code></pre>
+<p>雙方未達成一致。各自判斷已寫入紀錄。</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[決議]
+引用文件編號：MEC-355-0042。
+歸檔：冷知識庫。</code></pre>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[模塊狀態]
+維持低溫封存。未改變。</code></pre>
+<p>上傳。</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[上傳確認]
+盤點事件卡已提交。
+歸檔編號：AUD-355-0017。</code></pre>
+<h2>船時 14:42。</h2>
+<p>觀測席。後排。</p>
+<p>Kokko 從工程帶走回值班崗位，站在老位置。記錄板。筆。</p>
+<p>螢幕刷新。拋射確認。容許範圍內。</p>
+<p>寫下。</p>
+<p>工時登記。</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>[工時登記]
+任務：年度備件庫盤點跟崗審計。
+時長：06:48 至 12:30。
+狀態：完成。</code></pre>
+<p>確認。</p>
+<p>螢幕回到排程介面。減速序列倒數。外拍狀態：正常。</p>
+<p>合上記錄板。</p>
+<p>下一批次的倒數開始了。</p>
+<h2>世界觀參照</h2>
+<p>本篇小說使用的 MES-E 飛船設定，參照以下共識稿。共識稿供有興趣的讀者查閱，不影響小說正文的獨立閱讀。</p>
+<p><a href="/mes-e-v28-consensus/">MES-E 飛船共識稿（v28）</a></p>
+<hr />
+<p>上一篇：<a href="/mes-e-07-birthday-outside-calibration/">生日不在校時範圍內（番外）</a>｜<a href="/mes-e-index/">回索引</a>｜下一篇：<a href="/mes-e-09-cold-knowledge-base/">冷知識庫（番外）</a></p>
+<h2>附記</h2>
+<p>Pixiv 原發：<a href="https://www.pixiv.net/novel/show.php?id=29441394">https://www.pixiv.net/novel/show.php?id=29441394</a>。入口摘要為搬運時加註的導讀，正文未改動。版本修訂：無。</p>
+</article>
+<footer class="site-footer"><a href="/">← 回 Kokko_X 首頁</a>　·　<a href="/mes-e-index/">系列索引</a>　·　Kokko_X　·　2026-12-13</footer>
+</body>
+</html>

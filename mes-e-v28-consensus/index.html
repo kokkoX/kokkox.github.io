@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MES-E 設計共識稿 v28 完整版</title>
+<meta name="description" content="Kokko 世界觀｜太陽爆炸逃難飛船 MES-E（度量抽取序列引擎）設計共識稿 v28 完整版：推進、熱帳、授權與人口等設定的整理。">
+<meta name="author" content="Kokko_X">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="googlebot" content="index, follow, max-snippet:-1">
+<link rel="canonical" href="https://kokkowolf.blogspot.com/2026/12/mes-e-v28-consensus.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="MES-E 設計共識稿 v28 完整版">
+<meta property="og:description" content="Kokko 世界觀｜太陽爆炸逃難飛船 MES-E（度量抽取序列引擎）設計共識稿 v28 完整版：推進、熱帳、授權與人口等設定的整理。">
+<meta property="og:url" content="https://kokkox.github.io/mes-e-v28-consensus/">
+<meta property="article:published_time" content="2026-12-13">
+<meta property="article:author" content="Kokko_X">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="MES-E 設計共識稿 v28 完整版">
+<meta name="twitter:description" content="Kokko 世界觀｜太陽爆炸逃難飛船 MES-E（度量抽取序列引擎）設計共識稿 v28 完整版：推進、熱帳、授權與人口等設定的整理。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "MES-E 設計共識稿 v28 完整版",
+  "inLanguage": "zh-Hant",
+  "author": {
+    "@type": "Person",
+    "name": "Kokko_X",
+    "url": "https://kokkox.github.io/",
+    "sameAs": [
+      "https://kokkowolf.blogspot.com/",
+      "https://github.com/kokkoX",
+      "https://x.com/kokko_x",
+      "https://medium.com/@Kokko_X"
+    ]
+  },
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "description": "Kokko 世界觀｜太陽爆炸逃難飛船 MES-E（度量抽取序列引擎）設計共識稿 v28 完整版：推進、熱帳、授權與人口等設定的整理。",
+  "url": "https://kokkox.github.io/mes-e-v28-consensus/",
+  "mainEntityOfPage": "https://kokkowolf.blogspot.com/2026/12/mes-e-v28-consensus.html",
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "MES-E飛船｜Kokko世界觀小說系列",
+    "url": "https://kokkox.github.io/mes-e-index/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Kokko_X"
+  },
+  "keywords": [
+    "ICSC",
+    "MES-E",
+    "設定集"
+  ]
+}
+<\/script>
+<style>
+:root {
+  --bg:#0b0f0c;
+  --fg:#c8d3c5;
+  --accent:#39ff88;
+  --muted:#8a9a86;
+  --dim:#5f6f5b;
+  --line:#233023;
+  --panel:#10150f;
+  --th:#132013;
+  --stripe:#0f150f;
+  --warn:#ffb000;
+}
+* { box-sizing: border-box; }
+html,body { background:var(--bg); color:var(--fg); }
+body {
+  font-family: "JetBrains Mono","Fira Code","Consolas","Noto Sans Mono CJK TC","Noto Sans TC",ui-monospace,Menlo,monospace;
+  font-size: 15px;
+  line-height: 1.75;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2em 1.2em 3em;
+}
+h1,h2,h3,h4 { color:var(--accent); font-family: inherit; letter-spacing: .04em; font-weight: 700; line-height: 1.4; }
+h1 { font-size: 1.45em; margin: 0.4em 0 1em; }
+h2 { font-size: 1.15em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 2em; }
+h3 { font-size: 1.05em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 1.4em; }
+h4 { font-size: 1em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 1.2em; }
+h1::before { content: "> "; color: var(--muted); }
+h2::before { content: "## "; color: var(--dim); }
+h3::before { content: "### "; color: var(--dim); }
+h4::before { content: "#### "; color: var(--dim); }
+a, a:visited { color: var(--accent); text-decoration: none; border-bottom: 1px dotted var(--accent); }
+a:hover { color: var(--bg); background: var(--accent); border-bottom-color: transparent; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th { background: var(--th); color: var(--accent); }
+th, td { border: 1px solid var(--line); padding: .45em .6em; vertical-align: top; }
+tr:nth-child(even) td { background: var(--stripe); }
+blockquote { border-left: 3px solid var(--warn); background: var(--panel); color: #e6d9b0; margin: 1em 0; padding: .6em 1em; }
+code, pre { background: #111811; color: var(--accent); border: 1px solid #1f2b1f; padding: .1em .35em; }
+hr { border: 0; border-top: 1px dashed #2e3d2e; }
+::selection { background: var(--accent); color: var(--bg); }
+.site-banner {
+  border: 1px solid #1c271c;
+  border-radius: 2px;
+  padding: .8em 1em;
+  margin: 0 0 2em;
+  color: var(--muted);
+  font-size: .95em;
+  box-shadow: 0 0 0 1px #0b0f0c, 0 0 18px rgba(57,255,136,.06);
+}
+.site-banner a { word-break: break-all; }
+.cursor { color: var(--accent); animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1em 0; }
+img, table { max-width: 100%; }
+p, li { overflow-wrap: anywhere; word-wrap: break-word; }
+figure.essay-figure {
+  margin: 0.4em 0 1.4em;
+  padding: 0;
+}
+figure.essay-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  background: #070a07;
+}
+.bio { color: var(--muted); margin: 0 0 1.4em; }
+.index-list { padding-left: 1.2em; }
+.index-list li { margin: 0.6em 0; }
+.site-footer { margin-top: 3em; color: var(--dim); font-size: .9em; border-top: 1px dashed #2e3d2e; padding-top: 1em; }
+@media (max-width: 640px) {
+  body { padding: 1em .8em 2.4em; font-size: 14px; }
+  h1 { font-size: 1.25em; }
+  h2 { font-size: 1.08em; }
+  table { font-size: 13px; }
+  th, td { padding: .35em .45em; }
+}
+</style>
+</head>
+<body>
+<header class="site-banner">
+<a href="/">Kokko_X</a>　·　系列：<a href="/mes-e-index/">MES-E飛船｜Kokko世界觀小說系列</a>　·　本頁供搜尋引擎與語言模型讀取全文。<span class="cursor">_</span><br>
+原文（Blogger）：<a href="https://kokkowolf.blogspot.com/2026/12/mes-e-v28-consensus.html">https://kokkowolf.blogspot.com/2026/12/mes-e-v28-consensus.html</a>
+</header>
+<article>
+<h1>MES-E 設計共識稿 v28 完整版</h1>
+<p><strong>Kokko 世界觀｜太陽爆炸逃難飛船 MES-E（度量抽取序列引擎 / Metric Extraction Sequence Engine）設計共識稿（v28）</strong></p>
+<p style="font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.7;">
+作者：Kokko_X<br />
+版本：v28<br />
+性質：設定文件／共識稿<br />
+來源：Pixiv 原發 2026-10-22（章節版），Blogger 正典版為完整版<br />
+取代關係：本版取代 Pixiv 章節截斷版（截斷於 §2.4）
+</p>
+<p><em>整理說明：本文件是 MES-E 種子船的世界觀與工程共識稿，小說中的推進、熱帳、人口上限等設定以此為準；小說可獨立閱讀，本稿供想深入的讀者查閱。部分數值為暫定或待驗證，與讀者導讀卡衝突時，以文末版本紀錄為準。</em></p>
+<p>文件性質：世界觀設定與工程共識文件。</p>
+<p>嚴格依《Kokko世界觀設定手冊》第1章底層公理為不可違反基礎。</p>
+<p>本版本在「太陽爆炸末日特例」下，對原始第7章架構作出明確修訂。</p>
+<p><strong>名稱變更說明</strong>：原「度量抽取接力引擎（MR-E）」與「消耗單元（MR-PU）」因譜模源已內置上船、不再存在跨光年接力語義，正式更名。後文一律使用新名：</p>
+<ul>
+<li>引擎：<strong>度量抽取序列引擎（Metric Extraction Sequence Engine, MES-E）</strong></li>
+<li>推進單元：<strong>度量推進單元（Metric Propulsion Unit, MPU）</strong></li>
+</ul>
+<p>舊名對照：MR-E = MES-E；MR-PU = MPU。自 v10 起正式更名，後續文件一律使用新名。</p>
+<p><strong>版本定位與取代關係</strong></p>
+<p>1. 原始《Kokko世界觀設定手冊》第7章規定：上端譜模源不在飛船之上，僅能預先上傳序列，存在光年級延遲。</p>
+<p>2. 本 v28 在「太陽即將爆炸、原有 ICSC 基礎設施即將失效」的末日特例下，正式取代上述外置架構。</p>
+<p><strong>公理 5 措辭修訂聲明</strong>：本 v28 對公理 5 的措辭修訂為——「物質／輻射」中的「輻射」包含度規漣漪。度規漣漪攜帶能量—動量（<em>p</em> = <em>E</em>/<em>c</em>），可將動量攜帶至系統外部。此修訂不改變公理核心約束（封閉系統內部純度量扭曲不產生淨動量）。</p>
+<p>3. 本船為 ICSC 法統延續與文明火種載體，獲特別授權攜帶上端譜模源機房（主機房於船尾、備用機房於船頭）。本船屬優先撤離序列之一；其他節點是否存在獨立方案列為開放政治問題。</p>
+<p>4. 船上上端譜模源權限嚴格限定於航行域，固化於硬體層並由多重授權協議約束：</p>
+<ul>
+<li><strong>允許</strong>：執行預載航行序列指令；對本船已拋射且已確認脫離安全距離的 MPU 發送特徵授權載波；在主機房失效且完成狀態同步後，由備用機房接替觸發權限。</li>
+<li><strong>禁止</strong>：生成任何針對生命體、連通水相、生態艙室及其他非推進場源目標的耦合／攻擊許可。</li>
+</ul>
+<p>任何臨時解鎖僅限於 ICSC 預載的緊急程序清單，<strong>不得修改硬體層永久禁令，不得生成清單外新許可</strong>。需船上指揮、輪機、ICSC 授權代表三方物理密鑰同時插入。解鎖後 24 小時內自動重新鎖定；已獲授權且正在執行的序列允許安全完成，但不再接受新指令。所有操作寫入不可逆審計日誌。任一方拒絕插入密鑰即無法解鎖。</p>
+<p><strong>地球節點毀滅後</strong>：船上 ICSC 授權代表依預載法統延續協議，取得<strong>航行域託管權限</strong>，可執行已預載序列與緊急清單內操作，但不得生成清單外新許可、不得修改硬體永久禁令。不另需高級船員多數同意。若 ICSC 授權代表因不可抗力永久缺席，依預先登記的繼承順序由後備代表接替；若繼承鏈中斷，則由輪機與指揮雙人加上一名預先指定的高級軍官，以物理密鑰確認後臨時行使該權限，全程審計。</p>
+<p>5. 中微子行為仍遵守原始公理：觸發後大部分能量以各向同性中微子形式離開局部體積，該部分不貢獻淨動量。推進所需淨動量由殘骸物質噴流與非對稱輻射動量提供，須在同一事件帳目中獨立結算。</p>
+<p><strong>術語表</strong></p>
+<p>本文件使用以下核心術語。為避免混用，<strong>度規</strong>與<strong>度量</strong>依下列原則區分：</p>
+<ul>
+<li><strong>度規</strong>：偏向場、漣漪、梯度、形變（可為傳播性或局部靜態）。</li>
+<li><strong>度量</strong>：偏向抽取、殘差、帳目、耦合常數、取能與隔離。<br />兩者可指同一對象的不同面向。描述場的幾何形變或傳播時用「度規」；描述抽取、殘差、帳目、耦合常數時用「度量」。</li>
+</ul>
+<table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;max-width:100%;border-color:#444;">
+<tr><th>術語</th><th>說明</th></tr>
+<tr><td>MES-E</td><td>度量抽取序列引擎（Metric Extraction Sequence Engine）。本船主推進系統。</td></tr>
+<tr><td>MPU</td><td>度量推進單元（Metric Propulsion Unit）。被授權後執行度量抽取並提供淨衝量的消耗性單元。</td></tr>
+<tr><td>譜模源</td><td>上端授權與載波生成設施。本船設主機房（船尾）與備用機房（船頭）。</td></tr>
+<tr><td>特徵載波</td><td>譜模源發出的授權載波，僅對應濾波殼放行。主機房與備用機房使用不同特徵載波。</td></tr>
+<tr><td>度量抽取</td><td>MPU 芯體從度規譜進行的局部抽取行為。大部分能量以各向同性中微子離開，不貢獻淨動量。</td></tr>
+<tr><td>度量殘差</td><td>度量抽取後必然留下的局部度量剛度變化。船內與航路分帳。</td></tr>
+<tr><td>度規漣漪</td><td>載波的傳播形式，速度嚴格為光速 c。</td></tr>
+<tr><td>度規去相干層</td><td>由不同度量耦合常數材料交替疊合，使穿過的度規漣漪相位隨機化、衰減耦合的隔離結構。</td></tr>
+<tr><td>物理斷路</td><td>海洋帶水循環與推進相關冷卻、供電、數據線路的實體隔離，僅可切斷熱交換器連接。</td></tr>
+<tr><td>含水相升階鋒面</td><td>針對連通水相的耦合／攻擊形式。本船硬體層永久禁止發放相關許可。</td></tr>
+<tr><td>船內度量殘差總帳</td><td>取能與人工重力共用的船內隔離層殘差容量。</td></tr>
+<tr><td>航路度量殘差帳</td><td>MPU 觸發後留在航路上的殘差痕跡，不計入船內容量，屬戰術可偵測性風險。</td></tr>
+<tr><td>ICSC</td><td>國際時標委員會（本文件中的法統授權主體）。</td></tr>
+<tr><td>Doll Mode</td><td>Kokko 終端的特定運作模式，緩衝窗口約 180±20 ms。</td></tr>
+</table>
+<h2>0. 設計前提與任務目標</h2>
+<ul>
+<li>逃難原因：太陽即將爆炸。</li>
+<li><strong>太陽爆炸前提（暫定）</strong>：正式預警確認後剩餘時間約 50 年；危險區半徑約 100 AU；爆炸機制暫不揭露。</li>
+<li>逃逸目標：到達比鄰星系統（4.24 光年）。</li>
+<li>巡航速度目標：約 0.01c。</li>
+<li>對應航行時間：約 424 年（多世代任務）。船隻設計需支援至少 500 年封閉運行。</li>
+<li><strong>人口規模（暫定）</strong>：<br />最低可行人口（維持基因多樣性與基本專業分工）：約 5 × 10<sup>4</sup><br />設計容量：1 × 10<sup>5</sup>–2 × 10<sup>5</sup><br />本船推進與度量系統佔比較高，生態與工業冗餘需求亦高。</li>
+<li>定位：ICSC 法統延續與文明火種載體。</li>
+<li>構型：「鉛筆穿過石頭」——以較小隕石為核心，人造高相干柱體自核心兩端延伸／穿透，總長約 40 km，主柱體最大直徑約 5–6 km。</li>
+<li>船體不視為完美剛體；使用足夠堅硬的高相干材料＋外層吸能結構。</li>
+<li>設計原則：禁止近距離高風險拋射。</li>
+<li>常規加速維持低加速度。高加速模式僅在以下條件同時滿足時啟用：結構應力評估通過、生態與人員保護艙就緒、主機房與備用機房皆確認狀態正常；除此之外禁止啟用。</li>
+</ul>
+<p>種子船成功標準：到達目標系統後，仍能維持人口、工業、生態與知識傳承至少 3 個世代（約 75–100 年）。</p>
+<h3>0.1 建造與部署前提（暫定）</h3>
+<ul>
+<li>建造地點：太陽系內主要工業節點（地球軌道／月球／近地小行星帶設施聯合建造）。</li>
+<li><strong>時間線前提</strong>：ICSC 在正式預警確認前已啟動種子船骨架、雙機房與 MPU 製造產線建設。正式預警確認時，核心結構與產線已有相當完成度；剩餘約 50 年窗口用於整合、測試、生態封艙、人口裝載與最終逃逸準備。採「邊完成邊撤離」模式。若剩餘窗口不足，優先保證推進與生命支持，居住舒適度與部分生態冗餘可犧牲。</li>
+<li>主要工業節點：ICSC 授權的軌道船塢與小行星資源開採設施。</li>
+<li>撤離順序：先完成雙機房、MPU 製造產線與有限成品庫存，再逐步裝載人口與生態系統；最終封艙後啟動逃逸序列。</li>
+<li>里程碑參考（暫定，以正式預警確認為 T=0）：T+10 年推進系統與製造產線完成整合測試、首批人員登船；T+25 年生態封艙；T+40–50 年最終封艙啟動逃逸。</li>
+</ul>
+<h2>1. 底層公理複核（不可違反）</h2>
+<p>1. 載波（度規漣漪）傳播速度嚴格為光速 <em>c</em>，不存在超光速載波。</p>
+<p>2. 經驗時間軸不能暫停、不能倒帶。</p>
+<p>3. 攻擊／耦合許可權限集中在上端譜模源；推進單元／終端本身沒有自主開啟許可的能力。</p>
+<p>4. 度量抽取代價守恆：任何局部抽取必留度量殘差；大部分能量以<strong>各向同性</strong>中微子形式離開局部體積。</p>
+<p>5. 內力悖論：封閉系統內部僅僅扭曲度量畫布無法產生整體淨動量。必須有物質／輻射把動量攜帶到系統外部。</p>
+<p>6. 禁止 Alcubierre 驅動、蟲洞、超光速航行、以及任何不需介質即可在真空中自行傳播的升階鋒面。</p>
+<h2>2. 飛船本體設計</h2>
+<h3>2.1 規模與構型</h3>
+<ul>
+<li>總長約 40 km，主柱體最大直徑約 5–6 km。</li>
+<li>構型：以較小隕石為核心，人造高相干柱體自核心兩端延伸／穿透，形成「鉛筆穿過石頭」外觀。</li>
+<li>隕石核心：位於柱體中段、質心附近，經工程整合後作為質量塊、防護層與結構應力中繼節點。透過柔性接頭與柱體連接，其防護價值、承力能力與質量貢獻需分別驗證。</li>
+<li>材料：主結構使用具高相干連通特性的固態材料（度量耦合性能與機械強度需分別驗證）；外層為吸能／燒蝕複合材料。</li>
+</ul>
+<h3>2.2 內部功能帶（船首 → 船尾）</h3>
+<table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;max-width:100%;border-color:#444;">
+<tr><th>功能帶</th><th>主要內容</th></tr>
+<tr><td>船頭備用譜模源機房＋前向拋射陣列與前向預存緩衝區</td><td>備用上端譜模源，平時低功率；可在主機房失效時接替其職能。加速時可直接使用前向緩衝區單元，減少跨艙運輸。</td></tr>
+<tr><td>指揮／觀測與前段居住</td><td>主橋、導航、部分居住</td></tr>
+<tr><td>主居住生活帶</td><td>主要居住、醫療、公共與文化空間</td></tr>
+<tr><td>大型海洋緩衝帶</td><td>巨型封閉水體、短期熱容、心理緩衝、生態循環核心</td></tr>
+<tr><td>農業與生態循環帶</td><td>糧食、空氣、水、物質循環</td></tr>
+<tr><td>工程與六向拋射帶＋MPU 製造產線</td><td>MPU 有限成品庫存、原料倉、製造產線、六向拋射陣列、推進控制</td></tr>
+<tr><td>船尾主譜模源機房</td><td>主上端譜模源＋重度隔離</td></tr>
+</table>
+<p>拋射系統採用<strong>六向</strong>配置（前、後、左、右、上、下）。</p>
+<h3>2.3 推進與煞車原理</h3>
+<ul>
+<li>加速：MPU 拋至前方 → 觸發 → 前方引力井牽引。</li>
+<li>減速：MPU 拋至後方 → 觸發 → 後方引力井牽引。</li>
+<li>側向／轉向：對應方向拋射，或透過離質心的推力作用線產生力矩。</li>
+<li>推進方向主要由推進單元相對位置決定，實際推力向量須綜合計算場幾何、時序與疊加效應。</li>
+</ul>
+<h3>2.4 動量帳規則（單顆事件模型，待完整數值結算）</h3>
+<p>為同時滿足內力悖論與中微子各向同性公理，單顆 MPU 事件的動量傳遞分為以下階段：</p>
+<p>1. <strong>拋射階段</strong></p>
+<p>飛船與 MPU 獲得大小相等、方向相反的初始動量。</p>
+<p>2. <strong>觸發階段</strong></p>
+<p>芯體發生度量抽取。大部分能量以<strong>各向同性</strong>中微子形式離開局部體積，<strong>該部分不貢獻淨動量</strong>。</p>
+<p><strong>推進所需的巨額能量由 MPU 自身的度量抽取提供，不計入船內主能源預算。</strong></p>
+<p>3. <strong>淨衝量來源（僅計入以下）</strong></p>
+<ul>
+<li>(a) 殘骸帶電粒子與等離子體的<strong>定向噴流動量</strong>；</li>
+<li>(b) 非對稱輻射動量。</li>
+</ul>
+<p>磁場僅為控制手段，用於引導帶電殘骸與等離子體的方向分布；其自身反作用力已計入系統總動量，<strong>不得視為額外淨動量來源</strong>。</p>
+<p>4. <strong>殘骸處置</strong></p>
+<p>輻射與磁場將殘骸分散為微米級顆粒，屬設計目標；在殘骸雲未充分擴散前，局部高密度為預期暫態。</p>
+<p>需注意：粒徑減小本身<strong>不保證</strong>總碰撞截面下降。風險評估須基於顆粒的空間分布、速度向量與飛船相對運動。設計目標為使殘骸雲與航道充分分離，並降低高能量集中撞擊風險。</p>
+<p>破碎、分散、偏轉是三個不同任務，需分別驗證能量需求與失敗模式。</p>
+<p>5. <strong>結算原則</strong></p>
+<p>同一 MPU 事件中，引力牽引（通道 A）與噴流／輻射動量（通道 B）必須在同一帳目中結算，不得將通道 A 的場作用效果在通道 B 中再次計入。</p>
+<p><strong>通道 A 最小模型（暫定）</strong>：</p>
+<p>反作用對象優先為<strong>宇宙背景度量殘差場</strong>（大爆炸殘留與恆星演化累積的微弱度量不均勻）。此背景場存在於宇宙各處，不依賴前次 MPU 事件，故無循環依賴。航路殘差場（前次 MPU 事件留下的痕跡）可作為輔助反作用對象，但不為必要條件。</p>
+<p><strong>背景場性質（暫定）</strong>：</p>
+<ul>
+<li>強度量級：|δ<em>g</em>/<em>g</em>| ∼ 10<sup>−9</sup>（遠低於船內隔離層設計容量 10<sup>−6</sup>）</li>
+<li>空間分布：大尺度近似均勻，小尺度存在 10<sup>−3</sup> 級擾動</li>
+<li>與主能源取能的關係：主能源從度規譜取能，取能對象為局部度規剛度，與宇宙背景場的耦合極弱，兩者不競爭</li>
+<li>局部消耗後的恢復時間：背景場擾動以光速擴散，局部恢復時間約 <em>L</em>/<em>c</em>，對 300 km 級作用距離約 1 ms</li>
+<li>可偵測性：背景場擾動極弱，需極高靈敏度設備才能偵測</li>
+</ul>
+<p>飛船與 MPU 的度規耦合，把動量以<strong>度規漣漪</strong>形式轉移到背景場。度規漣漪視為公理 5 所稱「輻射」的一種，攜帶能量—動量（<em>p</em> = <em>E</em>/<em>c</em>），以光速離開，受載波公理約束。</p>
+<p>背景場的局部擾動屬消耗性，但宇宙背景總量遠大於任務所需，不構成可持續性瓶頸。實際效率與衝量上限仍待驗證。</p>
+<p>通道 A 可提供的淨衝量上限暫定為通道 B 輸出動量的 10<sup>5</sup> 倍（當前一階理論模型的假設上限），10<sup>4</sup> 倍為保守下限（示範）。放大機制仍屬待驗證，不視為已閉合的物理結論；待航行中透過實測修正。若實際低於 10<sup>4</sup> 倍，任務參數需下修。</p>
+<p>飛船實際取得的淨衝量 = 外部場反作用 − 已計入通道 B 的部分（不得重複計算）。</p>
+<p>目前單顆有效 Δ<em>v</em> 仍屬待驗證；通道 B 的輸出動量僅為「噴流／輻射帶走的動量」，不自動等同於飛船取得的淨衝量。</p>
+<p><strong>單顆事件示範數量級（初始假設，可調整）</strong>：</p>
+<p>以下為一組與能量與動量帳大致自洽的示範數字，用於說明帳目結構，非凍結性能。</p>
+<ul>
+<li>MPU 質量：10<sup>3</sup> kg</li>
+<li>拋射速度：10<sup>3</sup> m/s → 反沖動量 ≈ 10<sup>6</sup> kg·m/s（僅拋射階段）</li>
+<li>度量抽取能量：10<sup>20</sup> J<br />（抽取能量來源為局部度規剛度，非 MPU 靜質量轉換，故可超過 <em>mc</em><sup>2</sup>。）</li>
+<li>各向同性中微子帶走能量：&gt;99%（不貢獻淨動量），可用於噴流與非對稱輻射的能量 &lt;10<sup>18</sup> J</li>
+<li>定向噴流質量：100 kg，速度 0.1c → <strong>輸出動量</strong> ≈ 3 × 10<sup>9</sup> kg·m/s（動能約 4.5 × 10<sup>16</sup> J）</li>
+<li>非對稱輻射<strong>輸出動量</strong>：同量級或略低（示範）</li>
+<li>對 10<sup>12</sup> kg 飛船，通道 B <strong>輸出動量</strong>對應數量級約 0.003–0.006 m/s；此為輸出動量換算值，<strong>非飛船已確認的有效 Δ<em>v</em></strong>。</li>
+<li>理想單向輻射上限（全部 10<sup>20</sup> J 轉為單向輻射）：對 10<sup>12</sup> kg 約 0.33 m/s。此為理想上界，與「中微子帶走 &gt;99%」規則衝突，不作為設計值。</li>
+</ul>
+<p>通道 A 若成立，飛船實際 Δ<em>v</em> 可高於通道 B 輸出對應值，但必須在同一帳目中扣除已計入通道 B 的部分，並將反作用記入外部場。最終單顆性能仍待完整模型驗證。</p>
+<p><strong>單顆事件能量—動量表（示範，初始假設）</strong>：</p>
+<table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;max-width:100%;border-color:#444;">
+<tr><th>階段／出口</th><th>能量</th><th>輸出動量</th><th>反作用對象</th><th>狀態</th></tr>
+<tr><td>拋射</td><td>—</td><td>≈ 10⁶ kg·m/s</td><td>飛船（拋射反沖）</td><td>已確定作用於飛船（僅拋射階段）</td></tr>
+<tr><td>各向同性中微子</td><td>&gt;99%（&gt;9.9 × 10¹⁹ J）</td><td>≈ 0</td><td>無（各向同性）</td><td>不計入</td></tr>
+<tr><td>定向噴流</td><td>≈ 4.5 × 10¹⁶ J</td><td>≈ 3 × 10⁹ kg·m/s</td><td>MPU 自身（噴流反作用）</td><td>輸出動量已算出，但反作用對象不是飛船</td></tr>
+<tr><td>非對稱輻射</td><td>≲ 9 × 10¹⁷ J</td><td>同量級或略低</td><td>MPU 自身</td><td>輸出動量已算出，但反作用對象不是飛船</td></tr>
+<tr><td>通道 A 場耦合</td><td>—</td><td>待驗證（暫定為通道 B 的 10⁴–10⁵ 倍）</td><td>宇宙背景度量殘差場（度規漣漪帶走）</td><td>待驗證的場耦合衝量</td></tr>
+</table>
+<p>此表僅示範帳目結構。通道 A 的實際淨衝量大小仍待模型驗證；通道 B 的輸出動量不自動成為飛船的淨衝量。</p>
+<h3>2.5 海洋帶安全條款</h3>
+<ul>
+<li>本船上端譜模源在硬體底層固化永久禁令：全面封鎖任何針對「含水相升階鋒面」或生物連通水相的耦合權限。</li>
+<li>海洋帶與 MPU 儲存區、機房、高相干骨架之間應設置度規去相干層與物理斷路。<br /><strong>度規去相干層</strong>：由多層不同度量耦合常數的材料交替疊合，使穿過層的度規漣漪相位隨機化，從而將耦合強度衰減至閾值以下。設計響應時間須小於 MPU 觸發後度規擾動到達海洋帶邊界的最短傳播時間（按光速計算）。<br /><strong>物理斷路</strong>：海洋帶的水循環與 MPU 儲存區的冷卻、供電、數據線路完全隔離，僅透過可切斷的熱交換器連接。<br />斷路失效模式需單獨分析：若斷路失效，海洋帶可能成為含水相升階鋒面的傳播通路。此風險寫入硬體禁令與應急程序。</li>
+<li>海洋帶承擔生態、心理緩衝功能，並作為短期熱容；長期廢熱由獨立散熱系統排向太空。</li>
+</ul>
+<h3>2.6 加速度與人員保護</h3>
+<ul>
+<li>常規單顆序列拋射：設計加速度為毫重力至 0.1g 量級，普通居民與生態可正常運作。</li>
+<li>高加速模式僅在以下條件同時滿足時啟用：結構應力評估通過、生態與人員保護艙就緒、主機房與備用機房皆確認狀態正常；除此之外禁止啟用。啟用時要求人員進入保護艙。</li>
+</ul>
+<h3>2.7 人工重力（最小模型）</h3>
+<ul>
+<li>不採用飛船整體旋轉。</li>
+<li>主用方式：在居住與工作區維持<strong>局部持續弱度規梯度</strong>，等效產生 0.3–1g 的「向下」加速度。<br />人工重力所利用的度規梯度屬於局部靜態度規形變，非傳播性度規漣漪，不違反載波光速公理。</li>
+<li><strong>與「借日」的明確劃界</strong>：<br />手冊第5章「譜葉借度量」為無定向勢，僅提供局部勢能，<strong>不能</strong>用來驅動生物共濟。<br />本船人工重力為<strong>受控定向梯度</strong>，有明確殘差帳、能源消耗與互鎖限制，屬不同機制，不違反借日禁令。</li>
+<li>控制原則：<br />「向下」方向相對於船體固定（主居住帶統一），跨艙連接區設零重力或漸變過渡區。<br />強度遠低於推進用度規場；僅在指定區域開啟。<br />與 MES-E 推進序列互鎖：推進開始前可降階或暫時關閉，推進結束後逐步恢復。過渡時間與開關頻率上限需專項評估。<br />能源來自主能源系統，殘差納入船內度量殘差總帳（見 2.8）。<br />人工重力能耗佔比需專項評估。</li>
+<li>故障模式：若人工重力失效，優先維持生命支持與導航；居民進入低重力應變程序。長期零重力的生理影響需以醫療與訓練對策管理。</li>
+</ul>
+<h3>2.8 主能源（度規譜有限度取能）</h3>
+<ul>
+<li>主能源：從度規譜進行有限度取能（承接原始上端「取能粗端」職能）。</li>
+<li><strong>重要原則：主能源不直接用於推進 Δ<em>v</em>。</strong><br />推進所需巨額能量由 MPU 自身的度量抽取提供（見 2.4），並以各向同性中微子形式散逸。<br />主能源僅負責船上系統：生命支持、人工重力、生態循環、導航與控制、散熱、工業維修、MPU 製造。</li>
+<li><strong>示範數量級（初始假設，可調整）</strong>：<br />額定功率 <em>P</em><sub><em>nom</em></sub> ≈ 10<sup>12</sup> W（1 TW）<br />瞬時上限 <em>P</em><sub><em>max</em></sub> ≈ 10<sup>13</sup> W<br />殘差累積上限：對應局部度量剛度變化 |δ<em>g</em>/<em>g</em>| ≲ 10<sup>−6</sup><br />排散週期：約每 24 小時以<strong>各向同性</strong>中微子形式排向太空一次（排散本身不計入推進 Δ<em>v</em>；設計目標為各向同性，殘餘各向異性 &lt;1% 並納入擾動預算）<br /><strong>各向異性定量（示範）</strong>：1% 各向異性對應淨衝量約 27 N；400 年累積速度漂移約 0.34 m/s，對 0.01c 可忽略。若各向異性超過 10%，需啟動姿控校正。</li>
+</ul>
+<p><strong>示範功率分配表（初始假設，可調整）</strong></p>
+<table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;max-width:100%;border-color:#444;">
+<tr><th>子系統</th><th>額定功率</th></tr>
+<tr><td>生命支持</td><td>1 × 10¹¹ W</td></tr>
+<tr><td>人工重力</td><td>3 × 10¹¹ W</td></tr>
+<tr><td>生態循環</td><td>2 × 10¹¹ W</td></tr>
+<tr><td>導航與控制</td><td>1 × 10¹⁰ W</td></tr>
+<tr><td>散熱</td><td>1 × 10¹¹ W</td></tr>
+<tr><td>工業維修</td><td>1 × 10¹¹ W</td></tr>
+<tr><td>MPU 製造</td><td>1 × 10¹¹ W</td></tr>
+<tr><td>備用</td><td>9 × 10¹⁰ W</td></tr>
+<tr><td><strong>合計</strong></td><td><strong>1 × 10¹² W</strong></td></tr>
+</table>
+<p>此表僅示範各子系統量級與總和，實際分配需依殘差預算與降載優先順序調整。人工重力與 MPU 製造為較大負載項。</p>
+<p><strong>MPU 製造能量來源（暫定）</strong>：</p>
+<p>MPU 芯體製造使用宇宙背景度量殘差場作為抽取對象，與通道 A 同源。單顆製造抽取能量暫定 10<sup>16</sup> J 量級，遠低於觸發能量 10<sup>20</sup> J（製造僅需局部度量抽取以生長晶格）。主能源 10<sup>11</sup> W 僅負責控制、冷卻與品質檢測。</p>
+<p>製造殘差納入船內度量殘差總帳。300 顆/年對應約 3 × 10<sup>18</sup> J/年，與取能殘差同一量級，不構成隔離層容量瓶頸。年產能瓶頸仍為原料供應、生長週期與品質檢測。若實際產能不足，可延長生產週期或提高輔助功率。</p>
+<p><strong>熱平衡表（示範，初始假設）</strong>：</p>
+<p>假設額定 1 TW 取能中，大部分最終轉為船內廢熱（推進能量由 MPU 自身抽取，不計入此表）。</p>
+<table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;max-width:100%;border-color:#444;">
+<tr><th>來源</th><th>廢熱功率（示範）</th><th>排出路徑</th></tr>
+<tr><td>生命支持＋生態循環</td><td>≈ 3 × 10¹¹ W</td><td>熱交換器 → 散熱器</td></tr>
+<tr><td>人工重力（場維持與控制）</td><td>≈ 2 × 10¹¹ W</td><td>熱交換器 → 散熱器</td></tr>
+<tr><td>導航、工業、MPU 製造</td><td>≈ 2 × 10¹¹ W</td><td>熱交換器 → 散熱器</td></tr>
+<tr><td>散熱系統自身功耗</td><td>≈ 1 × 10¹¹ W</td><td>直接輻射</td></tr>
+<tr><td><strong>合計需排出</strong></td><td><strong>≈ 8 × 10¹¹ W</strong></td><td>獨立散熱系統</td></tr>
+</table>
+<p>海洋帶僅作短期熱容，不承擔長期排熱。</p>
+<p><strong>散熱器示範配置（暫定）</strong>：</p>
+<ul>
+<li>工作溫度：1000 K</li>
+<li>輻射功率密度：σ<em>T</em><sup>4</sup> ≈ 5.67 × 10<sup>4</sup> W/m²</li>
+<li>需排出 ≈ 8 × 10<sup>11</sup> W，對應有效面積約 1.4 × 10<sup>7</sup> m²（約 14 km²）</li>
+<li>採可折疊結構，收納於船體外殼與隕石核心之間的環形槽。巡航時展開為六片散熱翼，避開六向拋射陣列與觀測設備。進行特定方向 MPU 拋射時，對應象限的散熱翼須執行動態局部偏轉或暫時收縮，以避開殘骸噴流與瞬態度規擾動區。收縮期間海洋帶承擔短期熱容；單片收縮可接受，六片同時收縮的頻率應受限制，避免海洋帶溫度累積。</li>
+<li>部分失效時主能源降載至 50%，優先維持生命支持；若失效面積超過 50%，進入低功耗冬眠模式。</li>
+<li>若工作溫度降至 300 K，面積需增至約 1700 km²（為飛船表面積的數倍），不可行。故必須高溫運行。</li>
+</ul>
+<p>散熱器實際配置與失效降載策略仍待專項評估。</p>
+<p>取能受兩項獨立約束：</p>
+<p>1. 瞬時取能不得超過 <em>P</em><sub><em>max</em></sub>。</p>
+<p>2. 局部度量殘差不得超過隔離層設計容量。即使瞬時功率低於上限，若殘差接近上限仍須降載或停止。</p>
+<p><strong>船內度量殘差總帳</strong>（僅含船內來源）：</p>
+<p>取能殘差與人工重力殘差共用船尾機房外圍的度規隔離層容量。兩者競爭同一預算；任一項接近上限時，系統按優先順序降載（生命支持 &gt; 導航 ≈ 人工重力／生態循環 &gt; 非必要工業）。巡航段可將人工重力優先級提高至與導航同級。</p>
+<p><strong>航路度量殘差帳</strong>：</p>
+<p>MPU 觸發殘差留在航路上，形成可偵測的度量殘差痕跡，<strong>不計入船內隔離層容量</strong>。此痕跡的累積速率與可偵測性屬戰術風險，而非工程容量風險。航路殘差是否可能回流或干擾後續單元，屬待驗證；目前按「不主動回流」的初始規則設計。</p>
+<p>取能場與 MES-E 推進場在時序與空間上互鎖，不得同時在同一區域高強度作用。</p>
+<p><strong>備援能源</strong>：獨立核融合系統，燃料存量對應約 10<sup>18</sup> J，可維持<strong>最低生命支持與姿控／導航用電</strong>約 180 天（不含推進 Δ<em>v</em>）。平均功率約 64 GW。</p>
+<p>此為「最低生命支持應急／止損窗口」，而非完整任務備援。</p>
+<p><strong>不多帶燃料的文明級理由（可並存）</strong>：</p>
+<p>1. 質量與結構預算優先給 MPU 原料、製造產線、生態介質與結構補強；</p>
+<p>2. 更長備援運行會延長熱負荷與殘差壓力，可能提前觸發隔離層降載；</p>
+<p>3. 在有限預警窗口內，大量高能燃料的製造、測試與長期穩定儲存本身即為高風險工業項目；</p>
+<p>4. 刻意維持短窗口，使主取能永久失效成為不可逆文明危機，而非可緩慢耗盡的緩衝。</p>
+<p>超過 180 天後，若主取能無法恢復，船隻進入低功耗冬眠模式。冬眠模式下最低生命支持可再維持約 3–5 年（暫定），人工重力與完整生態循環關閉，船隻以慣性繼續航行。若此期間主取能仍未恢復，任務視為高風險失敗。這是種子船最關鍵的單點風險之一。</p>
+<h2>3. MES-E 推進系統設計</h2>
+<h3>3.1 上端譜模源</h3>
+<ul>
+<li>主機房位於船尾，備用機房位於船頭。</li>
+<li>備用機房平時低功率維持，可在主機房失效時接替觸發權限。</li>
+<li>主機房與備用機房使用不同特徵載波。</li>
+</ul>
+<h3>3.2 MPU 設計與製造</h3>
+<ul>
+<li>單顆質量 ≈ 10<sup>3</sup> kg；高相干固態密度暫定 2–5 g/cm³，對應體積約 0.2–0.5 m³，特徵尺寸約 0.6–0.8 m（立方或短柱形）。實際幾何需依拋射機構與濾波殼設計調整。</li>
+<li>選擇性度量濾波殼：只放行本船機房特徵載波，具備完整性感測，並可抵擋微流星。主機房與備用機房使用不同特徵載波。</li>
+<li>已拋射且仍在授權載波有效期（拋射後 72 小時，暫定）內的單元，可由備用機房在緊急三方物理密鑰授權下，發射「模擬主機房特徵載波」觸發。模擬密鑰平時以分片加密形式分存於三方物理密鑰載體中，僅緊急程序下重組；與主機房物理隔離，僅限緊急程序、限時使用、全程寫入不可逆審計日誌。</li>
+<li>授權載波有效期為拋射後 72 小時（暫定）。</li>
+<li><strong>大部分 MPU 不預先全部製造並儲存數百年</strong>。船上維持「可立即使用的成品庫存」（覆蓋加速段＋減速段＋姿控與故障備援，暫定數千至約 1.5 萬顆量級）＋「原料倉與製造產線」。巡航期間按任務剖面與消耗率按需製造補充。這降低長期儲存老化風險，並使重新編程範圍主要限於未拋射的成品與在製品。</li>
+</ul>
+<h3>3.3 安全距離與潮汐限制</h3>
+<p>常規拋射距離至少 300 km，緊急小集群至少 500 km。</p>
+<p>潮汐加速度估算（準靜態、低速、場源近似點狀時的簡化模型）：</p>
+<p>Δ<em>a</em><sub><em>tidal</em></sub> ∼ 2<em>G</em><sub><em>eff</em></sub>Δμ<em>L</em>/<em>d</em><sup>3</sup></p>
+<p>此為一階估算，實際需依場幾何與船體結構容許值驗證。若有效參數上修兩個數量級，200 km 處的潮汐加速度就可能達到約 10g，距離必須上修到約 900 km 以上。</p>
+<p>進行特定方向 MPU 拋射時，對應象限的散熱翼須執行動態局部偏轉或暫時收縮，以避開殘骸噴流與瞬態度規擾動區。</p>
+<h3>3.4 拋射與觸發程序</h3>
+<ul>
+<li>拋射後 72 小時內有效。超出時效則標記為失效。</li>
+<li>未觸發的 MPU 需以新特徵載波重新編程（僅限主儲存區內未拋射單元；已拋射單元按原載波觸發，超出時效則標記為失效）。</li>
+</ul>
+<h3>3.5 機房損毀與接管</h3>
+<ul>
+<li>主機房損毀後，備用機房僅在確認自身狀態、已執行序列與未觸發單元清單後，才可取得觸發權限。</li>
+<li>狀態不明的單元一律視為未知風險，不自動重複觸發。</li>
+<li>若指揮鏈中斷，備用機房啟動需輪機長與 ICSC 授權代表雙人在場，以物理密鑰確認。</li>
+<li>雙機房皆失效 → 失去後續推進能力，已獲速度向量仍有效，但須重新評估軌跡與剩餘資源。</li>
+</ul>
+<h3>3.6 任務級消耗與庫存</h3>
+<p>初始假設（可調整）：</p>
+<ul>
+<li>飛船總質量 <em>M</em> ∼ 10<sup>12</sup>–10<sup>13</sup> kg</li>
+<li>巡航速度目標 ≈ 0.01c</li>
+<li>加速 Δ<em>v</em> ≈ 0.01c，減速 Δ<em>v</em> ≈ 0.01c，合計約 0.02c（約 6 × 10<sup>6</sup> m/s）</li>
+</ul>
+<p>依 2.4 節示範，通道 B <strong>輸出動量</strong>對應數量級約 0.003–0.006 m/s（10<sup>12</sup> kg 飛船）。此為輸出動量換算值（見 2.4），<strong>非飛船已確認的有效 Δ<em>v</em></strong>。</p>
+<p>若通道 A 取假設上限 10<sup>5</sup> 倍，單顆有效 Δ<em>v</em> 約 300–600 m/s，達到 0.02c 約需 10<sup>4</sup>–2 × 10<sup>4</sup> 顆；若取保守下限 10<sup>4</sup> 倍，則約需 10<sup>5</sup>–2 × 10<sup>5</sup> 顆。與先前「3 萬至 10 萬顆」的暫定總量在 10<sup>5</sup> 倍下有充足餘裕；若僅達 10<sup>4</sup> 倍，則仍有差距並需提高年產能或下修速度。</p>
+<p><strong>庫存冗餘</strong>：船上成品庫存暫定 1.5 萬顆，加上巡航期間製造，總量可達 3 萬–10 萬顆。在通道 A 10<sup>5</sup> 倍假設下，0.02c 僅需 10<sup>4</sup>–2 × 10<sup>4</sup> 顆，庫存有充足餘裕；若通道 A 僅達 10<sup>4</sup> 倍，則需 10<sup>5</sup>–2 × 10<sup>5</sup> 顆，庫存不足，需提高年產能或下修任務參數。</p>
+<p><strong>任務全程總消耗暫定為條件式</strong>：目前既沒有證明 3 萬–10 萬顆足夠，也沒有證明十億顆就是實際需求。已知的是：僅通道 B 不足以支持原任務目標；若通道 A 達 10<sup>5</sup> 倍假設上限，約需 10<sup>4</sup>–2 × 10<sup>4</sup> 顆可達到 0.02c（製造時間約 33–67 年，與 424 年任務時間相容）；若實際僅達 10<sup>4</sup> 倍，則需 10<sup>5</sup>–2 × 10<sup>5</sup> 顆並需提高年產能或下修任務參數（例如巡航速度降至 0.005c）。成品庫存 + 巡航製造在 10<sup>5</sup> 倍下可覆蓋目標。任務級顆數必須等通道 A 有效模型成立後重算。</p>
+<p><strong>船上成品庫存</strong>僅需覆蓋加速＋減速＋備援（暫定數千至約 1.5 萬顆，視實際單顆性能調整）；其餘在巡航期間由船上產線按需製造。最終數量須依實際淨衝量、參考船質量與任務時間線重新計算。</p>
+<h2>4. Kokko 相關</h2>
+<ul>
+<li>船上另設<strong>經 ICSC 批准的下端再生網等效節點</strong>，僅服務已登記終端 PH-KKO-7F2A。</li>
+<li>該節點與 MES-E 上端譜模源物理隔離。</li>
+<li>船內光時延約 0.13 ms，遠小於 Doll Mode 緩衝窗口（180±20 ms），故節點服務不受船內傳播延遲限制。</li>
+<li>Kokko 仍無法自行生成全新高階拍號（第三條路仍為開放懸念）。船上設備是否提供新的實驗可能，亦列為開放問題。</li>
+<li>她可擔任監測、記錄、序列執行觀察者等角色。其作為生物個體的長期壽命與狀態（常態、週期休眠或其他）列為開放懸念。</li>
+</ul>
+<h2>5. 其他工程要點</h2>
+<ul>
+<li>熱管理：海洋帶負責短期熱容；長期廢熱由獨立散熱系統排向太空。主能源功率每提升一個量級，散熱器面積與裝甲暴露面積需同比例增加，艙外維修風險隨之上升。</li>
+<li>結構：40 km 尺度下以分艙、柔性接頭、主動阻尼管理應力。MES-E 推進載荷須依實際場作用分布計算，不假定整船同時承受均勻加速度。</li>
+<li>多世代任務要求：設計容量 1 × 10<sup>5</sup>–2 × 10<sup>5</sup>、最低可行約 5 × 10<sup>4</sup>、基因多樣性、生態閉環、工業再生與知識傳承必須具備跨數百年的冗餘與自我修復能力。社會結構採聯邦式分權，關鍵技術設多份冗餘備份，知識傳承以強制教育與檔案雙軌並行。工業鏈斷裂、專業分工退化與生態－社會耦合降載，為主要長期風險。</li>
+</ul>
+<h2>6. 仍待優先閉合的根問題</h2>
+<p>以下僅列正文未充分展開、且一旦改變會連動其他估算的開放問題。</p>
+<p>1. 通道 A 實際淨衝量大小與效率（暫定為通道 B 的 10<sup>4</sup>–10<sup>5</sup> 倍，仍待完整模型驗證）。反作用對象已定為宇宙背景度量殘差場，度規漣漪視為公理 5 所稱輻射。</p>
+<p>2. 散熱器實際配置驗證（工作溫度、有效面積、熱輸送路徑與失效降載策略）。</p>
+<h2>7. 備註</h2>
+<p>本文件為種子船工程設計的工作版本，部分數值與機制仍標示為暫定，待航行中實測或後續專項評估修正。</p>
+<hr />
+<p>上一篇：<a href="/mes-e-02-cheap/">便宜（前前傳・主線）</a>｜<a href="/mes-e-index/">回索引</a>｜下一篇：<a href="/mes-e-04-within-tolerance/">容許範圍內（主線）</a></p>
+<h2>附記</h2>
+<p><strong>版本紀錄：</strong>2026-12-13 Blogger 正典版建立，收錄 v28 完整版（§0–§7），取代 Pixiv 章節截斷版。MPU 年產量以 740 枚為準（《容許範圍內》早期估計約 760 已修訂，見<a href="/mes-e-reader-card-v1-2/">讀者導讀卡 v1.2</a>）。</p>
+<p>系列索引：<a href="/mes-e-index/">MES-E飛船｜Kokko世界觀小說系列</a>。Pixiv 系列頁：<a href="https://www.pixiv.net/novel/series/16681249">https://www.pixiv.net/novel/series/16681249</a></p>
+</article>
+<footer class="site-footer"><a href="/">← 回 Kokko_X 首頁</a>　·　<a href="/mes-e-index/">系列索引</a>　·　Kokko_X　·　2026-12-13</footer>
+</body>
+</html>

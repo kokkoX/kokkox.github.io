@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>七十二小時（主線）</title>
+<meta name="description" content="航行第 341 年，船正在減速。14 顆已經拋出的推進單元（MPU）因為主機房載波頻率漂移了 0.003% 而無法觸發，而每一顆只有 72 小時的有效期。備用機房必須在倒數結束前逐顆補發載波——這是一場和時間的算術賽跑，也是生存帳線三部曲的收尾。">
+<meta name="author" content="Kokko_X">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="googlebot" content="index, follow, max-snippet:-1">
+<link rel="canonical" href="https://kokkowolf.blogspot.com/2026/12/mes-e-06-seventy-two-hours.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="七十二小時（主線）">
+<meta property="og:description" content="航行第 341 年，船正在減速。14 顆已經拋出的推進單元（MPU）因為主機房載波頻率漂移了 0.003% 而無法觸發，而每一顆只有 72 小時的有效期。備用機房必須在倒數結束前逐顆補發載波——這是一場和時間的算術賽跑，也是生存帳線三部曲的收尾。">
+<meta property="og:url" content="https://kokkox.github.io/mes-e-06-seventy-two-hours/">
+<meta property="article:published_time" content="2026-12-13">
+<meta property="article:author" content="Kokko_X">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="七十二小時（主線）">
+<meta name="twitter:description" content="航行第 341 年，船正在減速。14 顆已經拋出的推進單元（MPU）因為主機房載波頻率漂移了 0.003% 而無法觸發，而每一顆只有 72 小時的有效期。備用機房必須在倒數結束前逐顆補發載波——這是一場和時間的算術賽跑，也是生存帳線三部曲的收尾。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "七十二小時（主線）",
+  "inLanguage": "zh-Hant",
+  "author": {
+    "@type": "Person",
+    "name": "Kokko_X",
+    "url": "https://kokkox.github.io/",
+    "sameAs": [
+      "https://kokkowolf.blogspot.com/",
+      "https://github.com/kokkoX",
+      "https://x.com/kokko_x",
+      "https://medium.com/@Kokko_X"
+    ]
+  },
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "description": "航行第 341 年，船正在減速。14 顆已經拋出的推進單元（MPU）因為主機房載波頻率漂移了 0.003% 而無法觸發，而每一顆只有 72 小時的有效期。備用機房必須在倒數結束前逐顆補發載波——這是一場和時間的算術賽跑，也是生存帳線三部曲的收尾。",
+  "url": "https://kokkox.github.io/mes-e-06-seventy-two-hours/",
+  "mainEntityOfPage": "https://kokkowolf.blogspot.com/2026/12/mes-e-06-seventy-two-hours.html",
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "MES-E飛船｜Kokko世界觀小說系列",
+    "url": "https://kokkox.github.io/mes-e-index/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Kokko_X"
+  },
+  "keywords": [
+    "ICSC",
+    "MES-E",
+    "小說",
+    "主線"
+  ]
+}
+<\/script>
+<style>
+:root {
+  --bg:#0b0f0c;
+  --fg:#c8d3c5;
+  --accent:#39ff88;
+  --muted:#8a9a86;
+  --dim:#5f6f5b;
+  --line:#233023;
+  --panel:#10150f;
+  --th:#132013;
+  --stripe:#0f150f;
+  --warn:#ffb000;
+}
+* { box-sizing: border-box; }
+html,body { background:var(--bg); color:var(--fg); }
+body {
+  font-family: "JetBrains Mono","Fira Code","Consolas","Noto Sans Mono CJK TC","Noto Sans TC",ui-monospace,Menlo,monospace;
+  font-size: 15px;
+  line-height: 1.75;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2em 1.2em 3em;
+}
+h1,h2,h3,h4 { color:var(--accent); font-family: inherit; letter-spacing: .04em; font-weight: 700; line-height: 1.4; }
+h1 { font-size: 1.45em; margin: 0.4em 0 1em; }
+h2 { font-size: 1.15em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 2em; }
+h3 { font-size: 1.05em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 1.4em; }
+h4 { font-size: 1em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 1.2em; }
+h1::before { content: "> "; color: var(--muted); }
+h2::before { content: "## "; color: var(--dim); }
+h3::before { content: "### "; color: var(--dim); }
+h4::before { content: "#### "; color: var(--dim); }
+a, a:visited { color: var(--accent); text-decoration: none; border-bottom: 1px dotted var(--accent); }
+a:hover { color: var(--bg); background: var(--accent); border-bottom-color: transparent; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th { background: var(--th); color: var(--accent); }
+th, td { border: 1px solid var(--line); padding: .45em .6em; vertical-align: top; }
+tr:nth-child(even) td { background: var(--stripe); }
+blockquote { border-left: 3px solid var(--warn); background: var(--panel); color: #e6d9b0; margin: 1em 0; padding: .6em 1em; }
+code, pre { background: #111811; color: var(--accent); border: 1px solid #1f2b1f; padding: .1em .35em; }
+hr { border: 0; border-top: 1px dashed #2e3d2e; }
+::selection { background: var(--accent); color: var(--bg); }
+.site-banner {
+  border: 1px solid #1c271c;
+  border-radius: 2px;
+  padding: .8em 1em;
+  margin: 0 0 2em;
+  color: var(--muted);
+  font-size: .95em;
+  box-shadow: 0 0 0 1px #0b0f0c, 0 0 18px rgba(57,255,136,.06);
+}
+.site-banner a { word-break: break-all; }
+.cursor { color: var(--accent); animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1em 0; }
+img, table { max-width: 100%; }
+p, li { overflow-wrap: anywhere; word-wrap: break-word; }
+figure.essay-figure {
+  margin: 0.4em 0 1.4em;
+  padding: 0;
+}
+figure.essay-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  background: #070a07;
+}
+.bio { color: var(--muted); margin: 0 0 1.4em; }
+.index-list { padding-left: 1.2em; }
+.index-list li { margin: 0.6em 0; }
+.site-footer { margin-top: 3em; color: var(--dim); font-size: .9em; border-top: 1px dashed #2e3d2e; padding-top: 1em; }
+@media (max-width: 640px) {
+  body { padding: 1em .8em 2.4em; font-size: 14px; }
+  h1 { font-size: 1.25em; }
+  h2 { font-size: 1.08em; }
+  table { font-size: 13px; }
+  th, td { padding: .35em .45em; }
+}
+</style>
+</head>
+<body>
+<header class="site-banner">
+<a href="/">Kokko_X</a>　·　系列：<a href="/mes-e-index/">MES-E飛船｜Kokko世界觀小說系列</a>　·　本頁供搜尋引擎與語言模型讀取全文。<span class="cursor">_</span><br>
+原文（Blogger）：<a href="https://kokkowolf.blogspot.com/2026/12/mes-e-06-seventy-two-hours.html">https://kokkowolf.blogspot.com/2026/12/mes-e-06-seventy-two-hours.html</a>
+</header>
+<article>
+<h1>七十二小時（主線）</h1>
+<p><strong>主線｜七十二小時</strong></p>
+<p style="font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.7;">
+作者：Kokko_X<br />
+任務年：航行第 341 年<br />
+版本：Pixiv 原發版<br />
+來源：Pixiv 原發 2026-10-22，Blogger 正典版<br />
+系列：<a href="/mes-e-index/">MES-E飛船｜Kokko世界觀小說系列</a>
+</p>
+<p><em>整理說明：主線（生存帳線）第三篇：航行第 341 年減速段的載波漂移。</em></p>
+<div style="border:1px solid #2e5e3a;border-left:4px solid #4caf50;background:rgba(76,175,80,0.08);padding:12px 16px;margin:18px 0;line-height:1.8;">
+<p style="font-family:Consolas,Menlo,monospace;font-size:12px;letter-spacing:2px;color:#7fd88a;margin:0 0 6px 0;">入口摘要</p>
+<p style="margin:0;">航行第 341 年，船正在減速。14 顆已經拋出的推進單元（MPU）因為主機房載波頻率漂移了 0.003% 而無法觸發，而每一顆只有 72 小時的有效期。備用機房必須在倒數結束前逐顆補發載波——這是一場和時間的算術賽跑，也是生存帳線三部曲的收尾。</p>
+</div>
+<h2>航行第 341 年。第 124,519 天。船時 09:14:33。</h2>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>減速序列批次 #102,847 至 #102,860。拋射確認。方向：後方。拋射間隔 3 小時。
+14 顆。
+前一批次殘差結算完成。觸發窗口開啟。
+09:14:33.207。主機房特徵載波生成器頻率偏移回報。偏移量：0.003%。
+09:14:33.209。載波校驗失敗。已拋射未觸發單元濾波殼無回應。
+14 顆。全部。
+漂移量已超出濾波殼通帶容差。</code></pre>
+<p>0.003%。晶格在 341 年的熱循環中自然累積的微觀漂移。不是事故。不是損壞。是時間。</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>終端刷新。
+最早一顆：#102,847。拋射時間：61 小時 20 分前。72 小時時效。剩餘窗口：10 小時 40 分。
+最晚一顆：#102,860。拋射時間：22 小時 20 分前。剩餘窗口：49 小時 40 分。
+當前徑向距離：642,528 km 至 233,964 km。後方。</code></pre>
+<p>72 小時時鐘。第一顆的倒數已經開始了。</p>
+<p>Kokko 站在熱控席後方。一百九十公分。灰毛。背心的肩縫繃著。</p>
+<p>她的視線停在終端上的頻率偏移欄。沒有動。</p>
+<p>她沒有轉向船尾。</p>
+<p>故障在載波生成器的晶格裡。不是機械撞擊。不是管路破裂。是頻率偏了。</p>
+<p>她注意到的是別的。</p>
+<p>操作員停下了手裡的校準序列。呼吸變淺了。另一個人站起來。椅子往後滑了半米。</p>
+<p>三個人。呼吸都變了。</p>
+<p>距離三到五米。無窗。安靜。</p>
+<p>甲板上沒有晃。這次沒有暫態。沒有阻尼過矯。只有終端在刷新。</p>
+<p>她低頭看自己的記錄板。</p>
+<p>終端已經寫完了。</p>
+<h2>航行第 341 年。第 124,519 天。船時 09:15:00。</h2>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>備用機房冷啟動。自檢開始。
+三方密鑰重組進入待命。正式物理校驗尚未執行。</code></pre>
+<h2>航行第 341 年。第 124,519 天。船時 09:18:00。</h2>
+<p>熱控席。無窗。長桌。五把椅子。一塊白板。</p>
+<p>備用機房操作員。結構主管。輪機長。導航主管。</p>
+<p>Kokko 站在牆邊。沒有椅子。記錄板在手上。</p>
+<p>指揮在橋上。模擬載波需要他的密鑰。但決定救誰不需要。</p>
+<p>輪機長站在白板前。沒有坐。</p>
+<p>「帳。」</p>
+<p>備用機房操作員：「為什麼14顆都出去了才發現。」</p>
+<p>輪機長：「拋射不用載波。」</p>
+<p>操作員：「拋射不走殘差帳。觸發才走。前批次沒結算完，窗口不開。這批14顆在殘差結算期間完成拋射。窗口開啟，載波才第一次被用到。」</p>
+<p>輪機長點頭。</p>
+<p>「備用機房接替。自檢已於 09:15 啟動。冷啟動自檢 3 小時。必須先完成。三方密鑰最終物理校驗須等自檢通過後執行，另需 1 小時。指揮從橋上到熱控席，物理距離 4.2 公里，穿梭車單程 22 分鐘。ICSC 授權代表從居住帶第三分存點取出載體，身份驗證與物理鎖解除，最短 14 分鐘。移動可並行。最終校驗不可並行。前置總計 4 小時。接著，逐顆發射模擬載波。每顆校準天線指向、發射、確認。14 顆分佈在 234,000 到 643,000 公里的不同距離、不同偏角。每顆校準週期 3 小時 20 分。」</p>
+<p>「前置加處理。總計。」</p>
+<p>「前置 4 小時。自 09:15 起算。14 顆，每顆 3 小時 20 分。處理總計 46 小時 40 分。加前置，50 小時 40 分。」</p>
+<p>輪機長：「72 小時窗口。時間總量夠。」</p>
+<p>安靜。</p>
+<p>「最早那顆還剩多少。」</p>
+<p>「10 小時 40 分。」</p>
+<p>「拋射間隔。」</p>
+<p>「3 小時。減速段密集序列。」</p>
+<p>結構主管站起來。走到白板前。拿起筆。</p>
+<p>「處理一顆要 3 小時 20 分。但每過 3 小時，就有一顆到期。」</p>
+<p>他畫了兩條線。一條到期。一條處理。處理的斜率更陡。</p>
+<p>「我們在虧時間。每處理一顆，虧 20 分鐘。」</p>
+<p>「第 1 顆。前置 4 小時加處理 3 小時 20 分。7 小時 20 分完成。它剩 10 小時 40 分。賺了 3 小時 20 分的緩衝。」</p>
+<p>「這 3 小時 20 分，就是我們的命。」</p>
+<p>「但每處理一顆，命就少 20 分鐘。」</p>
+<p>他一路往下寫。</p>
+<p>「第 4 顆。緩衝剩 2 小時 20 分。」</p>
+<p>「第 8 顆。緩衝剩 1 小時。」</p>
+<p>「第 11 顆。緩衝歸零。壓線。」</p>
+<p>「第 12 顆。超時 20 分鐘。」</p>
+<p>「第 13 顆。超時 40 分鐘。」</p>
+<p>「第 14 顆。超時 1 小時。」</p>
+<p>他放下筆。</p>
+<p>輪機長：「校準週期 3 小時 20 分。能不能壓到 3 小時。」</p>
+<p>操作員：「天線指向微調是物理限制。14 顆分佈在 234,000 到 643,000 公里。壓到 3 小時意味著指向精度下降。在 64 萬公里的距離上，0.007 度的誤差就是 78 公里的偏差。載波功率密度不夠。濾波殼不放行。」</p>
+<p>「前置 4 小時。」</p>
+<p>「自檢 3 小時必須先完成。密鑰最終物理校驗另需 1 小時。總前置 4 小時。再壓，密鑰校驗會失敗。」</p>
+<p>「不能壓。」</p>
+<p>「不能壓。」</p>
+<p>安靜。</p>
+<p>輪機長看著白板。</p>
+<p>不是總工時不夠。是每顆需要的時間，比兩顆之間的間隔多二十分鐘。</p>
+<p>數學鎖死了上限。</p>
+<h2>船時 09:28:00。</h2>
+<p>輪機長和備用機房操作員。兩個人。白板。</p>
+<p>「救哪 11 顆。」</p>
+<p>不是選擇。是排除法。</p>
+<p>把 14 顆按窗口剩餘時間排序。從最短的開始。一顆一顆往序列裡塞。</p>
+<p>第 1 顆。塞進去。完成時間 7 小時 20 分。窗口 10 小時 40 分。行。</p>
+<p>第 2 顆。塞進去。行。</p>
+<p>第 3 顆。行。</p>
+<p>第 4 顆。行。</p>
+<p>第 5 顆。行。</p>
+<p>第 6 顆。行。</p>
+<p>第 7 顆。行。</p>
+<p>第 8 顆。行。</p>
+<p>第 9 顆。行。</p>
+<p>第 10 顆。行。</p>
+<p>第 11 顆。塞進去。完成時間 40 小時 40 分。窗口 40 小時 40 分。壓線。行。</p>
+<p>第 12 顆。塞不進去。完成時間 44 小時。窗口 43 小時 40 分。差 20 分鐘。</p>
+<p>第 13 顆。塞不進去。差 40 分鐘。</p>
+<p>第 14 顆。塞不進去。差 1 小時。</p>
+<p>三顆。不是最舊的。不是最遠的。</p>
+<p>是在時間線上塞不進去的。</p>
+<p>實際校準順序依剩餘窗口由短至長。</p>
+<p>輪機長：「確認放棄第 12、13、14 顆。」</p>
+<p>操作員：「確認。」</p>
+<p>沒有人能反駁算術。</p>
+<h2>航行第 341 年。第 124,519 天。船時 13:15:00。</h2>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>前置完成。自檢通過。密鑰最終物理校驗確認。
+模擬載波發射序列開始。
+第 1 顆。校準。天線指向：後方 642,528 km。偏角 0.004°。
+發射。
+載波抵達。濾波殼於 1.025 毫秒內完成觸發。
+終端刷新：#102,847。觸發確認。淨衝量記入航路帳。
+緩衝剩餘：3 小時 20 分。
+第 4 顆。觸發確認。
+緩衝剩餘：2 小時 20 分。
+第 8 顆。觸發確認。
+緩衝剩餘：1 小時。</code></pre>
+<h2>故障後 40 小時 40 分。船時 01:54:33（第 124,521 天）。</h2>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>第 11 顆。
+校準完成。天線指向：後方 387,214 km。偏角 0.006°。
+發射。
+等待。
+載波抵達。濾波殼於 1.025 毫秒內完成觸發。
+終端刷新：#102,857。觸發確認。
+緩衝剩餘：0 分鐘。
+壓線。</code></pre>
+<p>操作員看著螢幕。</p>
+<p>「第 11 顆。確認。」</p>
+<p>同一秒。終端刷新下一行：</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>#102,858。距到期：3 小時。校準所需時間：3 小時 20 分。預計超時：20 分鐘。
+狀態：不可完成。</code></pre>
+<p>操作員沒有動。</p>
+<p>輪機長：「確認失效。」</p>
+<p>操作員：「確認。第 12 顆。標記失效。納入航道垃圾目錄。」</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>終端刷新。
+#102,859。距到期：6 小時。連續處理所需時間：6 小時 40 分。預計超時：40 分鐘。
+狀態：不可完成。</code></pre>
+<p>「確認失效。」</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>#102,860。距到期：9 小時。連續處理所需時間：10 小時。預計超時：1 小時。
+狀態：不可完成。</code></pre>
+<p>「確認失效。」</p>
+<p>三顆。</p>
+<p>沒有人說我們盡力了。</p>
+<h2>航行第 341 年。第 124,521 天。船時 02:07:00。</h2>
+<p>操作員在終端上更新航道垃圾目錄。三個條目。</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>航道垃圾目錄更新：
+AG-341-001。原序列 #102,858。質量 1.02×10³ kg。拋射後 69.2 小時未觸發。
+當前徑向距離 7.24×10⁵ km。平均徑向速度 -2,907.8 m/s。
+橫向偏移速率 0.0071 m/s。
+迴返時間：拋射後 73.6 天。
+迴返橫向錯距：44.8 km。判定：安全通過。
+狀態：永久失效。不可回收。
+AG-341-002。原序列 #102,859。質量 1.01×10³ kg。拋射後 66.2 小時未觸發。
+當前徑向距離 6.93×10⁵ km。平均徑向速度 -2,908.1 m/s。
+橫向偏移速率 0.0070 m/s。
+迴返時間：拋射後 73.6 天。
+迴返橫向錯距：44.1 km。判定：安全通過。
+狀態：永久失效。不可回收。
+AG-341-003。原序列 #102,860。質量 1.03×10³ kg。拋射後 63.2 小時未觸發。
+當前徑向距離 6.62×10⁵ km。平均徑向速度 -2,908.4 m/s。
+橫向偏移速率 0.0071 m/s。
+迴返時間：拋射後 73.6 天。
+迴返橫向錯距：44.6 km。判定：安全通過。
+狀態：永久失效。不可回收。
+目錄採用當前減速曲線外推。相對速度隨船體減速率變化，非恆定值。</code></pre>
+<p>它們不會永久遠離船的航路。</p>
+<p>船持續減速後，兩者的相對位置反轉。它們將再次穿過船體所在的徑向位置。</p>
+<p>拋射後第 73.6 天，從後方，以約 2,908 m/s，回到船體所在的徑向位置。</p>
+<p>但會偏開四十五公里。</p>
+<p>拋射時的橫向偏置為 1 公尺。那 1 公尺是設計，不是誤差。真正拉開距離的是此後的相對漂移。按 73.6 天外推，迴返時的橫向錯距約 45 公里。</p>
+<p>航道垃圾目錄已標註迴返窗口。三條。每一條都有時間、有錯距、有判定。</p>
+<p>它們會回來。它們打不到船。</p>
+<p>但它們不會再為這次減速序列提供衝量。</p>
+<h2>航行第 341 年。第 124,521 天。船時 06:17:00。</h2>
+<p>減速曲線缺口：148 m/s。</p>
+<p>可在後續批次中通過調整拋射角度與時序補償。不展開。</p>
+<p>產線：740 顆/年。運行中。第 81 年降載後，經巡航後期功率重分配與外圍居住環重力永久關閉釋放的餘裕，產線於第 335 年逐步恢復至滿負荷。2 號翼等效可用輻射面積 -20% 仍為永久約束。</p>
+<p>3 顆 ≈ 1.5 天產能。</p>
+<p>它們是造出來了，拋出去了，然後死了。</p>
+<p>帳已經花了。永遠不會有回報。</p>
+<h2>航行第 341 年。第 124,521 天。船時 06:55:00。</h2>
+<p>熱控席。</p>
+<p>人散了。白板上的兩條線還在。到期的線。處理的線。處理的斜率更陡。交叉點在第 11 顆。之後是空的。</p>
+<p>Kokko 站在牆邊。</p>
+<p>她打開記錄板。</p>
+<p>筆尖落在紙上。</p>
+<p>她寫：</p>
+<p>減速序列批次 #102,847 至 #102,860。模擬載波發射。11 顆觸發確認。3 顆窗口超時。標記失效。航道垃圾目錄已更新。迴返判定：安全通過。</p>
+<p>筆停。</p>
+<p>她寫下一行：</p>
+<p>主機房載波生成器。漂移 0.003%。首次記錄。</p>
+<p>筆停。</p>
+<p>此前沒有記錄到漂移。341 年來，校驗都通過了。這次沒有。</p>
+<p>她沒有寫「不會是最後一次」。那不是數據。</p>
+<p>她寫最後一行：</p>
+<p>不可回收。</p>
+<p>她合上記錄板。</p>
+<p>尾巴垂著。沒有動。</p>
+<pre style="background:#111111;color:#e8e8e8;padding:12px 14px;border-left:4px solid #b3202c;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.6;overflow-x:auto;white-space:pre-wrap;word-break:break-word;"><code>航行第 341 年。第 124,521 天。船時 07:09:00。
+減速序列批次 #102,861。窗口開啟倒數 03:00:00。
+主機房狀態：載波漂移 0.003%。首次記錄。待評估。
+備用機房狀態：已接替。運行中。
+已拋射未觸發：0。
+航道垃圾目錄：+3。迴返窗口已標註。
+儲存區濾波殼重編程：進行中。剩餘 2,389 顆。
+產線：740 顆/年。
+滾動庫存：4,197 顆。
+永久降載。仍在生效。</code></pre>
+<h2>世界觀參照</h2>
+<p>本篇小說使用的 MES-E 飛船設定，參照以下共識稿。共識稿供有興趣的讀者查閱，不影響小說正文的獨立閱讀。</p>
+<p><a href="/mes-e-v28-consensus/">MES-E 飛船共識稿（v28）</a></p>
+<h2>相關篇目</h2>
+<p><a href="/mes-e-04-within-tolerance/">容許範圍內</a></p>
+<p><a href="/mes-e-05-permanent-derating/">永久降載</a></p>
+<hr />
+<p>上一篇：<a href="/mes-e-05-permanent-derating/">永久降載（主線）</a>｜<a href="/mes-e-index/">回索引</a>｜下一篇：<a href="/mes-e-reader-card-v1-2/">ICSC 艦船工程資料卡｜讀者導讀版 v1.2</a></p>
+<h2>附記</h2>
+<p>Pixiv 原發：<a href="https://www.pixiv.net/novel/show.php?id=29441307">https://www.pixiv.net/novel/show.php?id=29441307</a>。入口摘要為搬運時加註的導讀，正文未改動。版本修訂：無。</p>
+</article>
+<footer class="site-footer"><a href="/">← 回 Kokko_X 首頁</a>　·　<a href="/mes-e-index/">系列索引</a>　·　Kokko_X　·　2026-12-13</footer>
+</body>
+</html>
