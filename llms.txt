@@ -28,7 +28,7 @@ Factual writing (incident reports and essays) and fictional character worldbuild
 
 - [MES-E飛船｜Kokko世界觀小說系列（索引） (GitHub Pages)](https://kokkox.github.io/mes-e-index/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-index.html
 - [終端登記摘錄 RECV-04／KOKKO (GitHub Pages)](https://kokkox.github.io/icsc-recv-04-registration/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/icsc-recv-04-registration.html
-- [借日｜RECV-04／Kokko 初登場（前前前傳・主線） (GitHub Pages)](https://kokkox.github.io/mes-e-01-borrowing-the-sun/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-01-borrowing-the-sun.html
+- [借日｜RECV-04／Kokko 初登場（前前前傳・主線） (GitHub Pages)](https://kokkox.github.io/borrow-sol/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-01-borrowing-the-sun.html
 - [便宜（前前傳・主線） (GitHub Pages)](https://kokkox.github.io/mes-e-02-cheap/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-02-cheap.html
 - [MES-E 設計共識稿 v28 完整版 (GitHub Pages)](https://kokkox.github.io/mes-e-v28-consensus/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-v28-consensus.html
 - [容許範圍內（主線） (GitHub Pages)](https://kokkox.github.io/mes-e-04-within-tolerance/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-04-within-tolerance.html
