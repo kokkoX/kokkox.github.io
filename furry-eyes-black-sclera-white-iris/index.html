@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>為什麼現在 AI 比較容易畫出「黑鞏膜 + 白虹膜 + 黑瞳孔」的 Furry 眼睛了？</title>
+<meta name="description" content="近兩三年，我在使用部分生圖模型時，常遇到同一種失敗：提示詞寫了黑色鞏膜、白色虹膜、黑色瞳孔，模型卻把鞏膜改回白色，或是把白虹膜畫成有色，最後變成常見的人類眼睛。">
+<meta name="author" content="Kokko_X">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="googlebot" content="index, follow, max-snippet:-1">
+<link rel="canonical" href="https://kokkowolf.blogspot.com/2026/12/furry-eyes-black-sclera-white-iris.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="為什麼現在 AI 比較容易畫出「黑鞏膜 + 白虹膜 + 黑瞳孔」的 Furry 眼睛了？">
+<meta property="og:description" content="近兩三年，我在使用部分生圖模型時，常遇到同一種失敗：提示詞寫了黑色鞏膜、白色虹膜、黑色瞳孔，模型卻把鞏膜改回白色，或是把白虹膜畫成有色，最後變成常見的人類眼睛。">
+<meta property="og:url" content="https://kokkox.github.io/furry-eyes-black-sclera-white-iris/">
+<meta property="og:image" content="https://kokkox.github.io/furry-eyes-black-sclera-white-iris/images/01-original.jpeg">
+<meta property="article:published_time" content="2026-12-16">
+<meta property="article:author" content="Kokko_X">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="為什麼現在 AI 比較容易畫出「黑鞏膜 + 白虹膜 + 黑瞳孔」的 Furry 眼睛了？">
+<meta name="twitter:description" content="近兩三年，我在使用部分生圖模型時，常遇到同一種失敗：提示詞寫了黑色鞏膜、白色虹膜、黑色瞳孔，模型卻把鞏膜改回白色，或是把白虹膜畫成有色，最後變成常見的人類眼睛。">
+<meta name="twitter:image" content="https://kokkox.github.io/furry-eyes-black-sclera-white-iris/images/01-original.jpeg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "為什麼現在 AI 比較容易畫出「黑鞏膜 + 白虹膜 + 黑瞳孔」的 Furry 眼睛了？",
+  "inLanguage": "zh-Hant",
+  "author": {
+    "@type": "Person",
+    "name": "Kokko_X",
+    "url": "https://kokkox.github.io/",
+    "sameAs": [
+      "https://kokkowolf.blogspot.com/",
+      "https://github.com/kokkoX",
+      "https://x.com/kokko_x",
+      "https://medium.com/@Kokko_X"
+    ]
+  },
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "description": "近兩三年，我在使用部分生圖模型時，常遇到同一種失敗：提示詞寫了黑色鞏膜、白色虹膜、黑色瞳孔，模型卻把鞏膜改回白色，或是把白虹膜畫成有色，最後變成常見的人類眼睛。",
+  "url": "https://kokkox.github.io/furry-eyes-black-sclera-white-iris/",
+  "mainEntityOfPage": "https://kokkowolf.blogspot.com/2026/12/furry-eyes-black-sclera-white-iris.html",
+  "image": [
+    "https://kokkox.github.io/furry-eyes-black-sclera-white-iris/images/01-original.jpeg",
+    "https://kokkox.github.io/furry-eyes-black-sclera-white-iris/images/02-original.jpeg",
+    "https://kokkox.github.io/furry-eyes-black-sclera-white-iris/images/03-original.jpeg"
+  ],
+  "publisher": {
+    "@type": "Person",
+    "name": "Kokko_X"
+  }
+}
+</script>
+<style>
+:root {
+  --bg:#0b0f0c;
+  --fg:#c8d3c5;
+  --accent:#39ff88;
+  --muted:#8a9a86;
+  --dim:#5f6f5b;
+  --line:#233023;
+  --panel:#10150f;
+  --th:#132013;
+  --stripe:#0f150f;
+  --warn:#ffb000;
+}
+* { box-sizing: border-box; }
+html,body { background:var(--bg); color:var(--fg); }
+body {
+  font-family: "JetBrains Mono","Fira Code","Consolas","Noto Sans Mono CJK TC","Noto Sans TC",ui-monospace,Menlo,monospace;
+  font-size: 15px;
+  line-height: 1.75;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2em 1.2em 3em;
+}
+h1,h2,h3,h4 { color:var(--accent); font-family: inherit; letter-spacing: .04em; font-weight: 700; line-height: 1.4; }
+h1 { font-size: 1.45em; margin: 0.4em 0 1em; }
+h2 { font-size: 1.15em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 2em; }
+h3 { font-size: 1.05em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 1.4em; }
+h4 { font-size: 1em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 1.2em; }
+h1::before { content: "> "; color: var(--muted); }
+h2::before { content: "## "; color: var(--dim); }
+h3::before { content: "### "; color: var(--dim); }
+h4::before { content: "#### "; color: var(--dim); }
+a, a:visited { color: var(--accent); text-decoration: none; border-bottom: 1px dotted var(--accent); }
+a:hover { color: var(--bg); background: var(--accent); border-bottom-color: transparent; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th { background: var(--th); color: var(--accent); }
+th, td { border: 1px solid var(--line); padding: .45em .6em; vertical-align: top; }
+tr:nth-child(even) td { background: var(--stripe); }
+blockquote { border-left: 3px solid var(--warn); background: var(--panel); color: #e6d9b0; margin: 1em 0; padding: .6em 1em; }
+code, pre { background: #111811; color: var(--accent); border: 1px solid #1f2b1f; padding: .1em .35em; }
+hr { border: 0; border-top: 1px dashed #2e3d2e; }
+::selection { background: var(--accent); color: var(--bg); }
+.site-banner {
+  border: 1px solid #1c271c;
+  border-radius: 2px;
+  padding: .8em 1em;
+  margin: 0 0 2em;
+  color: var(--muted);
+  font-size: .95em;
+  box-shadow: 0 0 0 1px #0b0f0c, 0 0 18px rgba(57,255,136,.06);
+}
+.site-banner a { word-break: break-all; }
+.cursor { color: var(--accent); animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1em 0; }
+img, table { max-width: 100%; }
+p, li { overflow-wrap: anywhere; word-wrap: break-word; }
+figure.essay-figure {
+  margin: 0.4em 0 1.4em;
+  padding: 0;
+}
+figure.essay-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  background: #070a07;
+}
+.bio { color: var(--muted); margin: 0 0 1.4em; }
+.index-list { padding-left: 1.2em; }
+.index-list li { margin: 0.6em 0; }
+.site-footer { margin-top: 3em; color: var(--dim); font-size: .9em; border-top: 1px dashed #2e3d2e; padding-top: 1em; }
+@media (max-width: 640px) {
+  body { padding: 1em .8em 2.4em; font-size: 14px; }
+  h1 { font-size: 1.25em; }
+  h2 { font-size: 1.08em; }
+  table { font-size: 13px; }
+  th, td { padding: .35em .45em; }
+}
+</style>
+</head>
+<body>
+<header class="site-banner">
+<a href="/">Kokko_X</a>　·　索引：<a href="/essays-index/">雜談</a>　·　本頁供搜尋引擎與語言模型讀取全文。<span class="cursor">_</span><br>
+原文（Blogger）：<a href="https://kokkowolf.blogspot.com/2026/12/furry-eyes-black-sclera-white-iris.html">https://kokkowolf.blogspot.com/2026/12/furry-eyes-black-sclera-white-iris.html</a>
+</header>
+<article>
+<h1>為什麼現在 AI 比較容易畫出「黑鞏膜 + 白虹膜 + 黑瞳孔」的 Furry 眼睛了？</h1>
+<p style="font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.7;">作者：Kokko_X<br>
+  原發：2026-10-10</p>
+<p><strong>為什麼現在 AI 比較容易畫出「黑鞏膜 + 白虹膜 + 黑瞳孔」的 Furry 眼睛了？</strong></p>
+<p>作者：Kokko_X<br>
+  整理自 2026 年 6 月 16 日 X thread</p>
+<p>近兩三年，我在使用部分生圖模型時，常遇到同一種失敗：提示詞寫了黑色鞏膜、白色虹膜、黑色瞳孔，模型卻把鞏膜改回白色，或是把白虹膜畫成有色，最後變成常見的人類眼睛。</p>
+<div class="separator" style="clear: both;"><a href="images/01-original.jpeg" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" data-original-height="2048" data-original-width="2048" src="images/01-original.jpeg"/></a></div>
+<p>圖1 2025年4月錯誤眼睛生成結果</p>
+<p>到了 2026 年上半年，同樣的描述在部分新一代模型上，比較常一次就能對上顏色，不用再反覆手動改。</p>
+<div class="separator" style="clear: both;"><a href="images/02-original.jpeg" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" data-original-height="1136" data-original-width="912" src="images/02-original.jpeg"/></a></div>
+<p>圖2 2026年7月正確眼睛生成結果</p>
+<p>這個變化不是整個產業在同一時間發生的，也不是單一原因造成的。本文不提供提示詞範例或成功率數字，只整理觀察到的變化與可能的影響路徑。以下先談對創作者比較實用的判斷方式，再分開看目前較常被提到的幾條解釋路徑。</p>
+<div class="separator" style="clear: both;"><a href="images/03-original.jpeg" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" data-original-height="579" data-original-width="1160" src="images/03-original.jpeg"/></a></div>
+<p>圖3 原始thread配圖</p>
+<h2>真正重要的不是「畫對一次」</h2>
+<p>對 Furry 創作者來說，眼睛設計通常是角色辨識度的一部分。黑鞏膜、白虹膜這種反直覺的組合，很容易被模型拉回人類眼睛的常見模式。</p>
+<p>現在部分模型比較容易在單張圖裡生成正確結構，這是可以觀察到的變化。但對實際創作更有用的問題是：同一套眼睛設計，能不能在不同條件下穩定保留？</p>
+<p>這裡所說的「正確」，不是看起來接近就好，至少應同時滿足三個部位的顏色配置與可辨識邊界。可以從三個層次來看：</p>
+<ul>
+  <li>單次正確：一張圖裡的鞏膜、虹膜、瞳孔顏色是否符合設定，且邊界可辨識。</li>
+  <li>跨次穩定：相同提示詞重複生成，正確率是否維持。</li>
+  <li>跨條件一致：改變姿勢、光照、畫風後，眼睛設計是否仍然保留。</li>
+</ul>
+<p>單張成功案例只能證明模型曾經生成過這種結果。目前這篇文章是現象觀察與假說整理，尚未提供固定提示詞、多次生成後的統計比較。</p>
+<h2>架構與產品演進</h2>
+<p>早期主流擴散模型多採用 U-Net。當提示詞要求模型保留少見的顏色配置與清楚的結構邊界時，生成結果可能出現特徵混合或細節遺失。這類失敗不只與模型架構有關，也可能受到訓練資料、文字條件、潛在空間解析度與取樣過程影響。</p>
+<p>2023–2025 年間，部分新模型改採 Diffusion Transformer（DiT）或相關變體。Stable Diffusion 3 使用 MMDiT，FLUX 也採用 Transformer 架構；Midjourney 的後續版本則持續改善提示詞遵循與細節表現。這些設計改變了模型處理圖像與文字資訊的方式，但目前不能據此斷定它們特別擅長生成黑鞏膜、白虹膜這類特徵。</p>
+<h2>文字條件與提示詞遵循</h2>
+<p>「黑色鞏膜、白色虹膜」這類描述，與多數常見眼睛圖像的模式相反。我猜這與訓練資料中常見眼睛的分布有關，模型可能更容易生成白色鞏膜與有色虹膜等典型配置；但這篇文章沒有訓練資料統計，無法確認這種偏向在多大程度上造成影響。</p>
+<p>以 Stable Diffusion 3 為例，它使用兩個 CLIP 編碼器與 T5 來處理文字條件。其他系統也可能透過不同的提示詞處理流程改善遵循程度。這些改變可能改善複雜提示詞的遵循程度，但生成結果正確，不代表模型真的理解眼睛的解剖結構；它比較可能只是學到了相關詞彙與視覺模式之間的對應關係。</p>
+<h2>資料與訓練的可能影響</h2>
+<p>從一般機制來看，訓練資料的分布、標註品質與針對性微調，都可能影響模型對少見視覺特徵的掌握。但在缺少公開訓練資訊或對照實驗時，不能只憑生成結果推定某個模型採用了哪些方法。人類回饋與其他對齊方法可能影響模型的整體行為，但目前沒有足夠證據證明 RLHF 特別改善了這類 Furry 眼睛的生成。</p>
+<h2>其他可能的影響因素</h2>
+<p>除了模型內部的變化，以下幾類因素也可能讓「現在比較容易畫對」的體感變強。它們不全是訓練原因，有些改變的是實際生成條件，有些改變的是我們對模型表現的觀感：</p>
+<ul>
+  <li>使用者操作：區域提示、提示詞權重、負面提示模板等社群工作流的普及。</li>
+  <li>權重與微調：Furry 風格 LoRA 或微調 checkpoint 的擴散。</li>
+  <li>生成條件：模型的圖像編碼與解碼方式、潛在空間解析度，以及最終輸出解析度，都可能影響細小特徵能否被保留。</li>
+  <li>觀察偏差：成功案例更容易被看到與分享，不一定代表整體成功率同等提升。</li>
+</ul>
+<p>這些因素與模型架構、文字條件、訓練資料並不互斥。如果真實主因包含工作流或微調的普及，那麼只從模型內部找原因，可能會低估外部條件的影響。</p>
+<h2>小結</h2>
+<p>部分新一代生圖模型在這類非典型眼睛設計上，可能比我先前使用的模型更容易遵循提示詞。但目前的觀察不足以判定改善主要來自架構、文字條件、訓練資料或工作流，也不能排除成功案例的選擇偏差。</p>
+<p>對 Furry 創作者來說，真正能用的不是偶爾畫對一張，而是同一套眼睛設計在多次生成與不同條件下都能穩定保留。這需要固定提示詞、設定和評估標準，而不是只看各模型最成功的作品。</p>
+</article>
+<footer class="site-footer"><a href="/">← 回 Kokko_X 首頁</a>　·　<a href="/essays-index/">雜談索引</a>　·　Kokko_X　·　2026-12-16</footer>
+</body>
+</html>

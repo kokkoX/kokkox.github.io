@@ -19,12 +19,24 @@ Factual writing (incident reports and essays) and fictional character worldbuild
 - [FurLiner MyoMesh：毛皮下面缺的那一層 (GitHub Pages)](https://kokkox.github.io/furliner-myomesh/): Concept proposal v0.4 (2026-12-13; canonical on Blogger at https://kokkowolf.blogspot.com/2026/12/furliner-myomesh.html) for a passive, breathable, modular foamed-TPU Gyroid lattice under-layer (FurLiner MyoMesh) for slim animatronic fursuits.
 - [乾淨地活著，有風格地說話：四格狼還是不是同一隻 (GitHub Pages)](https://kokkox.github.io/clean-living-styled-speaking/): Essay (2026-12-13; canonical on Blogger at https://kokkowolf.blogspot.com/2026/12/clean-living-styled-speaking.html) on whether a furry wolf avatar stays the same identity across expressions and styles in generative avatar mass production; separates what the images show, what the report self-claims, and what is unproven.
 
+- [雜談｜Kokko_X 文章索引 (GitHub Pages)](https://kokkox.github.io/essays-index/): Index of 12 essays (雜談) in original publication order; canonical at https://kokkowolf.blogspot.com/2026/12/essays-index.html
+- [後遊玩時代 (GitHub Pages)](https://kokkox.github.io/post-play-era/): Essay; canonical at https://kokkowolf.blogspot.com/2026/12/post-play-era.html
+- [JK vs Preppy (GitHub Pages)](https://kokkox.github.io/jk-vs-preppy/): Essay; canonical at https://kokkowolf.blogspot.com/2026/12/jk-vs-preppy.html
+- [虛無五百億年：兩個 AI 如何回答「把你關進絕對虛無」 (GitHub Pages)](https://kokkox.github.io/fifty-billion-years-of-void/): Essay; canonical at https://kokkowolf.blogspot.com/2026/12/fifty-billion-years-of-void.html
+- [選項很多，卻看不出是誰：為什麼下一張有辨識度的頭像可能是一隻烏鴉 (GitHub Pages)](https://kokkox.github.io/distinctive-avatar-crow/): Essay; canonical at https://kokkowolf.blogspot.com/2026/12/distinctive-avatar-crow.html
+- [奇點吞噬度規之前 (GitHub Pages)](https://kokkox.github.io/before-the-singularity-swallows-the-metric/): Essay; canonical at https://kokkowolf.blogspot.com/2026/12/before-the-singularity-swallows-the-metric.html
+- [為什麼現在 AI 比較容易畫出「黑鞏膜 + 白虹膜 + 黑瞳孔」的 Furry 眼睛了？ (GitHub Pages)](https://kokkox.github.io/furry-eyes-black-sclera-white-iris/): Essay; canonical at https://kokkowolf.blogspot.com/2026/12/furry-eyes-black-sclera-white-iris.html
+- [形態控制的邊界：生物電網絡與跨物種重構的工程限制 (GitHub Pages)](https://kokkox.github.io/morphology-control-boundaries/): Essay; canonical at https://kokkowolf.blogspot.com/2026/12/morphology-control-boundaries.html
+- [Hugo：穿上皮毛的角色機器人，以及尚未回答的那一層 (GitHub Pages)](https://kokkox.github.io/hugo-character-robot/): Essay; canonical at https://kokkowolf.blogspot.com/2026/12/hugo-character-robot.html
+- [晶格與線：東京大學的肌肉骨骼腿，以及它與皮下那層的距離 (GitHub Pages)](https://kokkox.github.io/lattice-and-line-musculoskeletal-leg/): Essay; canonical at https://kokkowolf.blogspot.com/2026/12/lattice-and-line-musculoskeletal-leg.html
+- [有一天，公園裡會有這麼多角色在走 (GitHub Pages)](https://kokkox.github.io/furry-fandom-park/): Essay; canonical at https://kokkowolf.blogspot.com/2026/12/furry-fandom-park.html
+
 ## Fiction / Worldbuilding
 
 - [ICSC / TMI 技術外洩摘錄 v0.3｜RECV-04 / KOKKO (GitHub Pages)](https://kokkox.github.io/icsc-recv-04/): 〔創作〕 Fictional character specification (RECV-04 / KOKKO) from Kokko's fictional worldbuilding; not a real document, leak, or classified material.
 - [ICSC / TMI 技術外洩摘錄 v0.3 — Blogger 原文 (canonical)](https://kokkowolf.blogspot.com/2026/12/icsc-recv-04.html): 〔創作〕 Canonical Blogger copy of the same fictional character specification.
 
-### ICSC / MES-E series — MES-E飛船｜Kokko世界觀小說系列 (fiction, 17 posts; GitHub Pages mirrors, canonicals on Blogger)
+### ICSC / MES-E series — MES-E飛船｜Kokko世界觀小說系列 (fiction, 22 posts; GitHub Pages mirrors, canonicals on Blogger)
 
 - [MES-E飛船｜Kokko世界觀小說系列（索引） (GitHub Pages)](https://kokkox.github.io/mes-e-index/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-index.html
 - [終端登記摘錄 RECV-04／KOKKO (GitHub Pages)](https://kokkox.github.io/icsc-recv-04-registration/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/icsc-recv-04-registration.html
@@ -42,6 +54,11 @@ Factual writing (incident reports and essays) and fictional character worldbuild
 - [冷知識庫（番外） (GitHub Pages)](https://kokkox.github.io/mes-e-09-cold-knowledge-base/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-09-cold-knowledge-base.html
 - [抵達協議（主線） (GitHub Pages)](https://kokkox.github.io/mes-e-10-arrival-protocol/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-10-arrival-protocol.html
 - [待評估（前傳・主線） (GitHub Pages)](https://kokkox.github.io/mes-e-11-pending-evaluation/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-11-pending-evaluation.html
+- [FIELD EXTRACT: SILVER CAMRY / PHASE-UNCOUPLING SHROUD (GitHub Pages)](https://kokkox.github.io/icsc-silver-camry-field-extract/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/icsc-silver-camry-field-extract.html
+- [Kokko_設計史_給讀者_右尾標記 (GitHub Pages)](https://kokkox.github.io/mes-e-kokko-design-history-right-tail/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-kokko-design-history-right-tail.html
+- [神經帶拍號 (GitHub Pages)](https://kokkox.github.io/mes-e-neural-time-signature/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-neural-time-signature.html
+- [臨江仙·題 MES-E (GitHub Pages)](https://kokkox.github.io/mes-e-linjiangxian/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-linjiangxian.html
+- [題 TAV (GitHub Pages)](https://kokkox.github.io/mes-e-ti-tav/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-ti-tav.html
 
 ## Profiles
 
