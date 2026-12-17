@@ -19,7 +19,7 @@ Factual writing (incident reports and essays) and fictional character worldbuild
 - [FurLiner MyoMesh：毛皮下面缺的那一層 (GitHub Pages)](https://kokkox.github.io/furliner-myomesh/): Concept proposal v0.4 (2026-12-13; canonical on Blogger at https://kokkowolf.blogspot.com/2026/12/furliner-myomesh.html) for a passive, breathable, modular foamed-TPU Gyroid lattice under-layer (FurLiner MyoMesh) for slim animatronic fursuits.
 - [乾淨地活著，有風格地說話：四格狼還是不是同一隻 (GitHub Pages)](https://kokkox.github.io/clean-living-styled-speaking/): Essay (2026-12-13; canonical on Blogger at https://kokkowolf.blogspot.com/2026/12/clean-living-styled-speaking.html) on whether a furry wolf avatar stays the same identity across expressions and styles in generative avatar mass production; separates what the images show, what the report self-claims, and what is unproven.
 
-- [雜談｜Kokko_X 文章索引 (GitHub Pages)](https://kokkox.github.io/essays-index/): Index of 13 essays (雜談) in original publication order; canonical at https://kokkowolf.blogspot.com/2026/12/essays-index.html
+- [雜談｜Kokko_X 文章索引 (GitHub Pages)](https://kokkox.github.io/essays-index/): Index of 14 essays (雜談) in original publication order; canonical at https://kokkowolf.blogspot.com/2026/12/essays-index.html
 - [後遊玩時代 (GitHub Pages)](https://kokkox.github.io/post-play-era/): Essay; canonical at https://kokkowolf.blogspot.com/2026/12/post-play-era.html
 - [JK vs Preppy (GitHub Pages)](https://kokkox.github.io/jk-vs-preppy/): Essay; canonical at https://kokkowolf.blogspot.com/2026/12/jk-vs-preppy.html
 - [虛無五百億年：兩個 AI 如何回答「把你關進絕對虛無」 (GitHub Pages)](https://kokkox.github.io/fifty-billion-years-of-void/): Essay; canonical at https://kokkowolf.blogspot.com/2026/12/fifty-billion-years-of-void.html
@@ -30,6 +30,7 @@ Factual writing (incident reports and essays) and fictional character worldbuild
 - [Hugo：穿上皮毛的角色機器人，以及尚未回答的那一層 (GitHub Pages)](https://kokkox.github.io/hugo-character-robot/): Essay; canonical at https://kokkowolf.blogspot.com/2026/12/hugo-character-robot.html
 - [晶格與線：東京大學的肌肉骨骼腿，以及它與皮下那層的距離 (GitHub Pages)](https://kokkox.github.io/lattice-and-line-musculoskeletal-leg/): Essay; canonical at https://kokkowolf.blogspot.com/2026/12/lattice-and-line-musculoskeletal-leg.html
 - [有一天，公園裡會有這麼多角色在走 (GitHub Pages)](https://kokkox.github.io/furry-fandom-park/): Essay; canonical at https://kokkowolf.blogspot.com/2026/12/furry-fandom-park.html
+- [我的論壇討論自律規則（舊筆記整理） (GitHub Pages)](https://kokkox.github.io/forum-discussion-self-discipline-rules/): Essay; canonical at https://kokkowolf.blogspot.com/2026/12/forum-discussion-self-discipline-rules.html
 
 ## Fiction / Worldbuilding
 
