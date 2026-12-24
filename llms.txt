@@ -38,7 +38,7 @@ Factual writing (incident reports and essays) and fictional character worldbuild
 - [ICSC / TMI 技術外洩摘錄 v0.3｜RECV-04 / KOKKO (GitHub Pages)](https://kokkox.github.io/icsc-recv-04/): 〔創作〕 Fictional character specification (RECV-04 / KOKKO) from Kokko's fictional worldbuilding; not a real document, leak, or classified material.
 - [ICSC / TMI 技術外洩摘錄 v0.3 — Blogger 原文 (canonical)](https://kokkowolf.blogspot.com/2026/12/icsc-recv-04.html): 〔創作〕 Canonical Blogger copy of the same fictional character specification.
 
-### ICSC / MES-E series — MES-E飛船｜Kokko世界觀小說系列 (fiction, 23 posts; GitHub Pages mirrors, canonicals on Blogger)
+### ICSC / MES-E series — MES-E飛船｜Kokko世界觀小說系列 (fiction, 24 posts; GitHub Pages mirrors, canonicals on Blogger)
 
 - [MES-E飛船｜Kokko世界觀小說系列（索引） (GitHub Pages)](https://kokkox.github.io/mes-e-index/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-index.html
 - [終端登記摘錄 RECV-04／KOKKO (GitHub Pages)](https://kokkox.github.io/icsc-recv-04-registration/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/icsc-recv-04-registration.html
@@ -57,6 +57,7 @@ Factual writing (incident reports and essays) and fictional character worldbuild
 - [冷知識庫（番外） (GitHub Pages)](https://kokkox.github.io/mes-e-09-cold-knowledge-base/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-09-cold-knowledge-base.html
 - [抵達協議（主線） (GitHub Pages)](https://kokkox.github.io/mes-e-10-arrival-protocol/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-10-arrival-protocol.html
 - [待評估（前傳・主線） (GitHub Pages)](https://kokkox.github.io/mes-e-11-pending-evaluation/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-11-pending-evaluation.html
+- [MES-E 人工重力技術說明 v0.4 (GitHub Pages)](https://kokkox.github.io/mes-e-artificial-gravity-v0-4/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-artificial-gravity-v0-4.html
 - [FIELD EXTRACT: SILVER CAMRY / PHASE-UNCOUPLING SHROUD (GitHub Pages)](https://kokkox.github.io/icsc-silver-camry-field-extract/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/icsc-silver-camry-field-extract.html
 - [Kokko_設計史_給讀者_右尾標記 (GitHub Pages)](https://kokkox.github.io/mes-e-kokko-design-history-right-tail/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-kokko-design-history-right-tail.html
 - [神經帶拍號 (GitHub Pages)](https://kokkox.github.io/mes-e-neural-time-signature/): 〔創作〕 Part of the fictional ICSC / MES-E series; canonical at https://kokkowolf.blogspot.com/2026/12/mes-e-neural-time-signature.html
