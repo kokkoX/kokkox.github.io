@@ -37,7 +37,7 @@
     ]
   },
   "datePublished": "2026-12-13",
-  "dateModified": "2026-12-13",
+  "dateModified": "2026-12-24",
   "description": "Kokko 世界觀｜太陽爆炸逃難飛船 MES-E（度量抽取序列引擎）設計共識稿 v28 完整版：推進、熱帳、授權與人口等設定的整理。",
   "url": "https://kokkox.github.io/mes-e-v28-consensus/",
   "mainEntityOfPage": "https://kokkowolf.blogspot.com/2026/12/mes-e-v28-consensus.html",
@@ -332,6 +332,7 @@ figure.essay-figure img {
 <li><strong>與「借日」的明確劃界</strong>：<br />手冊第5章「譜葉借度量」為無定向勢，僅提供局部勢能，<strong>不能</strong>用來驅動生物共濟。<br />本船人工重力為<strong>受控定向梯度</strong>，有明確殘差帳、能源消耗與互鎖限制，屬不同機制，不違反借日禁令。</li>
 <li>控制原則：<br />「向下」方向相對於船體固定（主居住帶統一），跨艙連接區設零重力或漸變過渡區。<br />強度遠低於推進用度規場；僅在指定區域開啟。<br />與 MES-E 推進序列互鎖：推進開始前可降階或暫時關閉，推進結束後逐步恢復。過渡時間與開關頻率上限需專項評估。<br />能源來自主能源系統，殘差納入船內度量殘差總帳（見 2.8）。<br />人工重力能耗佔比需專項評估。</li>
 <li>故障模式：若人工重力失效，優先維持生命支持與導航；居民進入低重力應變程序。長期零重力的生理影響需以醫療與訓練對策管理。</li>
+<li>人工重力場產生器不接入譜模源耦合許可鏈，硬體上無法生成任何耦合或攻擊許可。它只建立靜態空間梯度。</li>
 </ul>
 <h3>2.8 主能源（度規譜有限度取能）</h3>
 <ul>
@@ -343,16 +344,17 @@ figure.essay-figure img {
 <table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;max-width:100%;border-color:#444;">
 <tr><th>子系統</th><th>額定功率</th></tr>
 <tr><td>生命支持</td><td>1 × 10¹¹ W</td></tr>
-<tr><td>人工重力</td><td>3 × 10¹¹ W</td></tr>
+<tr><td>人工重力</td><td>2 × 10¹¹ W</td></tr>
 <tr><td>生態循環</td><td>2 × 10¹¹ W</td></tr>
 <tr><td>導航與控制</td><td>1 × 10¹⁰ W</td></tr>
 <tr><td>散熱</td><td>1 × 10¹¹ W</td></tr>
 <tr><td>工業維修</td><td>1 × 10¹¹ W</td></tr>
 <tr><td>MPU 製造</td><td>1 × 10¹¹ W</td></tr>
-<tr><td>備用</td><td>9 × 10¹⁰ W</td></tr>
+<tr><td>備用</td><td>1.9 × 10¹¹ W</td></tr>
 <tr><td><strong>合計</strong></td><td><strong>1 × 10¹² W</strong></td></tr>
 </table>
-<p>此表僅示範各子系統量級與總和，實際分配需依殘差預算與降載優先順序調整。人工重力與 MPU 製造為較大負載項。</p>
+<p>原列 300 GW 與熱平衡表 200 GW 之差額 100 GW，併入備用功率。熱平衡總量不變。</p>
+<p>此表僅示範各子系統量級與總和，實際分配需依殘差預算與降載優先順序調整。人工重力與生態循環同為 2 × 10¹¹ W，MPU 製造為 1 × 10¹¹ W。</p>
 <p><strong>MPU 製造能量來源（暫定）</strong>：</p>
 <p>MPU 芯體製造使用宇宙背景度量殘差場作為抽取對象，與通道 A 同源。單顆製造抽取能量暫定 10<sup>16</sup> J 量級，遠低於觸發能量 10<sup>20</sup> J（製造僅需局部度量抽取以生長晶格）。主能源 10<sup>11</sup> W 僅負責控制、冷卻與品質檢測。</p>
 <p>製造殘差納入船內度量殘差總帳。300 顆/年對應約 3 × 10<sup>18</sup> J/年，與取能殘差同一量級，不構成隔離層容量瓶頸。年產能瓶頸仍為原料供應、生長週期與品質檢測。若實際產能不足，可延長生產週期或提高輔助功率。</p>
